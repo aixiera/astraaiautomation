@@ -22,7 +22,7 @@ async function open(name, path, vp, thumb) {
   await ctx.route(/calendar\.google\.com/, r => r.fulfill({ contentType: r.request().resourceType() === 'script' ? 'text/javascript' : r.request().resourceType() === 'stylesheet' ? 'text/css' : 'text/html', body: '' }));
   const page = await ctx.newPage();
   page.on('pageerror', e => issues.push(`${name}: ${e.message}`));
-  page.on('console', m => m.type() === 'error' && !/api\/|formsubmit|404/i.test(m.text()) && issues.push(`${name} console: ${m.text()}`));
+  page.on('console', m => m.type() === 'error' && !/api\/|formsubmit|facebook|calendar\.|404/i.test(m.text() + ' ' + (m.location()?.url || '')) && issues.push(`${name} console: ${m.text()} @ ${m.location()?.url || ''}`));
   await page.goto(base + path, { waitUntil: 'networkidle' });
   return { ctx, page };
 }
