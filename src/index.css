@@ -44,3 +44,7 @@
 html, body { overflow-x: clip; }
 .elastic-slider { width: 100% !important; }
 .elastic-slider > * { width: 100%; }
+
+/* Google pop-up scheduling button, restyled to the brand */
+.astra-gcal button { background: #6e9dc0 !important; color: #061018 !important; border-radius: 9999px !important; min-height: 3.5rem !important; padding: 0 2rem !important; font: 600 1.125rem/1 inherit !important; font-family: inherit !important; box-shadow: 0 8px 30px -8px rgba(110,157,192,0.7) !important; }
+.astra-gcal button:hover { background: #8fbbdb !important; }

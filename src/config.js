@@ -2,11 +2,16 @@
 // Site settings. Everything tracking-related is OFF by default.
 // ─────────────────────────────────────────────────────────────
 
-// BOOKING: Alex's Google Calendar appointment booking page (Google Meet).
-// Paste the link here (e.g. https://calendar.app.google/xxxx). Until set,
-// booking buttons go to the contact form. Note: Google cannot redirect back
-// to this site or send a webhook after a booking, so no Schedule event fires.
-export const BOOKING_URL = import.meta.env.VITE_GOOGLE_CALENDAR_BOOKING_URL || 'REPLACE_WITH_GOOGLE_CALENDAR_BOOKING_LINK';
+import { DEFAULT_BOOKING_URL, DEFAULT_BOOKING_EMBED_URL } from './shared/booking.js';
+
+// BOOKING: Alex's Google Calendar appointment schedule (Google Meet).
+// Qualified survey leads are sent here in the same tab. Change the link in
+// src/shared/booking.js, or override with the VITE_ env vars in Vercel.
+// Google cannot redirect back or send a webhook after a booking, so no
+// Schedule event fires.
+export const BOOKING_URL = import.meta.env.VITE_GOOGLE_CALENDAR_BOOKING_URL || DEFAULT_BOOKING_URL;
+// Embeddable schedule (?gv=true): inline iframe + Google's pop-up button.
+export const BOOKING_EMBED_URL = import.meta.env.VITE_GOOGLE_CALENDAR_EMBED_URL || DEFAULT_BOOKING_EMBED_URL;
 
 export const CONTACT_EMAIL = 'bia446635@gmail.com';
 
@@ -26,7 +31,9 @@ export const META_PIXEL_ID = import.meta.env.VITE_META_PIXEL_ID || '';
 export const META_CAPI_ENABLED = import.meta.env.VITE_META_CAPI_ENABLED === 'true';
 
 export const BOOKING_READY = /^https:\/\//.test(BOOKING_URL);
-export const bookingHref = BOOKING_READY ? BOOKING_URL : '/#contact';
+// Every "Book a free assessment" button starts the qualifying survey; only
+// qualified leads continue to BOOKING_URL (spec v2 funnel).
+export const bookingHref = '/assessment';
 
 export const NAV = [
   { label: 'Services', href: '/#services' },

@@ -17,7 +17,8 @@ Stack: React 19 + Vite + Tailwind CSS v4 + 20 React Bits components (`src/compon
 ## Settings (`src/config.js`)
 | Constant | What it does |
 |---|---|
-| `BOOKING_URL` | Google Calendar appointment booking page. All "Book a free assessment" buttons and qualified survey leads go here. Until set: contact form / email fallback. |
+| `BOOKING_URL` | Google Calendar appointment booking page (`src/shared/booking.js`). Every "Book a free assessment" button opens the `/assessment` survey; qualified leads are then sent here in the same tab. |
+| `BOOKING_EMBED_URL` | Embeddable (`?gv=true`) version of the same schedule, used by `<BookingEmbed />` (inline iframe) and `<SchedulingButton />` (Google's pop-up button, brand-styled, loads on scroll, falls back to a plain link). Both are on `/assessment/book`. |
 | `CONTACT_EMAIL` | FormSubmit destination for the contact form and survey alerts. |
 | `VSL_URL`, `VSL_POSTER` | Optional landing-page video. Fires `VSLPlay`. |
 | `META_PIXEL_ID` | From env `VITE_META_PIXEL_ID`. Empty = no Meta code and no consent banner. |

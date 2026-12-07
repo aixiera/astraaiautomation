@@ -13,8 +13,8 @@ Use the exact records Vercel shows in Project → Settings → Domains (they are
 3. Wait until both domains show "Valid Configuration" in Vercel. Vercel issues the HTTPS certificate on its own.
 
 ## 3. Booking (Google Calendar)
-1. Google Calendar → Create → Appointment schedule, 30 min, Google Meet, buffer and booking window as you like.
-2. Copy the public booking page link into `GOOGLE_CALENDAR_BOOKING_URL` and `VITE_GOOGLE_CALENDAR_BOOKING_URL` (or into `BOOKING_URL` in `src/config.js`).
+1. Done: the live schedule is set in `src/shared/booking.js` (booking link + embeddable `?gv=true` link). To change it, edit that file or set `VITE_GOOGLE_CALENDAR_BOOKING_URL`, `VITE_GOOGLE_CALENDAR_EMBED_URL` and `GOOGLE_CALENDAR_BOOKING_URL` in Vercel.
+2. In the appointment schedule settings, ask for the booker's email (default) so bookings can be matched to survey leads.
 3. Google's booking page can't redirect back, send a webhook or prefill the form. So:
    - every survey lead is saved before the calendar opens (`LEAD_WEBHOOK_URL`), and
    - once a day, match new calendar bookings to leads by email and mark them booked.

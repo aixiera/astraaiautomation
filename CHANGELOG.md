@@ -69,3 +69,12 @@ Scores before this round: comprehensiveness 9.5 · UI 8.5 · content 8.5. After:
 8. `.env.example` warns that every `VITE_*` value is public and must never hold a token.
 9. `SECURITY.md`: npm audit result (0 vulnerabilities), install-script review (none), dependency policy and how secrets are handled.
 10. `tools/api-check.mjs` (`npm run check:api`): 10 automated checks of the qualification rules and the API body guard, now part of `npm run review`.
+
+## After round 5: booking go-live (Dec 7, 2026)
+- Real Google Calendar appointment schedule set as `BOOKING_URL`, plus `BOOKING_EMBED_URL` (`?gv=true`), in `src/shared/booking.js`, shared by the site and `/api/lead`.
+- Every "Book a free assessment" button now opens the `/assessment` survey (spec v2 funnel). Qualified leads: CAPI Lead → Pixel Lead → same-tab redirect to `BOOKING_URL`. Unqualified leads never see the calendar.
+- New `<BookingEmbed />`: lazy-loaded, titled iframe of the schedule (border 0, full width, 600 px).
+- New `<SchedulingButton />`: Google's pop-up scheduling button in brand colours, loaded only when it scrolls into view, with a plain-link fallback if Google's script is blocked.
+- `/assessment/book` uses both.
+- Content-Security-Policy added to `vercel.json`, allowing Google Calendar frames, scripts and styles, Meta Pixel and FormSubmit. `vite preview` sends the same headers, so `npm run review` catches CSP errors.
+- Review script: stubs Google Calendar, checks that qualified leads land on the booking page and that `/assessment/book` has the embed.

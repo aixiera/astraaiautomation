@@ -1,9 +1,18 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
+import { readFileSync } from 'node:fs';
+
+// Same security headers as production (vercel.json), so `vite preview` and
+// `npm run review` catch CSP problems before deploy.
+const vercelHeaders = Object.fromEntries(
+  JSON.parse(readFileSync(new URL('./vercel.json', import.meta.url), 'utf8')).headers
+    .find(h => h.source === '/(.*)').headers.map(h => [h.key, h.value]),
+);
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  preview: { headers: vercelHeaders },
   build: {
     sourcemap: false,
     target: 'es2020',

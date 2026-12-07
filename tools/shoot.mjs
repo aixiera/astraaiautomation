@@ -17,6 +17,9 @@ async function open(name, path, vp, thumb) {
   const ctx = await browser.newContext({ viewport, isMobile: !!isMobile, hasTouch: !!isMobile, deviceScaleFactor: thumb ? 0.6 : 1 });
   // Never send real form emails or tracking calls from tests.
   await ctx.route(/formsubmit\.co|facebook\.(net|com)/, r => r.abort());
+  // Stand-ins for Google Calendar, so tests stay offline and book nothing.
+  await ctx.route(/calendar\.app\.google/, r => r.fulfill({ contentType: 'text/html', body: '<title>Google booking stub</title>' }));
+  await ctx.route(/calendar\.google\.com/, r => r.fulfill({ contentType: r.request().resourceType() === 'script' ? 'text/javascript' : r.request().resourceType() === 'stylesheet' ? 'text/css' : 'text/html', body: '' }));
   const page = await ctx.newPage();
   page.on('pageerror', e => issues.push(`${name}: ${e.message}`));
   page.on('console', m => m.type() === 'error' && !/api\/|formsubmit|404/i.test(m.text()) && issues.push(`${name} console: ${m.text()}`));
@@ -77,17 +80,31 @@ async function runSurvey(answers, contact) {
   await page.waitForURL(u => !u.pathname.endsWith('/assessment'), { timeout: 8000 }).catch(() => {});
   const url = new URL(page.url());
   await ctx.close();
-  return url.pathname + url.search;
+  return url.origin === new URL(base).origin ? url.pathname + url.search : url.href;
 }
 const q = await runSurvey(['Optometry / eye care', 'Owner', '1', 'Jane', 'Missed calls and booking'], { province: 'British Columbia' });
 notes.push(`survey qualified → ${q}`);
-if (!q.startsWith('/assessment/book')) issues.push(`qualified survey went to ${q} (expected Google URL or /assessment/book while BOOKING_URL is a placeholder)`);
+if (!q.startsWith('https://calendar.app.google/')) issues.push(`qualified survey went to ${q} (expected the Google Calendar booking page)`);
 const u1 = await runSurvey(['Dental', 'Front-desk or other staff', '1', 'Other', 'Other'], { province: 'Ontario' });
 notes.push(`survey staff → ${u1}`);
 if (u1 !== '/assessment/thanks?r=role') issues.push(`staff survey went to ${u1}`);
 const u2 = await runSurvey(['Not a clinic', 'Owner', '1', 'Other', 'Other'], { province: 'British Columbia' });
 notes.push(`survey not-a-clinic → ${u2}`);
 if (u2 !== '/assessment/thanks?r=fit') issues.push(`not-a-clinic survey went to ${u2}`);
+
+// Booking page: inline Google Calendar embed + pop-up button fallback link.
+{
+  const { ctx, page } = await open('book', '/assessment/book', { width: 1280, height: 900 });
+  const r = await page.evaluate(() => ({
+    iframe: document.querySelector('iframe[title*="Google Calendar"]')?.getAttribute('src') || '',
+    lazy: document.querySelector('iframe')?.getAttribute('loading'),
+    link: [...document.querySelectorAll('a')].some(a => a.href.startsWith('https://calendar.app.google/')),
+  }));
+  notes.push(`book page: embed ${r.iframe ? 'yes' : 'NO'} (loading=${r.lazy}), booking link ${r.link ? 'yes' : 'NO'}`);
+  if (!r.iframe.includes('calendar.google.com/calendar/appointments/schedules/') || r.lazy !== 'lazy' || !r.link) issues.push('booking page is missing the embed or the booking link');
+  await page.screenshot({ path: `screens/${tag}-book.png`, fullPage: true });
+  await ctx.close();
+}
 
 // Small first-screen thumbnails for remote review.
 for (const [name, path, vp] of [['thumb-desktop', '/', { width: 1280, height: 800 }], ['thumb-mobile', '/', { width: 390, height: 844, isMobile: true }]]) {

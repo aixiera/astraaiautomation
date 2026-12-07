@@ -1,5 +1,6 @@
 import { qualify, CLINIC_TYPES, ROLES, LOCATIONS, PROVINCES } from '../src/shared/qualify.js';
 import { sendCapi, clientContext, originAllowed, json, readJson } from './_lib/meta.js';
+import { DEFAULT_BOOKING_URL } from '../src/shared/booking.js';
 import { EVENTS, SURVEY_CUSTOM_DATA, LEAD_CUSTOM_DATA } from '../src/tracking/events.js';
 
 // Receives the /assessment survey. Decides qualified / not, forwards the lead
@@ -63,7 +64,7 @@ export async function POST(request) {
     ]);
   }
 
-  const booking = /^https:\/\//.test(process.env.GOOGLE_CALENDAR_BOOKING_URL || '') ? process.env.GOOGLE_CALENDAR_BOOKING_URL : null;
+  const booking = /^https:\/\//.test(process.env.GOOGLE_CALENDAR_BOOKING_URL || '') ? process.env.GOOGLE_CALENDAR_BOOKING_URL : DEFAULT_BOOKING_URL;
   const redirectUrl = result.qualified ? booking : `/assessment/thanks?r=${result.reason === 'not_decision_maker' ? 'role' : 'fit'}`;
   return json({ qualified: result.qualified, priority: result.priority, reason: result.reason, leadId: lead.leadId, redirectUrl });
 }
