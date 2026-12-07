@@ -55,3 +55,17 @@ Scores before this round: comprehensiveness 9 · UI 8.5 · content 8.5. After: 9
 8. `sitemap.xml` entries have `lastmod` dates.
 9. Social previews: `og:image` size and alt text, `og:locale` en_CA, and full Twitter/X card tags.
 10. Structured data lists the four services and the free assessment as a CAD 0 offer, linked to `/assessment`.
+
+## Round 5: launch readiness
+Scores before this round: comprehensiveness 9.5 · UI 8.5 · content 8.5. After: 9.5 · 9 · 9.
+
+1. `DEPLOY.md`: one launch checklist covering Vercel env vars, Namecheap DNS (including removing the parking records), Google Calendar, FormSubmit activation, the lead store and Meta testing.
+2. README points to the new docs and the updated review commands.
+3. The survey's submit button says "Checking your answers…" instead of "Opening the calendar…", which was wrong for people who don't qualify.
+4. The booking fallback page asks people to book with the same email they entered, so bookings can be matched to leads by hand (Google's booking page can't send that data back).
+5. The booking fallback page lists three things worth having handy for the call.
+6. The 404 page offers "Book a free assessment" next to "Back to home".
+7. `package.json` declares the Node versions Vite 8 needs (`^20.19.0 || >=22.12.0`), so Vercel picks a compatible runtime.
+8. `.env.example` warns that every `VITE_*` value is public and must never hold a token.
+9. `SECURITY.md`: npm audit result (0 vulnerabilities), install-script review (none), dependency policy and how secrets are handled.
+10. `tools/api-check.mjs` (`npm run check:api`): 10 automated checks of the qualification rules and the API body guard, now part of `npm run review`.

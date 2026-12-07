@@ -124,7 +124,7 @@ export default function Survey({ open, onClose, navigate }) {
             </div>
             {error && <p role="alert" className="mt-4 text-sm text-rose-300">{error}</p>}
             <button type="submit" disabled={sending} className="mt-8 inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-full bg-accent px-6 text-base font-semibold text-[#061018] hover:bg-accent-strong disabled:opacity-60">
-              {sending ? <><Loader2 className="size-5 animate-spin" aria-hidden="true" />Opening the calendar…</> : 'See available times'}
+              {sending ? <><Loader2 className="size-5 animate-spin" aria-hidden="true" />Checking your answers…</> : 'See available times'}
             </button>
             <p className="mt-3 text-center text-xs text-muted">Business details only. Please don’t share patient information.</p>
           </form>

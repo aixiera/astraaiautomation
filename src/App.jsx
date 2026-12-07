@@ -106,7 +106,10 @@ export default function App() {
     <main id="main" className="mx-auto flex min-h-[70vh] max-w-xl flex-col items-center justify-center px-5 pt-28 text-center">
       <h1 className="text-5xl font-bold text-fg">Page not found</h1>
       <p className="mt-4 text-muted">That page doesn’t exist.</p>
-      <a href="/" className="mt-8 rounded-full bg-accent px-5 py-3 font-semibold text-[#061018]">Back to home</a>
+      <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+        <a href="/" className="rounded-full bg-accent px-5 py-3 font-semibold text-[#061018]">Back to home</a>
+        <a href="/#contact" className="rounded-full border border-line px-5 py-3 font-semibold text-fg hover:border-accent">Book a free assessment</a>
+      </div>
     </main>
   );
 

@@ -40,5 +40,12 @@ Environment variables: see `.env.example` (set real values only in Vercel).
 npm install
 npm run dev       # local dev
 npm run build     # production build
-npm run review -- -Tag r1   # build + headless Edge screenshots into screens/
+npm run review -- -Tag r5   # build + API checks + headless Edge screenshots into screens/
+npm run check:api           # qualification rules + API body guard only
 ```
+
+## More docs
+- `DEPLOY.md`: launch checklist (Vercel env, Namecheap DNS, Google Calendar, FormSubmit, Meta).
+- `SECURITY.md`: npm audit result and dependency policy.
+- `CREDITS.md`: templates, components and licenses.
+- `CHANGELOG.md`: the five improvement rounds.
