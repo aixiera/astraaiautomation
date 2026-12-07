@@ -90,8 +90,8 @@ body::after { content: ''; position: fixed; inset: 0; z-index: 90; pointer-event
 .btn-shine:hover::after { transform: translateX(120%); }
 
 .word-cycle { display: inline-grid; vertical-align: bottom; overflow: hidden; white-space: nowrap; }
-.word-cycle__item { grid-area: 1 / 1; opacity: 0; transform: translateY(0.7em); transition: opacity 0.45s ease, transform 0.45s cubic-bezier(0.23, 1, 0.32, 1); }
-.word-cycle__item.is-active { opacity: 1; transform: none; }
+.word-cycle__item { grid-area: 1 / 1; opacity: 0; transform: translateY(-0.6em); transition: opacity 0.18s ease, transform 0.18s ease; }
+.word-cycle__item.is-active { opacity: 1; transform: none; transition: opacity 0.35s ease 0.2s, transform 0.45s cubic-bezier(0.23, 1, 0.32, 1) 0.2s; }
 
 .marquee { display: flex; gap: 2.5rem; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
 .marquee__track { display: flex; flex-shrink: 0; gap: 2.5rem; min-width: 100%; justify-content: space-around; animation: marquee 40s linear infinite; }

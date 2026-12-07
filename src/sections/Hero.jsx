@@ -42,10 +42,9 @@ export default function Hero() {
               See what we automate <ArrowDown className="size-4" aria-hidden="true" />
             </a>
           </div>
-          <p className="rise rise-4 mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted">
-            <ShieldCheck className="size-4 text-accent" aria-hidden="true" />
-            Free 30-minute call. The guarantee is agreed in writing before we start.
-            <a href="/terms#s4" className="underline underline-offset-4 hover:text-fg">Terms</a>
+          <p className="rise rise-4 mt-3 flex items-start gap-2 text-sm text-muted">
+            <ShieldCheck className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />
+            <span>Free 30-minute call. The guarantee is agreed in writing before we start. <a href="/terms#s4" className="underline underline-offset-4 hover:text-fg">Terms</a></span>
           </p>
           <dl className="rise rise-5 mt-10 grid max-w-lg grid-cols-3 gap-px overflow-hidden rounded-2xl border border-line bg-line">
             {PROOF.map(([n, l]) => (
