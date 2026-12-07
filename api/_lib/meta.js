@@ -80,4 +80,15 @@ export function originAllowed(request) {
   } catch { return false; }
 }
 
+// Reads a small JSON body. Rejects other content types (415) and bodies over
+// maxBytes (413) before parsing. Returns { data } or { error: Response }.
+export async function readJson(request, maxBytes = 16384) {
+  const type = (request.headers.get('content-type') || '').toLowerCase();
+  if (type && !type.startsWith('application/json') && !type.startsWith('text/plain')) return { error: json({ error: 'unsupported_type' }, 415) };
+  if (Number(request.headers.get('content-length') || 0) > maxBytes) return { error: json({ error: 'too_large' }, 413) };
+  const text = await request.text();
+  if (text.length > maxBytes) return { error: json({ error: 'too_large' }, 413) };
+  try { return { data: JSON.parse(text) }; } catch { return { error: json({ error: 'bad_json' }, 400) }; }
+}
+
 export const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });

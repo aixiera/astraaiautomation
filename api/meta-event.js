@@ -1,4 +1,4 @@
-import { sendCapi, clientContext, originAllowed, json, capiConfigured } from './_lib/meta.js';
+import { sendCapi, clientContext, originAllowed, json, capiConfigured, readJson } from './_lib/meta.js';
 import { EVENTS } from '../src/tracking/events.js';
 
 // Browser → server copy of events (Conversions API), deduplicated with the
@@ -9,8 +9,8 @@ const ALLOWED = Object.fromEntries(Object.entries(EVENTS).filter(([k, e]) => e.s
 export async function POST(request) {
   if (!originAllowed(request)) return json({ error: 'forbidden' }, 403);
   if (!capiConfigured()) return json({ skipped: 'not_configured' }, 202);
-  let body;
-  try { body = JSON.parse(await request.text()); } catch { return json({ error: 'bad_json' }, 400); }
+  const { data: body, error } = await readJson(request, 4096);
+  if (error) return error;
   const { eventName, eventId, url, customData, fbp, fbc, consent } = body || {};
   if (consent !== 'granted') return json({ skipped: 'no_consent' }, 202);
   const prefix = ALLOWED[eventName];

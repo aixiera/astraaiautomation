@@ -1,5 +1,5 @@
 import { qualify, CLINIC_TYPES, ROLES, LOCATIONS, PROVINCES } from '../src/shared/qualify.js';
-import { sendCapi, clientContext, originAllowed, json } from './_lib/meta.js';
+import { sendCapi, clientContext, originAllowed, json, readJson } from './_lib/meta.js';
 import { EVENTS, SURVEY_CUSTOM_DATA, LEAD_CUSTOM_DATA } from '../src/tracking/events.js';
 
 // Receives the /assessment survey. Decides qualified / not, forwards the lead
@@ -11,8 +11,8 @@ const isEmail = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
 
 export async function POST(request) {
   if (!originAllowed(request)) return json({ error: 'forbidden' }, 403);
-  let b;
-  try { b = JSON.parse(await request.text()); } catch { return json({ error: 'bad_json' }, 400); }
+  const { data: b, error } = await readJson(request);
+  if (error) return error;
   if (b?.website) return json({ qualified: false, leadId: str(b.leadId, 64) }); // honeypot
 
   const lead = {
@@ -43,6 +43,7 @@ export async function POST(request) {
   if (process.env.LEAD_WEBHOOK_URL) {
     try {
       await fetch(process.env.LEAD_WEBHOOK_URL, {
+        signal: AbortSignal.timeout(3000), // a slow lead store must not hold the visitor
         method: 'POST',
         headers: { 'Content-Type': 'application/json', ...(process.env.LEAD_WEBHOOK_SECRET ? { 'X-Astra-Secret': process.env.LEAD_WEBHOOK_SECRET } : {}) },
         body: JSON.stringify(record),
