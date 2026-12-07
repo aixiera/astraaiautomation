@@ -1,0 +1,16 @@
+# Credits, templates and licenses
+
+| What | Source | License |
+|---|---|---|
+| Project structure (Vite + React, `index.html` → `src/main.jsx`) | Official `create-vite` `template-react` — https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react | MIT |
+| React plugin | `@vitejs/plugin-react` — https://github.com/vitejs/vite-plugin-react | MIT |
+| Tailwind CSS v4 setup (`@tailwindcss/vite`, `@import "tailwindcss"`) | Official guide — https://tailwindcss.com/docs/installation/using-vite | MIT |
+| 20 UI components | React Bits by David Haz, sources copied unmodified from https://github.com/DavidHDev/react-bits at commit `c58b18c2` (see `src/components/reactbits/provenance.json`) — https://reactbits.dev | MIT + Commons Clause (OK inside a website; don't resell the components) |
+| Animation | GSAP — https://gsap.com (free standard license incl. SplitText) · Motion — https://motion.dev | GSAP Standard License · MIT |
+| Icons | Lucide — https://lucide.dev · Hugeicons free set — https://hugeicons.com | ISC · MIT |
+| Fonts | DM Sans, Manrope via Fontsource — https://fontsource.org | SIL OFL 1.1 |
+| Meta Pixel base code | Meta Events Manager snippet — https://developers.facebook.com/docs/meta-pixel/get-started | Meta Platform Terms |
+| Conversions API payload | https://developers.facebook.com/docs/marketing-api/conversions-api (Graph API v27.0) | Meta Platform Terms |
+| Screenshot QA | `playwright-core` with the installed Microsoft Edge — https://github.com/microsoft/playwright | Apache-2.0 |
+| Legal page structure | Modeled on the section structure of https://kairuibi.com/legal/privacy.html and /terms.html; text written fresh for BC PIPA, PIPEDA, CASL and Quebec Law 25 | — |
+| Logo | Alex's own file (`public/logo-original.png`), resized for favicon/OG | Owned by Astra AI Automation |

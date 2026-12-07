@@ -80,7 +80,7 @@ export default function Hero() {
           <TiltedCard containerHeight="440px" imageHeight="440px" imageWidth="100%" containerWidth="100%" rotateAmplitude={6} scaleOnHover={1.02} showTooltip={false} flipOnClick={false} glare={0.12} shadow={0.25} intro={false} radius={24}>
             <ChatDemo />
           </TiltedCard>
-          <div className="absolute -bottom-6 -left-4 sm:-left-10">
+          <div className="absolute -bottom-12 -left-2 sm:-left-12">
             <GlassSurface width={250} height={68} borderRadius={18} refraction={false} backgroundOpacity={0.6} blur={12}>
               <div className="flex items-center gap-3 px-3 text-left">
                 <span className="grid size-9 place-items-center rounded-xl bg-rose-500/15 text-rose-300"><PhoneMissed className="size-4" aria-hidden="true" /></span>

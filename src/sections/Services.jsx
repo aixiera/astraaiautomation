@@ -62,7 +62,7 @@ export default function Services() {
         <MagicBento
           items={SERVICES.map((s, i) => ({ id: i, title: s.title, colSpan: cols === 1 ? 1 : s.colSpan, content: <ServiceCard {...s} /> }))}
           columns={cols}
-          rowHeight={cols === 1 ? 300 : 320}
+          rowHeight={cols === 1 ? 310 : 345}
           gap={18}
           radius={22}
           theme="dark"

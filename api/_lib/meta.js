@@ -50,16 +50,20 @@ export async function sendCapi({ eventName, eventId, url, email, phone, firstNam
     ...(process.env.META_TEST_EVENT_CODE ? { test_event_code: process.env.META_TEST_EVENT_CODE } : {}),
   };
   const token = process.env.META_CAPI_ACCESS_TOKEN || process.env.META_ACCESS_TOKEN;
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 2000); // don't hold the visitor long
   try {
     const res = await fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${process.env.META_PIXEL_ID}/events?access_token=${encodeURIComponent(token)}`, {
-      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload),
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload), signal: ctrl.signal,
     });
     // Log status only, never payloads or tokens.
     if (!res.ok) console.warn('capi_error', eventName, res.status);
     return { ok: res.ok, status: res.status };
   } catch {
-    console.warn('capi_network_error', eventName);
+    console.warn('capi_network_or_timeout', eventName);
     return { ok: false };
+  } finally {
+    clearTimeout(timer);
   }
 }
 

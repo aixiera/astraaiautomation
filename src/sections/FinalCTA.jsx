@@ -1,6 +1,7 @@
 import LazyBackground from '../components/LazyBackground.jsx';
 import BookButton from '../components/BookButton.jsx';
 import GradientText from '../components/reactbits/GradientText/GradientText.jsx';
+import { CONTACT_EMAIL } from '../config.js';
 
 export default function FinalCTA() {
   return (
@@ -14,6 +15,8 @@ export default function FinalCTA() {
         </h2>
         <p className="mx-auto mt-5 max-w-xl text-lg text-fg/80">A 30-minute call with a clear answer on what to automate first.</p>
         <BookButton size="lg" className="mt-9" />
+        <p className="mt-5 text-sm text-fg/70">No cost. No obligation. Full price only once results are proven.</p>
+        <p className="mt-1 text-sm text-fg/60">Or email <a className="underline-offset-4 hover:underline" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
       </div>
     </section>
   );

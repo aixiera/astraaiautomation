@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { X, ArrowLeft, Loader2 } from 'lucide-react';
 import { CLINIC_TYPES, ROLES, LOCATIONS, SYSTEMS, BOTTLENECKS, PROVINCES, qualify } from '../shared/qualify.js';
 import { track, uuid } from '../analytics.js';
-import { SURVEY_CUSTOM_DATA } from '../tracking/events.js';
+import { SURVEY_CUSTOM_DATA, LEAD_CUSTOM_DATA } from '../tracking/events.js';
 import { getAttribution, getConsent, metaIds } from '../tracking/consent.js';
 import { FORM_ENDPOINT, BOOKING_READY, BOOKING_URL } from '../config.js';
 
@@ -44,18 +44,19 @@ export default function Survey({ open, onClose, navigate }) {
     setSending(true); setError('');
     const leadId = uuid();
     const consent = getConsent();
-    const payload = { ...a, leadId, trackingConsent: consent, attribution: consent === 'granted' ? getAttribution() || {} : {}, pageUrl: window.location.href, ...(consent === 'granted' ? metaIds() : {}) };
+    const payload = { ...a, leadId, event_id: `lead_${leadId}`, ua: navigator.userAgent, trackingConsent: consent, attribution: consent === 'granted' ? getAttribution() || {} : {}, pageUrl: window.location.href, ...(consent === 'granted' ? metaIds() : {}) };
     let result;
     try {
       const res = await fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
       if (!res.ok) throw new Error(String(res.status));
       result = await res.json();
     } catch {
-      result = { ...qualify(a), leadId }; // static preview / API down: decide locally
+      const local = qualify(a); // static preview / API down: decide locally
+      result = { ...local, leadId, redirectUrl: local.qualified ? null : `/assessment/thanks?r=${local.reason === 'not_decision_maker' ? 'role' : 'fit'}` };
     }
     // Email alert to Alex (works without any backend; FormSubmit activation needed once).
     fetch(FORM_ENDPOINT, {
-      method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({
         _subject: `${result.qualified ? (result.priority ? 'PRIORITY lead' : 'Qualified lead') : 'Survey (unqualified)'}: ${a.firstName}, ${label('clinicType', a.clinicType)}`,
         _template: 'table', _captcha: 'false',
@@ -64,18 +65,25 @@ export default function Survey({ open, onClose, navigate }) {
         'Contact consent': a.contactConsent ? 'Yes' : 'No', Source: JSON.stringify(payload.attribution || {}),
       }),
     }).catch(() => {});
-    // Browser events (deduplicated with the server copies sent by /api/lead).
+    // Browser events, same event_id as the server copies /api/lead already sent.
     track('surveyComplete', SURVEY_CUSTOM_DATA, result.leadId);
-    track(result.qualified ? 'lead' : 'unqualified', SURVEY_CUSTOM_DATA, result.leadId);
-    try { sessionStorage.setItem('astra_lead', JSON.stringify({ leadId: result.leadId, name: a.firstName, email: a.email })); } catch { /* ignore */ }
-    if (result.qualified && BOOKING_READY) {
-      // Give the Pixel a moment to send, then open Google's booking page.
-      setTimeout(() => { window.location.href = BOOKING_URL; }, 600);
+    try { sessionStorage.setItem('astra_lead', JSON.stringify({ leadId: result.leadId, name: a.firstName })); } catch { /* ignore */ }
+    if (result.qualified) {
+      track('lead', LEAD_CUSTOM_DATA, result.leadId);
+      const target = result.redirectUrl || (BOOKING_READY ? BOOKING_URL : null);
+      if (target) {
+        // Let the Pixel hand off (~500 ms), then same-tab redirect to Google Calendar.
+        await new Promise(r => setTimeout(r, 500));
+        window.location.assign(target);
+        return;
+      }
+      setSending(false); onClose(); navigate('/assessment/book');
       return;
     }
+    track('unqualified', SURVEY_CUSTOM_DATA, result.leadId);
     setSending(false);
     onClose();
-    navigate(result.qualified ? '/assessment/book' : `/assessment/thanks?r=${result.reason === 'not_decision_maker' ? 'role' : 'fit'}`);
+    navigate(result.redirectUrl || '/assessment/thanks?r=fit');
   }
 
   const q = QUESTIONS[i];

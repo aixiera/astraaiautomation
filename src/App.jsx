@@ -32,6 +32,21 @@ const TITLES = {
   '/assessment/thanks': 'Thank you | Astra AI Automation',
 };
 
+const DESCRIPTIONS = {
+  '/': 'AI automation for Canadian clinics: 24/7 booking, intake forms, patient recalls and admin work. Based in BC. Book a free assessment.',
+  '/assessment': 'Free AI opportunity assessment for Canadian clinics. Pay only once results are proven.',
+  '/privacy': 'How Astra AI Automation handles personal information under BC PIPA, PIPEDA and CASL.',
+  '/terms': 'Terms for using astraaiautomation.com and requesting a free assessment.',
+};
+const INDEXED = new Set(['/', '/assessment', '/privacy', '/terms']);
+
+function setMeta(path) {
+  const set = (sel, attr, val) => { let el = document.head.querySelector(sel); if (!el) { el = document.createElement(sel.startsWith('link') ? 'link' : 'meta'); const m = sel.match(/\[(\w+)="([^"]+)"\]/); el.setAttribute(m[1], m[2]); document.head.appendChild(el); } el.setAttribute(attr, val); };
+  set('meta[name="description"]', 'content', DESCRIPTIONS[path] || DESCRIPTIONS['/']);
+  set('link[rel="canonical"]', 'href', `https://astraaiautomation.com${path === '/' ? '/' : path}`);
+  set('meta[name="robots"]', 'content', INDEXED.has(path) ? 'index, follow' : 'noindex, follow');
+}
+
 const clean = p => (p.replace(/\/+$/, '') || '/');
 
 export default function App() {
@@ -46,6 +61,7 @@ export default function App() {
   useEffect(() => { captureAttribution(); initAnalytics(); }, []);
   useEffect(() => {
     document.title = TITLES[path] ?? 'Page not found | Astra AI Automation';
+    setMeta(path);
     trackPageView();
   }, [path]);
   useEffect(() => {

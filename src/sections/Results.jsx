@@ -27,7 +27,7 @@ function Calculator() {
           <div className="mt-2 text-accent"><ElasticSlider value={rate} onChange={setRate} startingValue={18} maxValue={60} isStepped stepSize={1} leftIcon={null} rightIcon={null} valuePosition="none" thumb maxStretch={10} bounce={0.15} rangeColor="#6e9dc0" ariaLabel="Staff cost per hour in Canadian dollars" /></div>
         </div>
       </div>
-      <div className="mt-8 grid grid-cols-2 gap-4">
+      <div className="mt-8 grid grid-cols-2 gap-4" aria-live="polite">
         <div className="rounded-xl bg-ink/70 p-4">
           <span className="text-xs uppercase tracking-wider text-muted">Hours back / week</span>
           <div className="mt-1 font-display text-3xl font-bold text-fg"><Counter value={savedWeek} decimals={1} fontSize={30} locale="en-CA" motionBlur={false} intro={false} duration={0.35} /></div>
@@ -74,7 +74,7 @@ export default function Results() {
               <span className="text-sm text-muted">per week</span>
             </div>
           </div>
-          <p className="mt-6 leading-relaxed text-muted">Our first project automated order data entry for a paper factory. Clinics run on the same kind of repetitive forms and records, so the same approach applies.</p>
+          <p className="mt-6 leading-relaxed text-muted">We automated a paper manufacturer’s repetitive manual processing. Clinics run on the same kind of forms and records, so the same approach applies. Results vary.</p>
         </AnimatedContent>
         <Calculator />
       </div>

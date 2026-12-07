@@ -39,7 +39,7 @@
 /* React Bits overrides for the dark brand */
 .scroll-stack-card { height: auto !important; min-height: 0 !important; }
 .magic-bento-card { min-height: 100%; }
-.scroll-stack-card { background: linear-gradient(160deg, #121a24, #0b0f15) !important; color: var(--color-fg) !important; padding: 2rem !important; }
+.scroll-stack-card { background: linear-gradient(160deg, #121a24, #0b0f15) !important; color: var(--color-fg) !important; padding: 1.4rem !important; border-radius: 22px !important; }
 @media (min-width: 768px) { .scroll-stack-card { padding: 2.5rem !important; } }
 html, body { overflow-x: clip; }
 .elastic-slider { width: 100% !important; }

@@ -14,7 +14,7 @@ export default function Footer() {
         </div>
         <nav aria-label="Footer">
           <h2 className="text-sm font-semibold text-fg">Site</h2>
-          <ul className="mt-3 space-y-2 text-sm text-muted">{NAV.map(n => <li key={n.href}><a className="hover:text-fg" href={n.href}>{n.label}</a></li>)}</ul>
+          <ul className="mt-3 space-y-2 text-sm text-muted">{NAV.map(n => <li key={n.href}><a className="hover:text-fg" href={n.href}>{n.label}</a></li>)}<li><a className="hover:text-fg" href="/assessment">Free assessment</a></li></ul>
         </nav>
         <div>
           <h2 className="text-sm font-semibold text-fg">Legal</h2>

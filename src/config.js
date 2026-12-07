@@ -6,7 +6,7 @@
 // Paste the link here (e.g. https://calendar.app.google/xxxx). Until set,
 // booking buttons go to the contact form. Note: Google cannot redirect back
 // to this site or send a webhook after a booking, so no Schedule event fires.
-export const BOOKING_URL = 'REPLACE_WITH_GOOGLE_CALENDAR_BOOKING_LINK';
+export const BOOKING_URL = import.meta.env.VITE_GOOGLE_CALENDAR_BOOKING_URL || 'REPLACE_WITH_GOOGLE_CALENDAR_BOOKING_LINK';
 
 export const CONTACT_EMAIL = 'bia446635@gmail.com';
 
