@@ -78,3 +78,16 @@ Scores before this round: comprehensiveness 9.5 · UI 8.5 · content 8.5. After:
 - `/assessment/book` uses both.
 - Content-Security-Policy added to `vercel.json`, allowing Google Calendar frames, scripts and styles, Meta Pixel and FormSubmit. `vite preview` sends the same headers, so `npm run review` catches CSP errors.
 - Review script: stubs Google Calendar, checks that qualified leads land on the booking page and that `/assessment/book` has the embed.
+
+## Redesign v3 (branch `redesign`, preview only, not on production)
+Requested by Alex: more tech-style UI (reference: nateherk.com), the zero-risk promise above the fold, and booking first with an optional survey.
+1. Hero headline is now "If we don't get you 10 clients in 15 days, you pay nothing. Zero-risk." with the "Book a free assessment" CTA, a short supporting line and a terms link.
+2. Fixed the broken rotating clinic word (empty pill with "other" floating above it): replaced React Bits RotatingText with a robust `WordCycle` (all words share one grid cell, so the pill is never empty; reduced motion shows one word).
+3. New hero visual: an animated "front-desk autopilot" console that ticks through one after-hours patient (missed call → AI answer → booked → intake → reminder), with a Magic UI–style border beam.
+4. Tech look across the site: masked grid background, film grain (self-hosted `/noise.svg`), glow orb, mono labels (Geist Mono), numbered section eyebrows, gradient hairlines between sections, glassier cards with hover borders, shine sweep on Book buttons.
+5. Hero proof strip (30 min / $0 / 24/7) and a CSS marquee of the automations we build.
+6. Every "Book a free assessment" button now goes straight to `/assessment/book` (was the survey). The calendar embed loads immediately (eager) inside a beam frame, plus Google's pop-up button and a new-tab link.
+7. The survey is now an optional inline form beside the calendar (below it on phones): "Optional: tell us about your clinic so we can prep". It never blocks or redirects booking; unqualified answers just get a thank-you. Phone and details are optional; only clinic type, role, name, email, province and consent are required.
+8. `/assessment` (ad landing) CTAs now link to the booking page; the full-screen survey modal (`Survey.jsx`) is removed. `/api/lead` keeps working for the optional survey and `redirectUrl` is always the booking page.
+9. Tracking placeholders (still OFF): ViewContent on the booking page, Lead on optional survey submit (CAPI first, then Pixel, same event_id), new `BookingIntent` custom event on the booking pop-up button. See `docs/tracking-v3.md`.
+10. Review script updated: checks every Book button goes to `/assessment/book`, the calendar is eager and visible, and the optional survey never leaves the page; saves first-screen JPEGs.

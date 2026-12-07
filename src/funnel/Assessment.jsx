@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { CalendarClock, ClipboardList, BellRing, Database, Check, Play } from 'lucide-react';
 import FunnelShell from './FunnelShell.jsx';
-import Survey from './Survey.jsx';
 import { getVariant } from './variants.js';
 import { track } from '../analytics.js';
 import { VSL_URL, VSL_POSTER } from '../config.js';
@@ -42,12 +41,11 @@ function Vsl() {
 
 export default function Assessment({ navigate }) {
   const v = useMemo(() => getVariant(), []);
-  const [open, setOpen] = useState(false);
   useEffect(() => {
     track('viewContent', { content_name: 'assessment_landing', content_category: 'assessment', content_ids: v.content ? [v.content] : undefined });
   }, [v.content]);
   const Cta = ({ className = '' }) => (
-    <button onClick={() => setOpen(true)} className={`inline-flex min-h-14 items-center justify-center rounded-full bg-accent px-8 text-lg font-semibold text-[#061018] shadow-[0_10px_40px_-10px_rgba(110,157,192,0.8)] hover:bg-accent-strong ${className}`}>Check availability</button>
+    <a href="/assessment/book" className={`inline-flex min-h-14 items-center justify-center rounded-full bg-accent px-8 text-lg font-semibold text-[#061018] shadow-[0_10px_40px_-10px_rgba(110,157,192,0.8)] hover:bg-accent-strong ${className}`}>Book a free assessment</a>
   );
   return (
     <FunnelShell callout={v.callout}>
@@ -56,7 +54,7 @@ export default function Assessment({ navigate }) {
         <p className="mx-auto mt-5 max-w-2xl text-lg text-muted">AI automation for Canadian clinics: 24/7 booking bot, intake and forms automation, patient outreach, admin automation.</p>
         <Vsl />
         <Cta className="mt-8 w-full sm:w-auto" />
-        <p className="mt-3 text-sm text-muted">Free 30-minute call · Takes 60 seconds to check</p>
+        <p className="mt-3 text-sm text-muted">Free 30-minute call · Pick a time in under a minute</p>
       </section>
 
       <section className="mx-auto mt-20 max-w-4xl px-5" aria-labelledby="get-title">
@@ -109,7 +107,6 @@ export default function Assessment({ navigate }) {
       </section>
 
       <section className="mx-auto mt-16 max-w-3xl px-5 text-center"><Cta className="w-full sm:w-auto" /></section>
-      <Survey open={open} onClose={() => setOpen(false)} navigate={navigate} />
     </FunnelShell>
   );
 }

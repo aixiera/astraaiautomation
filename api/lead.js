@@ -3,7 +3,7 @@ import { sendCapi, clientContext, originAllowed, json, readJson } from './_lib/m
 import { DEFAULT_BOOKING_URL } from '../src/shared/booking.js';
 import { EVENTS, SURVEY_CUSTOM_DATA, LEAD_CUSTOM_DATA } from '../src/tracking/events.js';
 
-// Receives the /assessment survey. Decides qualified / not, forwards the lead
+// Receives the optional prep survey on /assessment/book. Decides qualified / not, forwards the lead
 // to Alex's store (LEAD_WEBHOOK_URL: Google Sheets Apps Script, n8n, Make…),
 // and sends SurveyComplete + Lead|SurveyUnqualified to Meta CAPI when the
 // visitor consented. Survey answers are NEVER sent to Meta.
@@ -65,7 +65,8 @@ export async function POST(request) {
   }
 
   const booking = /^https:\/\//.test(process.env.GOOGLE_CALENDAR_BOOKING_URL || '') ? process.env.GOOGLE_CALENDAR_BOOKING_URL : DEFAULT_BOOKING_URL;
-  const redirectUrl = result.qualified ? booking : `/assessment/thanks?r=${result.reason === 'not_decision_maker' ? 'role' : 'fit'}`;
+  // v3: the survey is optional and never routes anyone away from booking.
+  const redirectUrl = booking;
   return json({ qualified: result.qualified, priority: result.priority, reason: result.reason, leadId: lead.leadId, redirectUrl });
 }
 

@@ -1,9 +1,8 @@
 // Headless review with the installed Microsoft Edge (playwright-core; no browser download).
 // Usage: node tools/shoot.mjs <tag>   (expects `vite preview` on :4179)
-// Writes full-page PNGs to screens/ and prints automated checks plus small
-// base64 JPEG thumbnails of the first screen (for remote review).
+// Writes full-page PNGs plus first-screen JPEGs to screens/ and prints checks.
 import { chromium } from 'playwright-core';
-import { mkdirSync } from 'node:fs';
+import { mkdirSync, writeFileSync } from 'node:fs';
 
 const tag = process.argv[2] || 'r';
 const base = 'http://127.0.0.1:4179';
@@ -14,7 +13,7 @@ const notes = [];
 
 async function open(name, path, vp, thumb) {
   const { isMobile, ...viewport } = vp;
-  const ctx = await browser.newContext({ viewport, isMobile: !!isMobile, hasTouch: !!isMobile, deviceScaleFactor: thumb ? 0.6 : 1 });
+  const ctx = await browser.newContext({ viewport, isMobile: !!isMobile, hasTouch: !!isMobile, deviceScaleFactor: 1 });
   // Never send real form emails or tracking calls from tests.
   await ctx.route(/formsubmit\.co|facebook\.(net|com)/, r => r.abort());
   // Stand-ins for Google Calendar, so tests stay offline and book nothing.
@@ -40,6 +39,8 @@ const pages = [
   ['mobile-home', '/', { width: 390, height: 844, isMobile: true }],
   ['desktop-assessment', '/assessment', { width: 1280, height: 900 }],
   ['mobile-assessment', '/assessment?utm_content=c03_optometry', { width: 390, height: 844, isMobile: true }],
+  ['desktop-book', '/assessment/book', { width: 1280, height: 900 }],
+  ['mobile-book', '/assessment/book', { width: 390, height: 844, isMobile: true }],
   ['desktop-privacy', '/privacy', { width: 1280, height: 900 }],
   ['desktop-terms', '/terms', { width: 1280, height: 900 }],
   ['desktop-thank-you', '/thank-you', { width: 1280, height: 900 }],
@@ -62,35 +63,35 @@ for (const [name, path, vp] of pages) {
   if (r.imgsNoAlt) issues.push(`${name}: ${r.imgsNoAlt} img without alt`);
   if (r.fbq !== 'undefined') issues.push(`${name}: Meta pixel loaded while tracking is off`);
   notes.push(`${name}: "${r.title}" · book buttons ${r.book.length} → ${[...new Set(r.book)].join(', ') || '-'}`);
+  if (/home|assessment$/.test(name) && r.book.some(h => h !== '/assessment/book')) issues.push(`${name}: a Book button does not go to /assessment/book (${r.book.join(', ')})`);
   await page.screenshot({ path: `screens/${tag}-${name}.png`, fullPage: true });
   await ctx.close();
 }
 
-// Funnel flows (no /api in vite preview → local qualification fallback).
-async function runSurvey(answers, contact) {
-  const { ctx, page } = await open('survey', '/assessment', { width: 390, height: 844, isMobile: true });
-  await page.getByRole('button', { name: 'Check availability' }).first().click();
-  for (const a of answers) await page.getByRole('button', { name: a, exact: true }).click();
+// Booking-first funnel (v3): Book CTAs open /assessment/book and the optional
+// survey never leaves the page or hides the calendar (no /api in vite preview).
+async function runPrep(clinic, role) {
+  const { ctx, page } = await open('prep', '/', { width: 1280, height: 900 });
+  await page.getByRole('link', { name: /Book a free assessment/ }).first().click();
+  await page.waitForURL(u => u.pathname === '/assessment/book', { timeout: 8000 });
+  await page.locator('iframe[title*="Google Calendar"]').first().waitFor({ timeout: 8000 });
+  const before = await page.locator('iframe[title*="Google Calendar"]').count();
+  await page.getByLabel('Clinic type').selectOption({ label: clinic });
+  await page.getByLabel('Your role').selectOption({ label: role });
   await page.getByLabel('First name').fill('Test');
   await page.getByLabel('Work email').fill('test@example.com');
-  await page.getByLabel('Mobile phone').fill('6045550000');
-  await page.getByLabel('Province').selectOption(contact.province);
   await page.getByRole('checkbox').check();
-  await page.getByRole('button', { name: 'See available times' }).click();
-  await page.waitForURL(u => !u.pathname.endsWith('/assessment'), { timeout: 8000 }).catch(() => {});
-  const url = new URL(page.url());
+  await page.getByRole('button', { name: 'Send my answers' }).click();
+  await page.getByText('prep for your call').waitFor({ timeout: 8000 });
+  const r = { path: new URL(page.url()).pathname, before, after: await page.locator('iframe[title*="Google Calendar"]').count() };
   await ctx.close();
-  return url.origin === new URL(base).origin ? url.pathname + url.search : url.href;
+  return r;
 }
-const q = await runSurvey(['Optometry / eye care', 'Owner', '1', 'Jane', 'Missed calls and booking'], { province: 'British Columbia' });
-notes.push(`survey qualified → ${q}`);
-if (!q.startsWith('https://calendar.app.google/')) issues.push(`qualified survey went to ${q} (expected the Google Calendar booking page)`);
-const u1 = await runSurvey(['Dental', 'Front-desk or other staff', '1', 'Other', 'Other'], { province: 'Ontario' });
-notes.push(`survey staff → ${u1}`);
-if (u1 !== '/assessment/thanks?r=role') issues.push(`staff survey went to ${u1}`);
-const u2 = await runSurvey(['Not a clinic', 'Owner', '1', 'Other', 'Other'], { province: 'British Columbia' });
-notes.push(`survey not-a-clinic → ${u2}`);
-if (u2 !== '/assessment/thanks?r=fit') issues.push(`not-a-clinic survey went to ${u2}`);
+for (const [clinic, role] of [['Optometry / eye care', 'Owner'], ['Not a clinic', 'Front-desk or other staff']]) {
+  const r = await runPrep(clinic, role);
+  notes.push(`optional survey (${clinic}, ${role}) → stayed on ${r.path}, calendar before/after ${r.before}/${r.after}`);
+  if (r.path !== '/assessment/book' || !r.before || !r.after) issues.push(`optional survey (${clinic}) left the booking page or hid the calendar`);
+}
 
 // Booking page: inline Google Calendar embed + pop-up button fallback link.
 {
@@ -101,17 +102,17 @@ if (u2 !== '/assessment/thanks?r=fit') issues.push(`not-a-clinic survey went to 
     link: [...document.querySelectorAll('a')].some(a => a.href.startsWith('https://calendar.app.google/')),
   }));
   notes.push(`book page: embed ${r.iframe ? 'yes' : 'NO'} (loading=${r.lazy}), booking link ${r.link ? 'yes' : 'NO'}`);
-  if (!r.iframe.includes('calendar.google.com/calendar/appointments/schedules/') || r.lazy !== 'lazy' || !r.link) issues.push('booking page is missing the embed or the booking link');
+  if (!r.iframe.includes('calendar.google.com/calendar/appointments/schedules/') || r.lazy !== 'eager' || !r.link) issues.push('booking page is missing the embed or the booking link');
   await page.screenshot({ path: `screens/${tag}-book.png`, fullPage: true });
   await ctx.close();
 }
 
 // Small first-screen thumbnails for remote review.
-for (const [name, path, vp] of [['thumb-desktop', '/', { width: 1280, height: 800 }], ['thumb-mobile', '/', { width: 390, height: 844, isMobile: true }]]) {
+for (const [name, path, vp] of [['thumb-desktop', '/', { width: 1440, height: 900 }], ['thumb-mobile', '/', { width: 390, height: 844, isMobile: true }], ['thumb-book', '/assessment/book', { width: 1440, height: 900 }], ['thumb-mobile-book', '/assessment/book', { width: 390, height: 844, isMobile: true }]]) {
   const { ctx, page } = await open(name, path, vp, true);
   await page.waitForTimeout(1500);
-  const buf = await page.screenshot({ type: 'jpeg', quality: 45 });
-  console.log(`THUMB ${name} ${buf.toString('base64')}`);
+  const buf = await page.screenshot({ type: 'jpeg', quality: 82 });
+  writeFileSync(`screens/${tag}-${name}.jpg`, buf);
   await ctx.close();
 }
 await browser.close();

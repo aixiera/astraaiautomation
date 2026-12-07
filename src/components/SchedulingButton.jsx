@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { CalendarCheck } from 'lucide-react';
 import { BOOKING_EMBED_URL, BOOKING_URL } from '../config.js';
+import { track } from '../analytics.js';
 
 // Google's pop-up scheduling button, restyled to the brand (see .astra-gcal in
 // index.css). Google's script is loaded only when the button scrolls into view.
@@ -43,7 +44,7 @@ export default function SchedulingButton({ label = 'Book a free assessment', url
     return () => io.disconnect();
   }, [url, label]);
   return (
-    <div ref={wrap} className={`astra-gcal inline-flex ${className}`}>
+    <div ref={wrap} onClickCapture={() => track('bookingIntent', { content_name: 'assessment_booking', content_category: 'assessment' })} className={`astra-gcal inline-flex ${className}`}>
       <span ref={target} />
       {!ready && (
         <a href={BOOKING_URL} className="inline-flex min-h-14 items-center gap-2 rounded-full bg-accent px-8 text-lg font-semibold text-[#061018] hover:bg-accent-strong">

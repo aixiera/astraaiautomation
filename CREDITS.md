@@ -9,6 +9,10 @@
 | Animation | GSAP — https://gsap.com (free standard license incl. SplitText) · Motion — https://motion.dev | GSAP Standard License · MIT |
 | Icons | Lucide — https://lucide.dev · Hugeicons free set — https://hugeicons.com | ISC · MIT |
 | Fonts | DM Sans, Manrope via Fontsource — https://fontsource.org | SIL OFL 1.1 |
+| Mono font | Geist Mono by Vercel via Fontsource (`@fontsource/geist-mono`) — https://fontsource.org/fonts/geist-mono | SIL OFL 1.1 |
+| Tech UI patterns (border beam, marquee, grid pattern, shine button) | Magic UI — https://magicui.design / https://github.com/magicuidesign/magicui, re-implemented as plain CSS in `src/index.css` and `src/components/fx/` | MIT |
+| Grain texture | `public/noise.svg`, an SVG feTurbulence filter written for this site (self-hosted) | Owned by Astra AI Automation |
+| Hero console, WordCycle | Written for this site (`src/components/fx/`); icons from Lucide | Owned by Astra AI Automation · ISC |
 | Meta Pixel base code | Meta Events Manager snippet — https://developers.facebook.com/docs/meta-pixel/get-started | Meta Platform Terms |
 | Conversions API payload | https://developers.facebook.com/docs/marketing-api/conversions-api (Graph API v27.0) | Meta Platform Terms |
 | Screenshot QA | `playwright-core` with the installed Microsoft Edge — https://github.com/microsoft/playwright | Apache-2.0 |

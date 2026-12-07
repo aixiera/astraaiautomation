@@ -11,6 +11,7 @@ export const EVENTS = {
   lead:           { name: 'Lead',              prefix: 'lead_',    server: true },  // qualified only
   unqualified:    { name: 'SurveyUnqualified', prefix: 'su_',      server: true },
   contact:        { name: 'Contact',           prefix: 'contact_', server: true },  // homepage form
+  bookingIntent:  { name: 'BookingIntent',     prefix: 'bi_',      server: false }, // booking pop-up button click (v3 placeholder)
   // No Schedule event at launch (spec v2): Google Calendar booking pages can't
   // redirect back or send a webhook. Bookings are reconciled by hand daily.
   // Optional later: offline upload as Schedule with id sched_<calendarEventId>.

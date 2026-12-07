@@ -9,7 +9,7 @@ Stack: React 19 + Vite + Tailwind CSS v4 + 20 React Bits components (`src/compon
 |---|---|
 | `/` | Main site (5 nav tabs) |
 | `/assessment` | Ad landing page (no nav), headline swaps by `utm_content` (c01–c04), full-screen qualifying survey |
-| `/assessment/book` | Qualified-lead fallback when `BOOKING_URL` is not set yet |
+| `/assessment/book` | Booking page: Google Calendar schedule visible at once, optional prep survey beside it (every Book button lands here) |
 | `/assessment/thanks` | Unqualified result (`?r=role` share with owner, `?r=fit` not a fit) |
 | `/thank-you` | Optional confirmation page (homepage form) |
 | `/privacy`, `/terms` | Legal (BC PIPA, PIPEDA, CASL, Quebec Law 25) |
@@ -17,7 +17,7 @@ Stack: React 19 + Vite + Tailwind CSS v4 + 20 React Bits components (`src/compon
 ## Settings (`src/config.js`)
 | Constant | What it does |
 |---|---|
-| `BOOKING_URL` | Google Calendar appointment booking page (`src/shared/booking.js`). Every "Book a free assessment" button opens the `/assessment` survey; qualified leads are then sent here in the same tab. |
+| `BOOKING_URL` | Google Calendar appointment booking page (`src/shared/booking.js`). Every "Book a free assessment" button opens `/assessment/book` (calendar first, survey optional). Tracking events: `docs/tracking-v3.md` |
 | `BOOKING_EMBED_URL` | Embeddable (`?gv=true`) version of the same schedule, used by `<BookingEmbed />` (inline iframe) and `<SchedulingButton />` (Google's pop-up button, brand-styled, loads on scroll, falls back to a plain link). Both are on `/assessment/book`. |
 | `CONTACT_EMAIL` | FormSubmit destination for the contact form and survey alerts. |
 | `VSL_URL`, `VSL_POSTER` | Optional landing-page video. Fires `VSLPlay`. |

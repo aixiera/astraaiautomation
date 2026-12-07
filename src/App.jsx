@@ -35,6 +35,7 @@ const TITLES = {
 const DESCRIPTIONS = {
   '/': 'AI automation for Canadian clinics: 24/7 booking, intake forms, patient recalls and admin work. Based in BC. Book a free assessment.',
   '/assessment': 'Free AI opportunity assessment for Canadian clinics. Pay only once results are proven.',
+  '/assessment/book': 'Book a free 30-minute AI opportunity assessment on Google Meet.',
   '/privacy': 'How Astra AI Automation handles personal information under BC PIPA, PIPEDA and CASL.',
   '/terms': 'Terms for using astraaiautomation.com and requesting a free assessment.',
 };
@@ -108,7 +109,7 @@ export default function App() {
       <p className="mt-4 text-muted">That page doesn’t exist.</p>
       <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
         <a href="/" className="rounded-full bg-accent px-5 py-3 font-semibold text-[#061018]">Back to home</a>
-        <a href="/#contact" className="rounded-full border border-line px-5 py-3 font-semibold text-fg hover:border-accent">Book a free assessment</a>
+        <a href="/assessment/book" className="rounded-full border border-line px-5 py-3 font-semibold text-fg hover:border-accent">Book a free assessment</a>
       </div>
     </main>
   );

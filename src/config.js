@@ -5,7 +5,7 @@
 import { DEFAULT_BOOKING_URL, DEFAULT_BOOKING_EMBED_URL } from './shared/booking.js';
 
 // BOOKING: Alex's Google Calendar appointment schedule (Google Meet).
-// Qualified survey leads are sent here in the same tab. Change the link in
+// Every Book button opens /assessment/book, which shows this schedule. Change the link in
 // src/shared/booking.js, or override with the VITE_ env vars in Vercel.
 // Google cannot redirect back or send a webhook after a booking, so no
 // Schedule event fires.
@@ -31,9 +31,9 @@ export const META_PIXEL_ID = import.meta.env.VITE_META_PIXEL_ID || '';
 export const META_CAPI_ENABLED = import.meta.env.VITE_META_CAPI_ENABLED === 'true';
 
 export const BOOKING_READY = /^https:\/\//.test(BOOKING_URL);
-// Every "Book a free assessment" button starts the qualifying survey; only
-// qualified leads continue to BOOKING_URL (spec v2 funnel).
-export const bookingHref = '/assessment';
+// Every "Book a free assessment" button goes straight to the booking page,
+// where the calendar is visible at once and the survey is optional (v3).
+export const bookingHref = '/assessment/book';
 
 export const NAV = [
   { label: 'Services', href: '/#services' },
