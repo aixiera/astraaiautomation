@@ -1,0 +1,226 @@
+{
+  "project": "React Bits",
+  "author": "David Haz",
+  "repository": "https://github.com/DavidHDev/react-bits",
+  "commit": "c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3",
+  "retrieved": "2026-12-06",
+  "license": "MIT + Commons Clause License Condition v1.0",
+  "files": [
+    {
+      "local": "AnimatedContent/AnimatedContent.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/AnimatedContent/AnimatedContent.jsx",
+      "sha256": "f18acb24614948733f8351479f03a06d3052ddacfb291e4cbaccead58499bab2",
+      "modified": false
+    },
+    {
+      "local": "Aurora/Aurora.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/Aurora/Aurora.css",
+      "sha256": "a27157d447e395fed72a20a35149f0afb8addae074e0a20503bea2cc90f3e7fd",
+      "modified": false
+    },
+    {
+      "local": "Aurora/Aurora.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/Aurora/Aurora.jsx",
+      "sha256": "bd465a31d1104d2fc383e77b48fecbebce91532ed6aabf2000db5e959f219867",
+      "modified": false
+    },
+    {
+      "local": "CardNav/CardNav.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/CardNav/CardNav.css",
+      "sha256": "e3bedd5caaaaa0b0bcc5f11dcd7dce381986832465d6ec6ae4e03542d4023a56",
+      "modified": false
+    },
+    {
+      "local": "CardNav/CardNav.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/CardNav/CardNav.jsx",
+      "sha256": "632f19997de58437becfed5beb0af36dba804796ce80318aea5e739deca96c9c",
+      "modified": false
+    },
+    {
+      "local": "Carousel/Carousel.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/Carousel/Carousel.css",
+      "sha256": "507127fe2727b95592f95d448c8d40ba3c5d155f98bb6e86f01ac896290fa9e0",
+      "modified": false
+    },
+    {
+      "local": "Carousel/Carousel.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/Carousel/Carousel.jsx",
+      "sha256": "8b21f3b9eaba6b69542efe024441e34d61c2cb8517a33bead6bff800e10c46a9",
+      "modified": false
+    },
+    {
+      "local": "Counter/Counter.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/Counter/Counter.css",
+      "sha256": "9f224c728e16bb2b4137cd0e5a3ff370043bc9c838450fa8aaed89e190a8a6f8",
+      "modified": false
+    },
+    {
+      "local": "Counter/Counter.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/Counter/Counter.jsx",
+      "sha256": "25e98c26331ef7b6b4326c48b7540feb1a2208b09160c7f2b96e4fbf146522f8",
+      "modified": false
+    },
+    {
+      "local": "CountUp/CountUp.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/CountUp/CountUp.jsx",
+      "sha256": "7c3d3b6cdbd6957484fd7f3a2149d9cd56ad3e4df11437e09dcfa84225b648e3",
+      "modified": false
+    },
+    {
+      "local": "ElasticSlider/ElasticSlider.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/ElasticSlider/ElasticSlider.css",
+      "sha256": "d8100920e206730135f681eaca4512b468def2249f0126bd99de1e774be18ac8",
+      "modified": false
+    },
+    {
+      "local": "ElasticSlider/ElasticSlider.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/ElasticSlider/ElasticSlider.jsx",
+      "sha256": "df3d86edcea6c2245b02962bd97d9a46c9c2e37db329f3bb221216dae5dc9ae6",
+      "modified": false
+    },
+    {
+      "local": "FadeContent/FadeContent.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/FadeContent/FadeContent.jsx",
+      "sha256": "8311fcc4f3172ce66d7e0017ccdce19c8bf58c2a286425e974cd16820f8edb82",
+      "modified": false
+    },
+    {
+      "local": "GlassSurface/GlassSurface.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/GlassSurface/GlassSurface.css",
+      "sha256": "9df1c000a0549922af25b297593c3de9ef3aebe37b7944965957497825f223db",
+      "modified": false
+    },
+    {
+      "local": "GlassSurface/GlassSurface.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/GlassSurface/GlassSurface.jsx",
+      "sha256": "c51ea58cb105e26f8b163dd1ab2566a95862e583aa52e64b481a0a90ab7dc8db",
+      "modified": false
+    },
+    {
+      "local": "GradientText/GradientText.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/GradientText/GradientText.css",
+      "sha256": "9ff55e744f20f542c810577403c3fd3d1baba0210e4ab1fa5fa0bb1e28fb0c89",
+      "modified": false
+    },
+    {
+      "local": "GradientText/GradientText.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/GradientText/GradientText.jsx",
+      "sha256": "a4bf9d9a86e153239aabe4cbb3ed4566b72ad150a3e24c956866deb83e351f3f",
+      "modified": false
+    },
+    {
+      "local": "LogoLoop/LogoLoop.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/LogoLoop/LogoLoop.css",
+      "sha256": "f6fa424e4c054e7418043edaa59e3204daf241587a8db557216d34d2abfa5cac",
+      "modified": false
+    },
+    {
+      "local": "LogoLoop/LogoLoop.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/LogoLoop/LogoLoop.jsx",
+      "sha256": "322c2f94b95dc96fc6b59d04de525f05d254d4c6a0a58925e348dedd9ff63311",
+      "modified": false
+    },
+    {
+      "local": "MagicBento/MagicBento.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/MagicBento/MagicBento.css",
+      "sha256": "5ccc3d3d1a9eb9899635eef390a524428622a66e190e573e1d212e71fb1d1cb6",
+      "modified": false
+    },
+    {
+      "local": "MagicBento/MagicBento.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/MagicBento/MagicBento.jsx",
+      "sha256": "e859218916383eedccc6a049b4aadd6efb1e588c5a73c55c2fc50e6f6490e492",
+      "modified": false
+    },
+    {
+      "local": "PillNav/PillNav.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/PillNav/PillNav.css",
+      "sha256": "dd278611d6134fac392c87cc79594d258c0c1f7d45ea85c51ffaf7841501b7c6",
+      "modified": false
+    },
+    {
+      "local": "PillNav/PillNav.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/PillNav/PillNav.jsx",
+      "sha256": "7c69d0ebff0128c8249af30c84f3fed63adf18f3b067beeb148dd4333883f7b2",
+      "modified": false
+    },
+    {
+      "local": "RotatingText/RotatingText.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/RotatingText/RotatingText.css",
+      "sha256": "9d77b26466ede85569dc01da9e44b60fb3337023c850c309a6efe9e231183f83",
+      "modified": false
+    },
+    {
+      "local": "RotatingText/RotatingText.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/RotatingText/RotatingText.jsx",
+      "sha256": "176bcf8ecd215441b85756e607df91e73cf37ba401dd21fdca4302bac9f7676a",
+      "modified": false
+    },
+    {
+      "local": "ScrollStack/ScrollStack.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/ScrollStack/ScrollStack.css",
+      "sha256": "64b2bf8c66a1958e0405ed6b885086562e635c22f0f1f79950806661d5470013",
+      "modified": false
+    },
+    {
+      "local": "ScrollStack/ScrollStack.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/ScrollStack/ScrollStack.jsx",
+      "sha256": "e73d47bae2967bf5f4051a8600387ff460dc381a2c8c571c76d28f42aa970292",
+      "modified": false
+    },
+    {
+      "local": "Silk/Silk.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/Silk/Silk.css",
+      "sha256": "7dcec7af659220ed8a3f631f300ea636e0d9007dd9ed014b8968be6015462791",
+      "modified": false
+    },
+    {
+      "local": "Silk/Silk.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Backgrounds/Silk/Silk.jsx",
+      "sha256": "d707f95ada86855e33109c72d98cb6c514cecabdb4d3c589c6d8fc46b7f07ad2",
+      "modified": false
+    },
+    {
+      "local": "SplitText/SplitText.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/SplitText/SplitText.jsx",
+      "sha256": "f3b9433ce28aa703f4ea6c4e7a7d023aa91de3f4b21002fc99477ea095c932b1",
+      "modified": false
+    },
+    {
+      "local": "SpotlightCard/SpotlightCard.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/SpotlightCard/SpotlightCard.css",
+      "sha256": "b646b7da4bb46f0a4d819d0af275804c49a845a5c2dc848700aaf9282db13a92",
+      "modified": false
+    },
+    {
+      "local": "SpotlightCard/SpotlightCard.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/SpotlightCard/SpotlightCard.jsx",
+      "sha256": "e0b91ba07c173c98b87b44ec451d0243fe0a3edc67864e2779ad8507d455af67",
+      "modified": false
+    },
+    {
+      "local": "Stepper/Stepper.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/Stepper/Stepper.css",
+      "sha256": "417223c9c56157b27bae7d7214e3fb3a3c8da65e69c6935c6a199fc22b151436",
+      "modified": false
+    },
+    {
+      "local": "Stepper/Stepper.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/Stepper/Stepper.jsx",
+      "sha256": "9df93b5e34b767652dccd0cd56341a66792db742278310958d38bd4700fb4225",
+      "modified": false
+    },
+    {
+      "local": "TiltedCard/TiltedCard.css",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/TiltedCard/TiltedCard.css",
+      "sha256": "6214acb092fd97b67af30712ae7d53590bd65ee695c79867410dbed68a042904",
+      "modified": false
+    },
+    {
+      "local": "TiltedCard/TiltedCard.jsx",
+      "upstream": "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Components/TiltedCard/TiltedCard.jsx",
+      "sha256": "c6883584dcae9752f8f72c04eacdd4ab085048d8b4b27490ea2e61090ec9704d",
+      "modified": false
+    }
+  ]
+}

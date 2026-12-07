@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #07090c;
+  --color-panel: #0d1117;
+  --color-panel-2: #121821;
+  --color-line: rgb(255 255 255 / 0.09);
+  --color-fg: #eef2f6;
+  --color-muted: #a3b0bc;
+  --color-accent: #6e9dc0;
+  --color-accent-strong: #8fbbdb;
+  --color-accent-deep: #3f6f93;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 96px; background: var(--color-ink); color-scheme: dark; }
+  body { @apply bg-ink text-fg font-sans antialiased; }
+  h1, h2, h3 { @apply font-display tracking-tight; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 2px solid var(--color-accent-strong); outline-offset: 3px; border-radius: 6px; }
+  ::selection { background: var(--color-accent); color: #061018; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+.section { @apply mx-auto w-full max-w-6xl px-5 py-20 sm:px-8 md:py-28; }
+.eyebrow { @apply mb-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-accent-strong; }
+.h2 { @apply text-3xl font-semibold leading-tight text-fg sm:text-4xl md:text-5xl; }
+.lead { @apply mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-lg; }
+.card { @apply rounded-2xl border border-line bg-panel; }
+.field { @apply mt-1.5 w-full rounded-xl border border-line bg-ink/70 px-3.5 py-3 text-fg placeholder:text-muted/60 focus:border-accent focus:outline-none; }
+.label { @apply block text-sm font-medium text-fg/90; }
+
+/* React Bits overrides for the dark brand */
+.scroll-stack-card { height: auto !important; min-height: 0 !important; }
+.magic-bento-card { min-height: 100%; }
+.scroll-stack-card { background: linear-gradient(160deg, #121a24, #0b0f15) !important; color: var(--color-fg) !important; padding: 2rem !important; }
+@media (min-width: 768px) { .scroll-stack-card { padding: 2.5rem !important; } }
+html, body { overflow-x: clip; }
+.elastic-slider { width: 100% !important; }
+.elastic-slider > * { width: 100%; }

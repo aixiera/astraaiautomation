@@ -1,0 +1,20 @@
+import LazyBackground from '../components/LazyBackground.jsx';
+import BookButton from '../components/BookButton.jsx';
+import GradientText from '../components/reactbits/GradientText/GradientText.jsx';
+
+export default function FinalCTA() {
+  return (
+    <section className="relative isolate mx-auto my-10 max-w-6xl overflow-hidden rounded-[32px] border border-line px-6 py-20 text-center sm:mx-8 sm:px-12 md:py-28 xl:mx-auto">
+      <LazyBackground type="silk" color="#2c4a63" sheenColor="#9cc3e0" speed={2.5} scale={1} noiseIntensity={1.2} mouseInteraction={false} clickRipple={false} intro={false} dpr={1}
+        fallback="linear-gradient(135deg,#1c3347,#0b1118 60%,#24405a)" />
+      <div className="absolute inset-0 bg-ink/45" aria-hidden="true" />
+      <div className="relative">
+        <h2 className="mx-auto max-w-3xl text-3xl font-bold leading-tight text-fg sm:text-5xl">
+          Find the hours your clinic is losing. <GradientText colors={['#8fbbdb', '#ffffff', '#6e9dc0']} animationSpeed={9} className="!mx-0 inline">Free.</GradientText>
+        </h2>
+        <p className="mx-auto mt-5 max-w-xl text-lg text-fg/80">A 30-minute call with a clear answer on what to automate first.</p>
+        <BookButton size="lg" className="mt-9" />
+      </div>
+    </section>
+  );
+}

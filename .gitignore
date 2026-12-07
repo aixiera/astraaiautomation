@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
+.private/
+.codex/
+artifacts/
+screens/
+*.log
+*.pdf
+*.docx
+Thumbs.db
