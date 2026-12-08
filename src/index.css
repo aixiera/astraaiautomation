@@ -101,10 +101,12 @@ body::after { content: ''; position: fixed; inset: 0; z-index: 90; pointer-event
 .btn-shine:hover::after { transform: translateX(120%); }
 
 .word-cycle { position: relative; display: inline-grid; vertical-align: bottom; overflow: hidden; white-space: nowrap; }
-.word-cycle__item { grid-area: 1 / 1; opacity: 0; transform: translateY(0.45em); }
-/* Incoming word fades in at once; the outgoing word holds 150 ms, then fades, so the pill is never empty. */
-.word-cycle__item.is-active { opacity: 1; transform: none; z-index: 2; transition: opacity 0.45s ease, transform 0.5s cubic-bezier(0.23, 1, 0.32, 1); }
-.word-cycle__item.is-leaving { opacity: 0; transform: translateY(-0.45em); z-index: 1; transition: opacity 0.35s ease 0.15s, transform 0.5s cubic-bezier(0.23, 1, 0.32, 1); }
+.word-cycle__item { grid-area: 1 / 1; opacity: 0; transform: translateY(105%); }
+/* Slot-style swap inside the clipped pill: the incoming word slides up into place while the
+   outgoing word slides up and out at the same speed, so the words never overlap and the pill is
+   never empty. The outgoing word only fades after it has left the pill. */
+.word-cycle__item.is-active { opacity: 1; transform: none; z-index: 2; transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1), opacity 0.2s ease; }
+.word-cycle__item.is-leaving { opacity: 0; transform: translateY(-105%); z-index: 1; transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1), opacity 0.15s linear 0.45s; }
 
 .marquee { display: flex; gap: 2.5rem; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
 .marquee__track { display: flex; flex-shrink: 0; gap: 2.5rem; min-width: 100%; justify-content: space-around; animation: marquee 40s linear infinite; }

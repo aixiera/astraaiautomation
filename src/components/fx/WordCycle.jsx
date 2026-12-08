@@ -4,8 +4,8 @@ import useReducedMotion from '../../hooks/useReducedMotion.js';
 // Word rotator that can never show an empty pill.
 // - Every word sits in the same grid cell, so the pill is always as wide as the
 //   longest word (plus a min-width floor) and never changes size.
-// - The incoming word starts fading in immediately; the outgoing word holds for
-//   150 ms before it fades out, so at every instant at least one word is >= ~50 % opaque.
+// - Slot-style swap: the incoming word slides in as the outgoing word slides out of the
+//   clipped pill (see .word-cycle__item in index.css), so the pill is never empty.
 // - Reduced motion shows the first word and never rotates.
 // Screen readers get the full list once.
 export default function WordCycle({ words, interval = 2600, className = '' }) {
