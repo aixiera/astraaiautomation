@@ -19,7 +19,7 @@ export default function Showcase() {
         </FadeContent>
         <div className="mt-12">
           {rich ? (
-            <div className="showcase-stage relative h-[26rem] md:h-[30rem]">
+            <div className="showcase-stage relative h-[26rem] md:h-[46rem]">
               <CircularCarousel
                 items={SHOWCASE}
                 preset={SHOWCASE_OPTIONS.preset}

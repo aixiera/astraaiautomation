@@ -51,4 +51,4 @@ export const SHOWCASE = [
 ];
 
 // Non-photo settings for the carousel; change freely.
-export const SHOWCASE_OPTIONS = { cardWidth: 250, aspectRatio: 0.8, gap: 40, speed: 10, preset: 'cylinder' };
+export const SHOWCASE_OPTIONS = { cardWidth: 380, aspectRatio: 0.8, gap: 56, speed: 10, preset: 'cylinder' };
