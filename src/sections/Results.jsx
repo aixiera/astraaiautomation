@@ -1,10 +1,11 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { Factory, Clock, Lock, Scale, Users, KeyRound } from 'lucide-react';
 import CountUp from '../components/reactbits/CountUp/CountUp.jsx';
 import Counter from '../components/reactbits/Counter/Counter.jsx';
 import ElasticSlider from '../components/reactbits/ElasticSlider/ElasticSlider.jsx';
 import FadeContent from '../components/reactbits/FadeContent/FadeContent.jsx';
 import AnimatedContent from '../components/reactbits/AnimatedContent/AnimatedContent.jsx';
+import LazyScene from '../components/fx/LazyScene.jsx';
 
 const SHARE = 0.5; // estimate: half of repetitive admin automated
 
@@ -14,7 +15,7 @@ function Calculator() {
   const savedWeek = hours * SHARE;
   const yearly = Math.round(savedWeek * rate * 48);
   return (
-    <div className="card p-6 sm:p-8">
+    <div className="card card-solid p-6 sm:p-8">
       <h3 className="text-xl font-semibold text-fg">Estimate your clinic’s savings</h3>
       <p className="mt-1 text-sm text-muted">Move the sliders to match your front desk.</p>
       <div className="mt-6 space-y-6">
@@ -50,14 +51,39 @@ const TRUST = [
 ];
 
 export default function Results() {
+  // The laser beam splashes onto the top edge of this block (surfaceRef).
+  const proofRef = useRef(null);
   return (
-    <section id="results" className="section" aria-labelledby="results-title">
+    <section id="results" className="relative isolate overflow-hidden" aria-labelledby="results-title">
+      <LazyScene
+        scene="laser"
+        minWidth={1024}
+        surfaceRef={proofRef}
+        beamPosition={0.72}
+        color="#6e9dc0"
+        intensity={1.25}
+        beamWidth={1.2}
+        flare={1.1}
+        spread={1.2}
+        fog={0.12}
+        dust={0.8}
+        streaks={1}
+        dots={0.5}
+        pulse={0.8}
+        speed={0.9}
+        mouseInteraction={false}
+        intro
+        dpr={1.25}
+        fallback={<div className="laser-static absolute inset-0" />}
+      />
+      <div className="results-scrim pointer-events-none absolute inset-0" aria-hidden="true" />
+      <div className="section relative z-10">
       <FadeContent duration={0.6}>
-        <span className="eyebrow">Results</span>
+        <span className="eyebrow eyebrow--ice">Results</span>
         <h2 id="results-title" className="h2 max-w-3xl">Proven on real paperwork.</h2>
       </FadeContent>
-      <div className="mt-12 grid gap-6 lg:grid-cols-2">
-        <AnimatedContent distance={24} duration={0.7} className="card relative overflow-hidden p-6 sm:p-8">
+      <div ref={proofRef} className="proof-block mt-20 grid gap-6 pt-6 lg:mt-28 lg:grid-cols-2">
+        <AnimatedContent distance={24} duration={0.7} className="card card-solid relative overflow-hidden p-6 sm:p-8">
           <div className="absolute -right-16 -top-16 size-56 rounded-full bg-accent/20 blur-3xl" aria-hidden="true" />
           <span className="inline-flex items-center gap-2 rounded-full border border-line px-3 py-1 text-xs text-muted"><Factory className="size-3.5" aria-hidden="true" />Case study · paper manufacturer</span>
           <div className="mt-6 flex items-end gap-2 font-display font-bold text-fg">
@@ -80,12 +106,13 @@ export default function Results() {
       </div>
       <div id="trust" className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {TRUST.map(({ icon: Icon, title, text }) => (
-          <div key={title} className="card p-6">
+          <div key={title} className="card card-solid p-6">
             <Icon className="size-6 text-accent" aria-hidden="true" />
             <h3 className="mt-4 text-lg font-semibold text-fg">{title}</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted">{text}</p>
           </div>
         ))}
+      </div>
       </div>
     </section>
   );

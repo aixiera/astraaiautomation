@@ -8,7 +8,7 @@ export default function Footer() {
     <footer className="border-t border-line bg-panel/40">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:px-8 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <Logo />
+          <Logo electric />
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">AI automation for Canadian clinics. Based in British Columbia.</p>
           <a href={`mailto:${CONTACT_EMAIL}`} className="mt-3 inline-block text-sm text-accent-strong hover:underline">{CONTACT_EMAIL}</a>
         </div>

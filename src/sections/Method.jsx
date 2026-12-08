@@ -24,7 +24,7 @@ export default function Method() {
       <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr]">
         <div className="lg:sticky lg:top-28 lg:self-start">
           <FadeContent duration={0.6}>
-            <span className="eyebrow">How it works</span>
+            <span className="eyebrow eyebrow--indigo">How it works</span>
             <h2 id="method-title" className="h2">Four steps. No risk to you.</h2>
             <p className="lead">You see the plan and the target before any work starts.</p>
             <div className="mt-8 rounded-2xl border border-accent/40 bg-accent/10 p-6">
@@ -40,7 +40,7 @@ export default function Method() {
               <div className="flex items-start gap-5">
                 <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-accent/15 text-accent-strong sm:size-12"><Icon className="size-5 sm:size-6" aria-hidden="true" /></span>
                 <div>
-                  <span className="text-sm font-semibold text-accent">Step {n}</span>
+                  <span className="text-sm font-semibold text-indigo">Step {n}</span>
                   <h3 className="mt-1 text-2xl font-semibold text-fg">{title}</h3>
                   <p className="mt-2 leading-relaxed text-muted">{text}</p>
                 </div>

@@ -26,7 +26,7 @@ export default function Header() {
       <div className="mx-auto hidden max-w-6xl px-5 pt-4 md:block">
         <GlassSurface width="100%" height={68} borderRadius={22} refraction={false} backgroundOpacity={0.55} blur={14} className="!w-full">
           <div className="flex w-full items-center justify-between gap-4 px-4">
-            <Logo />
+            <Logo electric />
             <PillNav items={NAV} activeHref={active} theme="dark" surface="solid" layout="joined" size="sm" intro={false} indicator="none" collapse="never" highlightColor="#6e9dc0" highlightTextColor="#061018" barColor="rgba(255,255,255,0.04)" textColor="#d7e1ea" ariaLabel="Main navigation" />
             <BookButton size="sm" />
           </div>

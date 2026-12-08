@@ -6,6 +6,8 @@ import ClinicStrip from './sections/ClinicStrip.jsx';
 import Problem from './sections/Problem.jsx';
 import Services from './sections/Services.jsx';
 import Optometry from './sections/Optometry.jsx';
+import Clinicians from './sections/Clinicians.jsx';
+import Showcase from './sections/Showcase.jsx';
 import Method from './sections/Method.jsx';
 import Results from './sections/Results.jsx';
 import FAQ from './sections/FAQ.jsx';
@@ -90,13 +92,15 @@ export default function App() {
       <main id="main">
         <Hero />
         <ClinicStrip />
-        <Problem />
+        <div className="band band-ember"><Problem /></div>
         <Services />
-        <Optometry />
-        <Method />
+        <div className="band band-mist"><Optometry /></div>
+        <Clinicians />
+        <div className="band band-indigo"><Method /></div>
+        <Showcase />
         <Results />
-        <FAQ />
-        <Contact navigate={navigate} />
+        <div className="band band-mist"><FAQ /></div>
+        <div className="band band-deep"><Contact navigate={navigate} /></div>
         <FinalCTA />
       </main>
     );

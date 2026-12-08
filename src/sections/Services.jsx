@@ -1,5 +1,6 @@
 import { CalendarClock, ClipboardList, BellRing, Database } from 'lucide-react';
 import MagicBento from '../components/reactbits/MagicBento/MagicBento.jsx';
+import LazyScene from '../components/fx/LazyScene.jsx';
 import FadeContent from '../components/reactbits/FadeContent/FadeContent.jsx';
 import { useEffect, useState } from 'react';
 import useReducedMotion from '../hooks/useReducedMotion.js';
@@ -52,6 +53,20 @@ export default function Services() {
     return () => mq.removeEventListener('change', on);
   }, []);
   return (
+    <div className="band band-deep">
+      <LazyScene
+        scene="waves"
+        minWidth={768}
+        preset="silk"
+        color="#6e9dc0"
+        backgroundColor="#00000000"
+        opacity={0.5}
+        fade="edges"
+        fadeSize={0.6}
+        interactive={false}
+        intro={false}
+        fallback={<div className="waves-static absolute inset-0" />}
+      />
     <section id="services" className="section" aria-labelledby="services-title">
       <FadeContent duration={0.6}>
         <span className="eyebrow">What we automate</span>
@@ -77,5 +92,6 @@ export default function Services() {
         />
       </div>
     </section>
+    </div>
   );
 }
