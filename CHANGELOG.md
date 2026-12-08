@@ -95,3 +95,16 @@ Requested by Alex: more tech-style UI (reference: nateherk.com), the zero-risk p
 ## Call length: 15 minutes (Alex approved, Dec 7, 2026)
 - Alex's Google Calendar schedule is "Free 15-min Consultation", so every "30 min" / "30-minute" mention of the free assessment call now says 15 minutes: the hero stat strip, the hero guarantee line (the wording and `/terms` link stay as they were), Method, Contact, Final CTA, FAQ, the `/assessment` page, the booking page facts, and the `/assessment/book` meta description.
 - Merged `redesign` into `main` and deployed to production with Alex's approval.
+
+## Visual v4 (preview only, branch `visual-v4`, Dec 7, 2026)
+1. Hero rotating clinic word can no longer render as an empty pill: all words share one grid cell with a fixed min-width, the incoming word fades in while the outgoing word holds 150 ms, so one word is always visible; reduced motion shows the first word only.
+2. Alex's React Bits pieces, all lazy-loaded in their own chunks (`src/components/fx/LazyScene.jsx`), started only near the viewport and unmounted offscreen (IntersectionObserver), skipped for reduced motion, data-saver, low-end devices (<= 2 GB / <= 2 threads), no WebGL2 and phones (static CSS/image fallback instead), tinted to the steel-blue palette:
+   - Gradient ASCII: hero background (with a scrim that keeps the headline AA).
+   - Pattern Waves: Services background.
+   - Laser Flow: Results / case-study (12h to 3h) background.
+   - Dither Veil: new "Clinician-first" section over a Pexels clinician photo.
+   - Circular Carousel: new "From the exam room to the front desk" showcase, 4 Pexels placeholder photos, configured in `src/config/showcase.js`.
+   - Electric Logo: subtle arcs around the Astra mark in header and footer (desktop only; static logo always underneath).
+3. Color system: steel core (#07090C ink, #6E9DC0 brand with #3F6F93 / #8FBBDB / #CFE3F2 ramp) plus three secondaries used sparingly: mint #7FD1C4 (clinical), amber #E8C27A (cost / attention), indigo #9AA8F5 (process). Each section now has its own band tone (ember, deep, mist, steel, indigo) so the page alternates instead of being one flat black; all text colors >= 8:1 on ink.
+4. Asset research: 25 candidates from Dribbble free-assets, Figma Community and React Bits, 10 used, all commercially licensed: see `docs/assets-v4.md`.
+5. New dependency: none beyond `ogl` (needed by the WebGL React Bits pieces). `npm audit`: 0 vulnerabilities.

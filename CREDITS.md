@@ -18,3 +18,8 @@
 | Screenshot QA | `playwright-core` with the installed Microsoft Edge — https://github.com/microsoft/playwright | Apache-2.0 |
 | Legal page structure | Modeled on the section structure of https://kairuibi.com/legal/privacy.html and /terms.html; text written fresh for BC PIPA, PIPEDA, CASL and Quebec Law 25 | — |
 | Logo | Alex's own file (`public/logo-original.png`), resized for favicon/OG | Owned by Astra AI Automation |
+| Visual v4 React Bits pieces: Gradient ASCII, Pattern Waves, Laser Flow, Dither Veil, Circular Carousel, Electric Logo | React Bits by David Haz — https://reactbits.dev · https://github.com/DavidHDev/react-bits (re-tinted to the brand palette; see `src/components/reactbits/LICENSE.md`) | MIT + Commons Clause (fine on our own site; the components may not be sold or resold) |
+| WebGL helper | `ogl` — https://github.com/oframe/ogl | MIT |
+| Clinician photo (`public/media/clinician.*`) | RDNE Stock project / Pexels — https://www.pexels.com/photo/6129500/ | Pexels License — https://www.pexels.com/license/ |
+| Showcase placeholder photos (`public/showcase/`) | Fernando Capetillo (34093126), Ksenia Chernaya (5766564), Pavel Danilyuk (5996694, 7108284) / Pexels — https://www.pexels.com/photo/<id>/ | Pexels License — https://www.pexels.com/license/ |
+| Asset research for v4 (25 candidates, 10 used) | `docs/assets-v4.md` | per row |

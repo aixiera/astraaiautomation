@@ -50,3 +50,10 @@ npm run check:api           # qualification rules + API body guard only
 - `SECURITY.md`: npm audit result and dependency policy.
 - `CREDITS.md`: templates, components and licenses.
 - `CHANGELOG.md`: the five improvement rounds.
+
+## Swapping the showcase (circular carousel) photos
+
+1. Put your photo in `public/showcase/` (portrait 4:5, about 800x1000 px, under ~120 KB; WebP or JPG).
+2. Open `src/config/showcase.js` and change the `src` of an entry to `/showcase/your-file.webp`. Update `alt` (what the photo shows), `title` / `subtitle` (caption) and `credit` / `license` (use "Astra AI Automation" for your own photos).
+3. To add a photo, copy one object in the `SHOWCASE` array; to remove one, delete its object. 3 to 10 photos work best.
+4. Commit and push; Vercel rebuilds. Delete the old placeholder files from `public/showcase/` and their row in `CREDITS.md` when they are no longer used.
