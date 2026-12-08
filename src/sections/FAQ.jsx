@@ -3,7 +3,7 @@ import FadeContent from '../components/reactbits/FadeContent/FadeContent.jsx';
 import { CONTACT_EMAIL } from '../config.js';
 
 const FAQS = [
-  ['What happens on the free assessment?', 'A 30-minute Google Meet call. We look at where your front desk loses time, then tell you which task to automate first and what it would be worth.'],
+  ['What happens on the free assessment?', 'A 15-minute Google Meet call. We look at where your front desk loses time, then tell you which task to automate first and what it would be worth.'],
   ['Will this replace my receptionist?', 'No. It takes the repetitive work off their plate so they can focus on patients in the clinic. Anything unusual goes to them.'],
   ['Does it work with our clinic software?', 'Usually, yes. We check your booking and records systems on the free call. If a direct connection isn’t possible, we use secure forms or booking links instead.'],
   ['What does it cost?', 'The assessment is free. After it, you get a fixed written quote. You pay full price only once the agreed result is proven.'],

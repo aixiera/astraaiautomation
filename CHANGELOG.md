@@ -91,3 +91,7 @@ Requested by Alex: more tech-style UI (reference: nateherk.com), the zero-risk p
 8. `/assessment` (ad landing) CTAs now link to the booking page; the full-screen survey modal (`Survey.jsx`) is removed. `/api/lead` keeps working for the optional survey and `redirectUrl` is always the booking page.
 9. Tracking placeholders (still OFF): ViewContent on the booking page, Lead on optional survey submit (CAPI first, then Pixel, same event_id), new `BookingIntent` custom event on the booking pop-up button. See `docs/tracking-v3.md`.
 10. Review script updated: checks every Book button goes to `/assessment/book`, the calendar is eager and visible, and the optional survey never leaves the page; saves first-screen JPEGs.
+
+## Call length: 15 minutes (Alex approved, Dec 7, 2026)
+- Alex's Google Calendar schedule is "Free 15-min Consultation", so every "30 min" / "30-minute" mention of the free assessment call now says 15 minutes: the hero stat strip, the hero guarantee line (the wording and `/terms` link stay as they were), Method, Contact, Final CTA, FAQ, the `/assessment` page, the booking page facts, and the `/assessment/book` meta description.
+- Merged `redesign` into `main` and deployed to production with Alex's approval.

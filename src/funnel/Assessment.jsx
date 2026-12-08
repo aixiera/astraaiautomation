@@ -12,7 +12,7 @@ const OUTCOMES = [
   [Database, 'Admin automation', 'Reports and data entry handled, so staff focus on patients.'],
 ];
 const FAQ = [
-  ['Is it really free?', 'Yes. The assessment is a free 30-minute call. You leave with a clear view of what to automate first, whether or not you work with us.'],
+  ['Is it really free?', 'Yes. The assessment is a free 15-minute call. You leave with a clear view of what to automate first, whether or not you work with us.'],
   ['What does “proven results” mean?', 'Before we build, we agree in writing on one measurable target (for example, admin hours per week) and how it’s measured. You pay the balance only once that target is met.'],
   ['What systems do you work with?', 'We check your booking and practice software on the call. Where a direct connection isn’t possible, we use secure forms or booking links.'],
   ['Is patient data safe?', 'Data stays in accounts your clinic owns. We follow BC PIPA and PIPEDA and agree how information is handled before any work starts.'],
@@ -54,7 +54,7 @@ export default function Assessment({ navigate }) {
         <p className="mx-auto mt-5 max-w-2xl text-lg text-muted">AI automation for Canadian clinics: 24/7 booking bot, intake and forms automation, patient outreach, admin automation.</p>
         <Vsl />
         <Cta className="mt-8 w-full sm:w-auto" />
-        <p className="mt-3 text-sm text-muted">Free 30-minute call · Pick a time in under a minute</p>
+        <p className="mt-3 text-sm text-muted">Free 15-minute call · Pick a time in under a minute</p>
       </section>
 
       <section className="mx-auto mt-20 max-w-4xl px-5" aria-labelledby="get-title">
