@@ -9,7 +9,7 @@ import './demo-chat.css';
 // Widget: @n8n/chat (npm, lazy-loaded so it only ships on /demo). It is licensed under n8n's
 // Sustainable Use License (not MIT): fine for our own business website, not for resale.
 const CHAT_URL = import.meta.env.VITE_N8N_CHAT_URL;
-const PRIVACY_HREF = '/privacy#s5';
+const PRIVACY_HREF = '/privacy#s6';
 
 export default function DemoChat() {
   const [status, setStatus] = useState(CHAT_URL ? 'loading' : 'missing');
