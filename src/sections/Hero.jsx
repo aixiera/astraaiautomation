@@ -35,7 +35,10 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-ink" aria-hidden="true" />
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 pb-12 sm:px-8 lg:grid-cols-[1.12fr_0.88fr] lg:gap-14">
         <div className="hero-copy">
-          <p className="tag rise"><span className="pulse-dot" aria-hidden="true" />Zero-risk guarantee &middot; Built in Canada</p>
+          <div className="hero-eyebrow rise flex flex-wrap items-center gap-2">
+            <p className="tag"><span className="pulse-dot" aria-hidden="true" />Zero-risk guarantee &middot; Built in Canada</p>
+            <a href="#guarantee" className="tag tag-btn">See Guarantee</a>
+          </div>
           <h1 className="rise rise-2 mt-3 md:mt-5 text-[2rem] font-bold leading-[1.08] text-fg sm:text-[2.75rem] lg:text-[3.25rem]">
             <span className="text-accent-strong">Live in 7 days. Results in 14.</span> Or you don’t pay. Zero-risk.
           </h1>
