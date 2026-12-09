@@ -1,4 +1,4 @@
-import { ArrowDown } from 'lucide-react';
+import { ArrowDown, ShieldCheck } from 'lucide-react';
 import LazyScene from '../components/fx/LazyScene.jsx';
 import BookButton from '../components/BookButton.jsx';
 import WordCycle from '../components/fx/WordCycle.jsx';
@@ -37,7 +37,11 @@ export default function Hero() {
         <div className="hero-copy">
           <div className="hero-eyebrow rise flex flex-wrap items-center gap-2">
             <p className="tag"><span className="pulse-dot" aria-hidden="true" />Zero-risk guarantee &middot; Built in Canada</p>
-            <a href="#guarantee" className="tag tag-btn">See Guarantee</a>
+            <a href="#guarantee" className="gbtn">
+              <span className="gbtn__ring" aria-hidden="true" />
+              <ShieldCheck className="gbtn__icon" aria-hidden="true" />
+              See Guarantee
+            </a>
           </div>
           <h1 className="rise rise-2 mt-3 md:mt-5 text-[2rem] font-bold leading-[1.08] text-fg sm:text-[2.75rem] lg:text-[3.25rem]">
             <span className="text-accent-strong">Live in 7 days. Results in 14.</span> Or you don’t pay. Zero-risk.
