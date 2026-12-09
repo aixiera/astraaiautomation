@@ -37,7 +37,7 @@ export default function Hero() {
         <div>
           <p className="tag rise"><span className="pulse-dot" aria-hidden="true" />10-in-15 guarantee &middot; Built in Canada</p>
           <h1 className="rise rise-2 mt-5 text-[2rem] font-bold leading-[1.08] text-fg sm:text-[2.75rem] lg:text-[3.25rem]">
-            <span className="text-accent-strong">10 booked new patients in 15&nbsp;days</span>, or your $1,000 back, and we keep working free until you hit&nbsp;10.
+            <span className="text-accent-strong">10 booked new patients in 15&nbsp;days</span>, or your $1,000 back, plus up to 30 more days of free work.
           </h1>
           <p id="guarantee" className="rise rise-3 mt-4 max-w-xl scroll-mt-28 text-[0.95rem] leading-relaxed text-fg sm:text-base">
             The 15 days start when your ads go live. Booked = a new patient with a confirmed appointment in your calendar. Requires an ad budget of at least $75/day paid directly to Meta, open new-patient slots, and follow-up on leads within 1 business day. Full terms in your written agreement. For clinics in Canada.

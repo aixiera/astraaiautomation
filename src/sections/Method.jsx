@@ -29,7 +29,7 @@ export default function Method() {
             <p className="lead">You see the plan and the target before any work starts.</p>
             <div className="mt-8 rounded-2xl border border-accent/40 bg-accent/10 p-6">
               <div className="flex items-center gap-3 text-accent-strong"><ShieldCheck className="size-6" aria-hidden="true" /><span className="font-display text-lg font-semibold">$1,000 one-time</span></div>
-              <p className="mt-3 leading-relaxed text-fg/90">One price: $1,000 one-time. 10 booked new patients in 15 days, or your $1,000 back, and we keep working free until you hit 10.</p>
+              <p className="mt-3 leading-relaxed text-fg/90">One price: $1,000 one-time. 10 booked new patients in 15 days, or your $1,000 back, plus up to 30 more days of free work.</p>
             </div>
             <BookButton className="mt-8" />
           </FadeContent>

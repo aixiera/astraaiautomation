@@ -13,7 +13,7 @@ const OUTCOMES = [
 ];
 const FAQ = [
   ['Is it really free?', 'Yes. The assessment is a free 15-minute call. You leave with a clear view of what to automate first, whether or not you work with us.'],
-  ['What is the 10-in-15 guarantee?', '10 booked new patients in 15 days, or your $1,000 back, and we keep working free until you hit 10. The 15 days start when your ads go live. Full terms are in your written agreement before we start. For clinics in Canada.'],
+  ['What is the 10-in-15 guarantee?', '10 booked new patients in 15 days, or your $1,000 back, plus up to 30 more days of free work. The 15 days start when your ads go live. Full terms are in your written agreement before we start. For clinics in Canada.'],
   ['What systems do you work with?', 'We check your booking and practice software on the call. Where a direct connection isn’t possible, we use secure forms or booking links.'],
   ['Is patient data safe?', 'Data stays in accounts your clinic owns. We follow PIPEDA and Canadian privacy law and agree how information is handled before any work starts.'],
 ];
@@ -84,7 +84,7 @@ export default function Assessment({ navigate }) {
         <div className="mt-6 rounded-2xl border border-accent/40 bg-accent/10 p-6">
           <h3 className="font-semibold text-fg">The 10-in-15 guarantee, in plain words</h3>
           <ul className="mt-3 space-y-2 text-sm text-fg/85">
-            {['10 booked new patients in 15 days, or your $1,000 back, and we keep working free until you hit 10.', 'The 15 days start when your ads go live. Booked = a new patient with a confirmed appointment in your calendar.', 'Requires an ad budget of at least $75/day paid directly to Meta, open new-patient slots, and follow-up on leads within 1 business day.', 'Plus: every missed call gets a text back within 60 seconds. If we miss more than 1 in 20 in your first 30 days, you get your $1,000 back.', 'Our price is $1,000 one-time. Full terms in your written agreement. For clinics in Canada.'].map(t => <li key={t} className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />{t}</li>)}
+            {['10 booked new patients in 15 days, or your $1,000 back, plus up to 30 more days of free work.', 'The 15 days start when your ads go live. Booked = a new patient with a confirmed appointment in your calendar.', 'Requires an ad budget of at least $75/day paid directly to Meta, open new-patient slots, and follow-up on leads within 1 business day.', 'Plus: every missed call gets a text back within 60 seconds. If we miss more than 1 in 20 in your first 30 days, you get your $1,000 back.', 'Our price is $1,000 one-time. Full terms in your written agreement. For clinics in Canada.'].map(t => <li key={t} className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />{t}</li>)}
           </ul>
           <a href="/#guarantee" className="mt-3 inline-block text-sm text-accent-strong underline">Guarantee details</a>
         </div>
