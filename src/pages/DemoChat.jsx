@@ -106,7 +106,7 @@ export default function DemoChat() {
 
       <div className="mt-12 rounded-2xl border border-accent/40 bg-accent/10 p-6 sm:p-8">
         <h2 className="text-xl font-semibold text-fg sm:text-2xl">Want this for your clinic?</h2>
-        <p className="mt-2 max-w-xl text-fg/90">Live in 7 days. Results in 14. Or you don’t pay. Zero-risk.</p>
+        <p className="mt-2 max-w-xl text-fg/90">Live in 7 days. Results in 14. Or a full refund.</p>
         <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
           <BookButton />
           <a href="/" className="text-sm font-medium text-fg-2 underline-offset-4 hover:text-fg hover:underline">Back to home</a>

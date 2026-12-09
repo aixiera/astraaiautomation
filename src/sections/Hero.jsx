@@ -45,7 +45,7 @@ export default function Hero() {
             <a href="/demo" className="demo-link"><span className="demo-link__dot" aria-hidden="true" /><span className="demo-link__text">Try the live demo</span><ArrowRight className="size-3.5" aria-hidden="true" /></a>
           </div>
           <h1 className="rise rise-2 mt-3 md:mt-5 text-[2rem] font-bold leading-[1.08] text-fg sm:text-[2.75rem] lg:text-[3.25rem]">
-            <span className="text-accent-strong">Live in 7 days. Results in 14.</span> Or you don’t pay. Zero-risk.
+            <span className="text-accent-strong">Live in 7 days. Results in 14.</span> Or a full refund.
           </h1>
           <p className="rise rise-3 hero-subline mt-3 md:mt-5 max-w-xl text-xl font-semibold leading-snug text-fg md:text-2xl">
             And you keep everything we built.
