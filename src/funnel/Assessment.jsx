@@ -6,14 +6,14 @@ import { track } from '../analytics.js';
 import { VSL_URL, VSL_POSTER } from '../config.js';
 
 const OUTCOMES = [
-  [CalendarClock, '24/7 booking bot', 'Patients book and get answers after hours, so fewer calls are missed.'],
-  [ClipboardList, 'Intake and forms automation', 'Forms arrive complete and filed. No retyping at the front desk.'],
-  [BellRing, 'Patient outreach', 'Recalls and reminders go out on time. Fewer no-shows.'],
-  [Database, 'Admin automation', 'Reports and data entry handled, so staff focus on patients.'],
+  [CalendarClock, 'Appointment booking customer service bot 24/7', 'Every call, text and chat answered within 60 seconds, day or night. At least 2 new appointments booked by the bot in 14 days, or your $1,000 back.'],
+  [ClipboardList, 'Intake and forms data automation', 'No more retyping paperwork by day 7. If your staff still has to retype a single intake form after go-live, your $1,000 back.'],
+  [BellRing, 'Patient and community outreach', '5 overdue patients back in your chair within 14 days of go-live, or your $1,000 back.'],
+  [Database, 'Administrative automation to manage internal data', '5 hours of admin off your front desk every week, starting week 2, or your $1,000 back.'],
 ];
 const FAQ = [
   ['Is it really free?', 'Yes. The assessment is a free 15-minute call. You leave with a clear view of what to automate first, whether or not you work with us.'],
-  ['What is the 10-in-15 guarantee?', '10 booked new patients in 15 days, or your $1,000 back, plus up to 30 more days of free work. The 15 days start when your ads go live. Full terms are in your written agreement before we start. For clinics in Canada.'],
+  ['What is the 7/14-day guarantee?', 'Live in 7 days. Results in 14. Or your $1,000 back. And you keep everything we built. Each of our four automations has its own promise; the fine print below explains how the guarantee works.'],
   ['What systems do you work with?', 'We check your booking and practice software on the call. Where a direct connection isn’t possible, we use secure forms or booking links.'],
   ['Is patient data safe?', 'Data stays in accounts your clinic owns. We follow PIPEDA and Canadian privacy law and agree how information is handled before any work starts.'],
 ];
@@ -51,7 +51,7 @@ export default function Assessment({ navigate }) {
     <FunnelShell callout={v.callout}>
       <section className="mx-auto max-w-3xl px-5 pt-6 text-center">
         <h1 className="text-4xl font-bold leading-tight text-fg sm:text-5xl">{v.h1}</h1>
-        <p className="mx-auto mt-5 max-w-2xl text-lg text-muted">AI automation for Canadian clinics: 24/7 booking bot, intake and forms automation, patient outreach, admin automation.</p>
+        <p className="mx-auto mt-5 max-w-2xl text-lg text-muted">AI automation for Canadian clinics: appointment booking customer service bot 24/7, intake and forms data automation, patient and community outreach, and administrative automation to manage internal data.</p>
         <Vsl />
         <Cta className="mt-8 w-full sm:w-auto" />
         <p className="mt-3 text-sm text-muted">Free 15-minute call · Pick a time in under a minute</p>
@@ -77,16 +77,16 @@ export default function Assessment({ navigate }) {
       <section className="mx-auto mt-16 max-w-3xl px-5" aria-labelledby="how-title">
         <h2 id="how-title" className="text-center text-3xl font-semibold text-fg">How it works</h2>
         <ol className="mt-8 grid gap-4 sm:grid-cols-3">
-          {['Book a free assessment.', 'We map where your clinic loses time and give you a plain plan.', 'You approve, we build, and launch your ads and automations.'].map((t, n) => (
+          {['Book a free assessment.', 'We map where your clinic loses time and give you a plain plan.', 'You approve, we build, and you\u2019re live within 7 days.'].map((t, n) => (
             <li key={t} className="card p-5"><span className="font-display text-sm font-semibold text-accent">Step {n + 1}</span><p className="mt-2 text-fg/90">{t}</p></li>
           ))}
         </ol>
         <div className="mt-6 rounded-2xl border border-accent/40 bg-accent/10 p-6">
-          <h3 className="font-semibold text-fg">The 10-in-15 guarantee, in plain words</h3>
+          <h3 className="font-semibold text-fg">How the guarantee works</h3>
           <ul className="mt-3 space-y-2 text-sm text-fg/85">
-            {['10 booked new patients in 15 days, or your $1,000 back, plus up to 30 more days of free work.', 'The 15 days start when your ads go live. Booked = a new patient with a confirmed appointment in your calendar.', 'Requires an ad budget of at least $75/day paid directly to Meta, open new-patient slots, and follow-up on leads within 1 business day.', 'Plus: every missed call gets a text back within 60 seconds. If we miss more than 1 in 20 in your first 30 days, you get your $1,000 back.', 'Our price is $1,000 one-time. Full terms in your written agreement. For clinics in Canada.'].map(t => <li key={t} className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />{t}</li>)}
+            {['The 7-day go-live starts once we have your system access, forms and patient list. Delays on your side pause the clock. The 14-day results window starts at go-live.', 'One refund per clinic, whichever promise we miss first, paid within 10 business days. You keep the system.', 'Every count comes from your weekly report and your own calendar. "New appointments" means bookings made through our text-back or booking bot.', 'The outreach promise needs an overdue list of 200+ patients (12+ months since last visit). The booking promise is for clinics that miss about 10+ calls a week.', 'Texts only go to patients who\u2019ve consented, as Canada\u2019s anti-spam law requires.', 'We guarantee the system works and hits these numbers. Your clinic\u2019s own results beyond that aren\u2019t promised.'].map(t => <li key={t} className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />{t}</li>)}
           </ul>
-          <a href="/#guarantee" className="mt-3 inline-block text-sm text-accent-strong underline">Guarantee details</a>
+          <a href="/#guarantee" className="mt-3 inline-block text-sm text-accent-strong underline">See the full guarantee</a>
         </div>
       </section>
 

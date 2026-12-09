@@ -7,38 +7,33 @@ import useReducedMotion from '../hooks/useReducedMotion.js';
 
 const SERVICES = [
   {
-    icon: CalendarClock, title: '24/7 booking & FAQ assistant',
-    text: 'Answers common questions and books appointments on your website and phone line, day or night.',
-    example: 'A patient asks at 10 pm if you direct-bill their insurance, then books an eye exam.',
+    icon: CalendarClock, title: 'Appointment booking customer service bot 24/7',
+    promise: 'Every call, text and chat answered within 60 seconds, day or night. At least 2 new appointments booked by the bot in 14 days, or your $1,000 back.',
     colSpan: 2,
   },
   {
-    icon: ClipboardList, title: 'Intake & forms',
-    text: 'Patients fill in forms before they arrive. Answers land in your system with no retyping.',
-    example: 'New-patient history is ready before the exam starts.',
+    icon: ClipboardList, title: 'Intake and forms data automation',
+    promise: 'No more retyping paperwork by day 7. If your staff still has to retype a single intake form after go-live, your $1,000 back.',
   },
   {
-    icon: BellRing, title: 'Patient outreach',
-    text: 'Recalls and reminders go out on schedule by text or email, so fewer no-shows and lapsed patients.',
-    example: 'Annual eye-exam recalls sent automatically, replies routed to the front desk.',
+    icon: BellRing, title: 'Patient and community outreach',
+    promise: '5 overdue patients back in your chair within 14 days of go-live, or your $1,000 back.',
   },
   {
-    icon: Database, title: 'Admin data automation',
-    text: 'Data entry, daily reports and copy-paste between systems, handled for you.',
-    example: 'A morning summary of bookings, cancellations and open slots.',
+    icon: Database, title: 'Administrative automation to manage internal data',
+    promise: '5 hours of admin off your front desk every week, starting week 2, or your $1,000 back.',
     colSpan: 2,
   },
 ];
 
-function ServiceCard({ icon: Icon, title, text, example }) {
+function ServiceCard({ icon: Icon, title, promise }) {
   return (
-    <div className="flex h-full flex-col justify-between gap-6 p-1 text-left">
+    <div className="flex h-full flex-col gap-6 p-1 text-left">
       <div>
         <span className="grid size-12 place-items-center rounded-2xl bg-accent/15 text-accent-strong ring-1 ring-accent/30"><Icon className="size-6" aria-hidden="true" /></span>
         <h3 className="mt-5 text-xl font-semibold text-fg sm:text-2xl">{title}</h3>
-        <p className="mt-2 max-w-md leading-relaxed text-muted">{text}</p>
+        <p className="mt-2 max-w-lg leading-relaxed text-fg/90">{promise}</p>
       </div>
-      <p className="rounded-xl border border-line bg-ink/60 px-4 py-3 text-sm text-fg/85"><span className="font-semibold text-accent-strong">Example: </span>{example}</p>
     </div>
   );
 }
@@ -77,7 +72,7 @@ export default function Services() {
         <MagicBento
           items={SERVICES.map((s, i) => ({ id: i, title: s.title, colSpan: cols === 1 ? 1 : s.colSpan, content: <ServiceCard {...s} /> }))}
           columns={cols}
-          rowHeight={cols === 1 ? 310 : 345}
+          rowHeight={cols === 1 ? 300 : 300}
           gap={18}
           radius={22}
           theme="dark"

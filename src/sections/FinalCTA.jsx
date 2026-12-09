@@ -15,7 +15,7 @@ export default function FinalCTA() {
         </h2>
         <p className="mx-auto mt-5 max-w-xl text-lg text-fg/80">A 15-minute call with a clear answer on what to automate first.</p>
         <BookButton size="lg" className="mt-9" />
-        <p className="mt-5 text-sm text-fg/70">No cost. No obligation. 10 booked new patients in 15 days or your $1,000 back.</p>
+        <p className="mt-5 text-sm text-fg/70">No cost. No obligation. Live in 7 days. Results in 14. Or your $1,000 back.</p>
         <p className="mt-1 text-sm text-fg/60">Or email <a className="underline-offset-4 hover:underline" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
       </div>
     </section>

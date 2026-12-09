@@ -9,6 +9,7 @@ import Optometry from './sections/Optometry.jsx';
 import Clinicians from './sections/Clinicians.jsx';
 import Showcase from './sections/Showcase.jsx';
 import Method from './sections/Method.jsx';
+import Guarantee from './sections/Guarantee.jsx';
 import Results from './sections/Results.jsx';
 import FAQ from './sections/FAQ.jsx';
 import Contact from './sections/Contact.jsx';
@@ -35,8 +36,8 @@ const TITLES = {
 };
 
 const DESCRIPTIONS = {
-  '/': 'AI automation for Canadian clinics: 24/7 booking, intake forms, patient recalls and admin work. Based in Canada. Book a free assessment.',
-  '/assessment': 'Free AI opportunity assessment for Canadian clinics. 10 booked new patients in 15 days or your $1,000 back.',
+  '/': 'AI automation for Canadian clinics. Live in 7 days. Results in 14. Or your $1,000 back.',
+  '/assessment': 'Free AI opportunity assessment for Canadian clinics. Live in 7 days. Results in 14. Or your $1,000 back.',
   '/assessment/book': 'Book a free 15-minute AI opportunity assessment on Google Meet.',
   '/privacy': 'How Astra AI Automation handles personal information under PIPEDA, Canadian privacy law and CASL.',
   '/terms': 'Terms for using astraaiautomation.com and requesting a free assessment.',
@@ -97,6 +98,7 @@ export default function App() {
         <div className="band band-mist"><Optometry /></div>
         <Clinicians />
         <div className="band band-indigo"><Method /></div>
+        <Guarantee />
         <Showcase />
         <Results />
         <div className="band band-mist"><FAQ /></div>

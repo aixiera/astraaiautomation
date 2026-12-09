@@ -6,8 +6,8 @@ const FAQS = [
   ['What happens on the free assessment?', 'A 15-minute Google Meet call. We look at where your front desk loses time, then tell you which task to automate first and what it would be worth.'],
   ['Will this replace my receptionist?', 'No. It takes the repetitive work off their plate so they can focus on patients in the clinic. Anything unusual goes to them.'],
   ['Does it work with our clinic software?', 'Usually, yes. We check your booking and records systems on the free call. If a direct connection isn’t possible, we use secure forms or booking links instead.'],
-  ['What does it cost?', 'The assessment is free. Our price is $1,000 one-time, with our guarantee: 10 booked new patients in 15 days, or your $1,000 back, plus up to 30 more days of free work.'],
-  ['How long until it’s running?', 'It depends on your systems and the task. Your written plan includes a launch date before any work starts.'],
+  ['What does it cost?', '$1,000 one-time. Live in 7 days, results in 14, or your $1,000 back, and you keep everything we built.'],
+  ['How long until it’s running?', 'We go live within 7 days once we have your system access, forms and patient list. The 14-day results window starts at go-live.'],
   ['Is patient information safe?', 'We follow PIPEDA and Canadian privacy law, keep data in accounts you own, and agree how information is handled before we start.'],
   ['Do you work with clinics across Canada?', 'Yes. We’re based in Canada and work with clinics across the country.'],
 ];

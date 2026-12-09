@@ -190,14 +190,15 @@ body::after { content: ''; position: fixed; inset: 0; z-index: 90; pointer-event
 ::selection { background: #8fbbdb; color: #061018; }
 
 /* Mobile hero (< 768px): tighter spacing so the booking CTA is above the fold on 390x844 and 375x667.
-   Order on phones: tag, headline, small print, CTA (+ note), Plus missed-call line, subheading.
+   Order on phones: tag, headline, subline, CTA (+ note), guarantee link, rotator subheading.
    Desktop (>= 768px) keeps the original order and spacing. */
 @media (max-width: 767px) {
   .hero-copy { display: flex; flex-direction: column; }
   .hero-copy > * { order: 6; }
   .hero-copy > .tag { order: 1; }
   .hero-copy > h1 { order: 2; }
-  .hero-copy > #guarantee { order: 3; }
+  .hero-copy > .hero-subline { order: 3; }
   .hero-copy > .hero-cta { order: 4; }
   .hero-copy > .hero-note { order: 5; }
+  .hero-copy > .hero-glink { order: 5; }
 }
