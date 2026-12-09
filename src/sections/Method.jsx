@@ -5,7 +5,7 @@ import BookButton from '../components/BookButton.jsx';
 import { useEffect, useState } from 'react';
 
 const STEPS = [
-  { icon: PhoneCall, n: '01', title: 'Discovery call', text: 'A free 30-minute call. We learn where your team’s hours go and show you how all four will work in your clinic.' },
+  { icon: PhoneCall, n: '01', title: 'Discovery call', text: 'A free 15-minute call. We learn where your team’s hours go and show you how all four will work in your clinic.' },
   { icon: Map, n: '02', title: 'Map the solution', text: 'You get a written plan: what we build, the result we’ll measure, the price and the timeline.' },
   { icon: Wrench, n: '03', title: 'Implement', text: 'We build it inside your existing tools and test it with your staff before patients see it.' },
   { icon: LineChart, n: '04', title: 'Measure results', text: 'After an agreed number of days, we compare hours and bookings against where you started.' },

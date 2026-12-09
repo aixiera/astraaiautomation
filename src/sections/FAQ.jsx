@@ -3,7 +3,7 @@ import FadeContent from '../components/reactbits/FadeContent/FadeContent.jsx';
 import { CONTACT_EMAIL } from '../config.js';
 
 const FAQS = [
-  ['What happens on the free assessment?', 'A 30-minute Google Meet call. We look at where your front desk loses time, then show you how all four will work in your clinic.'],
+  ['What happens on the free assessment?', 'A 15-minute Google Meet call. We look at where your front desk loses time, then show you how all four will work in your clinic.'],
   ['Will this replace my receptionist?', 'No. It takes the repetitive work off their plate so they can focus on patients in the clinic. Anything unusual goes to them.'],
   ['Does it work with our clinic software?', 'Usually, yes. We check your booking and records systems on the free call. If a direct connection isn’t possible, we use secure forms or booking links instead.'],
   ['What does it cost?', 'One one-time price, shared on your free call. Live in 7 days, results in 14, or a full refund. And you keep everything we built. Your clinic pays its own texting and AI tool accounts directly, about $15\u201340 CAD a month. We set them up.'],

@@ -1,4 +1,4 @@
-// Alex's Google Calendar appointment schedule (30 min, Google Meet).
+// Alex's Google Calendar appointment schedule (15 min, Google Meet).
 // Shared by the browser (src/config.js) and the serverless functions (/api).
 // Google can't redirect back, send a webhook or prefill after a booking, so
 // leads are saved first and bookings are matched by email once a day.

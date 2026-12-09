@@ -10,7 +10,7 @@ import { BOOKING_READY, BOOKING_URL, CONTACT_EMAIL } from '../config.js';
 // Booking-first page (v3). Every Book button lands here. The Google Calendar
 // schedule is visible immediately; the prep survey beside it is optional and
 // never blocks or redirects booking.
-const FACTS = [[CalendarCheck, 'Free, 30 minutes'], [Video, 'Google Meet'], [ShieldCheck, 'Zero-risk guarantee · one-time price']];
+const FACTS = [[CalendarCheck, 'Free, 15 minutes'], [Video, 'Google Meet'], [ShieldCheck, 'Zero-risk guarantee · one-time price']];
 
 export default function Book() {
   useEffect(() => {

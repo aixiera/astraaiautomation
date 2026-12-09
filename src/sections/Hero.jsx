@@ -6,7 +6,7 @@ import WorkflowConsole from '../components/fx/WorkflowConsole.jsx';
 import Marquee from '../components/fx/Marquee.jsx';
 
 const AUTOMATIONS = ['24/7 booking assistant', 'Missed-call text-back', 'Online intake forms', 'Recall reminders', 'No-show follow-up', 'Daily admin reports', 'Data entry between systems'];
-const PROOF = [['30 min', 'free assessment call'], ['One-time', 'simple price'], ['24/7', 'patients can book']];
+const PROOF = [['15 min', 'free assessment call'], ['One-time', 'simple price'], ['24/7', 'patients can book']];
 
 export default function Hero() {
   return (
@@ -60,7 +60,7 @@ export default function Hero() {
               See what we automate <ArrowDown className="size-4" aria-hidden="true" />
             </a>
           </div>
-          <p className="rise rise-4 hero-note mt-2 md:mt-3 text-sm text-fg-2">Free 30-minute call. No obligation.</p>
+          <p className="rise rise-4 hero-note mt-2 md:mt-3 text-sm text-fg-2">Free 15-minute call. No obligation.</p>
           <a href="#guarantee" className="rise rise-4 hero-glink mt-2 md:mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-accent-strong underline-offset-4 hover:underline">How the guarantee works <ArrowDown className="size-3.5" aria-hidden="true" /></a>
           <dl className="rise rise-5 mt-10 grid max-w-lg grid-cols-3 gap-px overflow-hidden rounded-2xl border border-line bg-line">
             {PROOF.map(([n, l]) => (
