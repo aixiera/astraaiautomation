@@ -1,4 +1,4 @@
-import { PhoneCall, Map, Wrench, LineChart, ShieldCheck } from 'lucide-react';
+import { PhoneCall, Map, Wrench, LineChart, ShieldCheck, ArrowRight } from 'lucide-react';
 import ScrollStack, { ScrollStackItem } from '../components/reactbits/ScrollStack/ScrollStack.jsx';
 import FadeContent from '../components/reactbits/FadeContent/FadeContent.jsx';
 import BookButton from '../components/BookButton.jsx';
@@ -31,6 +31,7 @@ export default function Method() {
               <div className="flex items-center gap-3 text-accent-strong"><ShieldCheck className="size-6" aria-hidden="true" /><span className="font-display text-lg font-semibold">One simple price</span></div>
               <p className="mt-3 leading-relaxed text-fg/90">One simple one-time price. Live in 7 days, results in 14, or a full refund. And you keep everything we built.</p>
               <p className="mt-2 text-sm leading-relaxed text-fg-2">Your clinic pays its own texting and AI tool accounts directly, about $15–40 CAD a month. We set them up.</p>
+              <a href="/demo" className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-accent-strong underline-offset-4 hover:underline">Try the live demo <ArrowRight className="size-3.5" aria-hidden="true" /></a>
             </div>
             <BookButton className="mt-8" />
           </FadeContent>

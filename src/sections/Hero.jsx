@@ -1,4 +1,4 @@
-import { ArrowDown, ShieldCheck } from 'lucide-react';
+import { ArrowDown, ArrowRight, ShieldCheck } from 'lucide-react';
 import LazyScene from '../components/fx/LazyScene.jsx';
 import BookButton from '../components/BookButton.jsx';
 import WordCycle from '../components/fx/WordCycle.jsx';
@@ -42,6 +42,7 @@ export default function Hero() {
               <ShieldCheck className="gbtn__icon" aria-hidden="true" />
               See Guarantee
             </a>
+            <a href="/demo" className="demo-link"><span className="demo-link__dot" aria-hidden="true" /><span className="demo-link__text">Try the live demo</span><ArrowRight className="size-3.5" aria-hidden="true" /></a>
           </div>
           <h1 className="rise rise-2 mt-3 md:mt-5 text-[2rem] font-bold leading-[1.08] text-fg sm:text-[2.75rem] lg:text-[3.25rem]">
             <span className="text-accent-strong">Live in 7 days. Results in 14.</span> Or you don’t pay. Zero-risk.

@@ -92,6 +92,12 @@ body::after { content: ''; position: fixed; inset: 0; z-index: 90; pointer-event
 .gbtn:hover .gbtn__ring { animation-play-state: paused; opacity: 1; transform: scale(1.04); border-color: rgb(207 227 241 / 0.95); }
 @media (prefers-reduced-motion: reduce) { .gbtn__ring { animation: none; opacity: 0.8; } .gbtn:hover { transform: none; } }
 
+/* Secondary "Try the live demo" link next to the See Guarantee button. */
+.demo-link { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.4rem 0.6rem; border-radius: 9999px; font-size: 0.875rem; font-weight: 500; color: var(--color-fg-2); text-decoration: none; transition: color 0.2s ease, background-color 0.2s ease; }
+.demo-link:hover { color: var(--color-fg); background: rgb(255 255 255 / 0.06); }
+.demo-link:hover .demo-link__text { text-decoration: underline; text-underline-offset: 4px; }
+.demo-link__dot { width: 7px; height: 7px; flex-shrink: 0; border-radius: 9999px; background: var(--color-mint); box-shadow: 0 0 0 3px rgb(127 209 196 / 0.2); }
+
 .pulse-dot { position: relative; display: inline-block; width: 8px; height: 8px; flex-shrink: 0; border-radius: 9999px; background: var(--color-accent-strong); }
 .pulse-dot::after { content: ''; position: absolute; inset: 0; border-radius: inherit; background: inherit; animation: ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite; }
 .pulse-dot--green { background: #34d399; }

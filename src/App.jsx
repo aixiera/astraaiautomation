@@ -21,6 +21,7 @@ import { captureAttribution } from './tracking/consent.js';
 const Privacy = lazy(() => import('./pages/Privacy.jsx'));
 const Terms = lazy(() => import('./pages/Terms.jsx'));
 const ThankYou = lazy(() => import('./pages/ThankYou.jsx'));
+const DemoChat = lazy(() => import('./pages/DemoChat.jsx'));
 const Assessment = lazy(() => import('./funnel/Assessment.jsx'));
 const Book = lazy(() => import('./funnel/Book.jsx'));
 const Thanks = lazy(() => import('./funnel/Thanks.jsx'));
@@ -33,6 +34,7 @@ const TITLES = {
   '/assessment': 'Free AI opportunity assessment | Astra AI Automation',
   '/assessment/book': 'Book your free assessment | Astra AI Automation',
   '/assessment/thanks': 'Thank you | Astra AI Automation',
+  '/demo': 'Live demo: Clearview Eye Care booking assistant | Astra AI Automation',
 };
 
 const DESCRIPTIONS = {
@@ -41,6 +43,7 @@ const DESCRIPTIONS = {
   '/assessment/book': 'Book a free 15-minute AI opportunity assessment on Google Meet.',
   '/privacy': 'How Astra AI Automation handles personal information under PIPEDA, Canadian privacy law and CASL.',
   '/terms': 'Terms for using astraaiautomation.com and requesting a free assessment.',
+  '/demo': 'Live demo of an AI website booking assistant for a fictional sample clinic. Example data only.',
 };
 const INDEXED = new Set(['/', '/assessment', '/privacy', '/terms']);
 
@@ -48,7 +51,7 @@ function setMeta(path) {
   const set = (sel, attr, val) => { let el = document.head.querySelector(sel); if (!el) { el = document.createElement(sel.startsWith('link') ? 'link' : 'meta'); const m = sel.match(/\[(\w+)="([^"]+)"\]/); el.setAttribute(m[1], m[2]); document.head.appendChild(el); } el.setAttribute(attr, val); };
   set('meta[name="description"]', 'content', DESCRIPTIONS[path] || DESCRIPTIONS['/']);
   set('link[rel="canonical"]', 'href', `https://astraaiautomation.com${path === '/' ? '/' : path}`);
-  set('meta[name="robots"]', 'content', INDEXED.has(path) ? 'index, follow' : 'noindex, follow');
+  set('meta[name="robots"]', 'content', INDEXED.has(path) ? 'index, follow' : path === '/demo' ? 'noindex, nofollow' : 'noindex, follow');
 }
 
 const clean = p => (p.replace(/\/+$/, '') || '/');
@@ -109,6 +112,7 @@ export default function App() {
   } else if (path === '/privacy') page = <Privacy />;
   else if (path === '/terms') page = <Terms />;
   else if (path === '/thank-you') page = <ThankYou />;
+  else if (path === '/demo') page = <DemoChat />;
   else page = (
     <main id="main" className="mx-auto flex min-h-[70vh] max-w-xl flex-col items-center justify-center px-5 pt-28 text-center">
       <h1 className="text-5xl font-bold text-fg">Page not found</h1>
