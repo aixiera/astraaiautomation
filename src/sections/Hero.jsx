@@ -45,7 +45,7 @@ export default function Hero() {
           <p className="rise rise-3 hero-sub mt-4 md:mt-6 max-w-xl text-base md:text-lg leading-relaxed text-fg-2">
             AI automation for{' '}
             <WordCycle words={['optometry', 'dental', 'physio', 'chiropractic']} className="rounded-md bg-accent/15 px-1.5 font-semibold text-accent-strong" />{' '}
-            clinics across Canada: 24/7 booking, intake forms, patient outreach and admin.
+            clinics across Canada. All four automations, together, for one $1,000 one-time.
           </p>
           <div className="rise rise-4 hero-cta mt-4 md:mt-8 flex flex-col items-start gap-2 md:gap-3 sm:flex-row sm:items-center">
             <BookButton size="lg" />

@@ -66,7 +66,7 @@ export default function Services() {
       <FadeContent duration={0.6}>
         <span className="eyebrow">What we automate</span>
         <h2 id="services-title" className="h2 max-w-3xl">Four jobs your front desk shouldn’t have to do by hand.</h2>
-        <p className="lead">Start with one. Add more once the first one pays for itself.</p>
+        <p className="lead">All four, together, for one $1,000 one-time.</p>
       </FadeContent>
       <div className="mt-12">
         <MagicBento
