@@ -6,14 +6,14 @@ import { track } from '../analytics.js';
 import { VSL_URL, VSL_POSTER } from '../config.js';
 
 const OUTCOMES = [
-  [CalendarClock, 'Appointment booking customer service bot 24/7', 'Every call, text and chat answered within 60 seconds, day or night. At least 2 new appointments booked by the bot in 14 days, or your $1,000 back.'],
-  [ClipboardList, 'Intake and forms data automation', 'No more retyping paperwork by day 7. If your staff still has to retype a single intake form after go-live, your $1,000 back.'],
-  [BellRing, 'Patient and community outreach', '5 overdue patients back in your chair within 14 days of go-live, or your $1,000 back.'],
-  [Database, 'Administrative automation to manage internal data', '5 hours of admin off your front desk every week, starting week 2, or your $1,000 back.'],
+  [CalendarClock, 'Appointment booking customer service bot 24/7', 'Every call, text and chat answered within 60 seconds, day or night. At least 2 new appointments booked by the bot in 14 days, or a full refund.'],
+  [ClipboardList, 'Intake and forms data automation', 'No more retyping paperwork by day 7. If your staff still has to retype a single intake form after go-live, you get a full refund.'],
+  [BellRing, 'Patient and community outreach', '5 overdue patients back in your chair within 14 days of go-live, or a full refund.'],
+  [Database, 'Administrative automation to manage internal data', '5 hours of admin off your front desk every week, starting week 2, or a full refund.'],
 ];
 const FAQ = [
   ['Is it really free?', 'Yes. The assessment is a free 15-minute call. You leave with a clear view of how all four will work in your clinic, whether or not you work with us.'],
-  ['What is the 7/14-day guarantee?', 'Live in 7 days. Results in 14. Or your $1,000 back. And you keep everything we built. Each of our four automations has its own promise; the fine print below explains how the guarantee works.'],
+  ['What is the 7/14-day guarantee?', 'Live in 7 days. Results in 14. Or a full refund. And you keep everything we built. Each of our four automations has its own promise; the fine print below explains how the guarantee works.'],
   ['What systems do you work with?', 'We check your booking and practice software on the call. Where a direct connection isn’t possible, we use secure forms or booking links.'],
   ['Is patient data safe?', 'Data stays in accounts your clinic owns. We follow PIPEDA and Canadian privacy law and agree how information is handled before any work starts.'],
 ];
@@ -61,7 +61,7 @@ export default function Assessment({ navigate }) {
         <h2 id="get-title" className="text-center text-3xl font-semibold text-fg">What you get</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2">
           {OUTCOMES.map(([Icon, t, d]) => (
-            <div key={t} className="card flex gap-4 p-5"><Icon className="mt-0.5 size-6 shrink-0 text-accent" aria-hidden="true" /><div><h3 className="font-semibold text-fg">{t}</h3><p className="mt-1 text-sm text-muted">{d}</p></div></div>
+            <div key={t} className="card flex gap-4 p-5"><Icon className="mt-0.5 size-6 shrink-0 text-accent" aria-hidden="true" /><div><h3 className="font-semibold text-fg">{t}</h3><p className="mt-1 text-sm text-muted"><span className="font-semibold text-accent-strong">Result guarantee: </span>{d}</p></div></div>
           ))}
         </div>
       </section>
@@ -84,7 +84,7 @@ export default function Assessment({ navigate }) {
         <div className="mt-6 rounded-2xl border border-accent/40 bg-accent/10 p-6">
           <h3 className="font-semibold text-fg">How the guarantee works</h3>
           <ul className="mt-3 space-y-2 text-sm text-fg/85">
-            {['The 7-day go-live starts once we have your system access, forms and patient list. Delays on your side pause the clock. The 14-day results window starts at go-live.', 'One refund per clinic, whichever promise we miss first, paid within 10 business days. You keep the system.', 'Every count comes from your weekly report and your own calendar. "New appointments" means bookings made through our text-back or booking bot.', 'The outreach promise needs an overdue list of 200+ patients (12+ months since last visit). The booking promise is for clinics that miss about 10+ calls a week. The booking promise is also missed if more than 1 in 20 missed calls don\u2019t get an automatic text back within 60 seconds.', 'Texts only go to patients who\u2019ve consented, as Canada\u2019s anti-spam law requires.', 'We guarantee the system works and hits these numbers. Your clinic\u2019s own results beyond that aren\u2019t promised.'].map(t => <li key={t} className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />{t}</li>)}
+            {['The 7-day go-live starts once we have your system access, forms and patient list. Delays on your side pause the clock. The 14-day results window starts at go-live.', 'One full refund per clinic, whichever promise we miss first, paid within 10 business days. You keep the system.', 'Every count comes from your weekly report and your own calendar. "New appointments" means bookings made through our text-back or booking bot.', 'The outreach promise needs an overdue list of 200+ patients (12+ months since last visit). The booking promise is for clinics that miss about 10+ calls a week. The booking promise is also missed if more than 1 in 20 missed calls don\u2019t get an automatic text back within 60 seconds.', 'Texts only go to patients who\u2019ve consented, as Canada\u2019s anti-spam law requires.', 'We guarantee the system works and hits these numbers. Your clinic\u2019s own results beyond that aren\u2019t promised.'].map(t => <li key={t} className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />{t}</li>)}
           </ul>
           <a href="/#guarantee" className="mt-3 inline-block text-sm text-accent-strong underline">See the full guarantee</a>
         </div>

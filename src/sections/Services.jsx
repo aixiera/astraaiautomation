@@ -8,20 +8,20 @@ import useReducedMotion from '../hooks/useReducedMotion.js';
 const SERVICES = [
   {
     icon: CalendarClock, title: 'Appointment booking customer service bot 24/7',
-    promise: 'Every call, text and chat answered within 60 seconds, day or night. At least 2 new appointments booked by the bot in 14 days, or your $1,000 back.',
+    promise: 'Every call, text and chat answered within 60 seconds, day or night. At least 2 new appointments booked by the bot in 14 days, or a full refund.',
     colSpan: 2,
   },
   {
     icon: ClipboardList, title: 'Intake and forms data automation',
-    promise: 'No more retyping paperwork by day 7. If your staff still has to retype a single intake form after go-live, your $1,000 back.',
+    promise: 'No more retyping paperwork by day 7. If your staff still has to retype a single intake form after go-live, you get a full refund.',
   },
   {
     icon: BellRing, title: 'Patient and community outreach',
-    promise: '5 overdue patients back in your chair within 14 days of go-live, or your $1,000 back.',
+    promise: '5 overdue patients back in your chair within 14 days of go-live, or a full refund.',
   },
   {
     icon: Database, title: 'Administrative automation to manage internal data',
-    promise: '5 hours of admin off your front desk every week, starting week 2, or your $1,000 back.',
+    promise: '5 hours of admin off your front desk every week, starting week 2, or a full refund.',
     colSpan: 2,
   },
 ];
@@ -32,7 +32,7 @@ function ServiceCard({ icon: Icon, title, promise }) {
       <div>
         <span className="grid size-12 place-items-center rounded-2xl bg-accent/15 text-accent-strong ring-1 ring-accent/30"><Icon className="size-6" aria-hidden="true" /></span>
         <h3 className="mt-5 text-xl font-semibold text-fg sm:text-2xl">{title}</h3>
-        <p className="mt-2 max-w-lg leading-relaxed text-fg/90">{promise}</p>
+        <p className="mt-2 max-w-lg leading-relaxed text-fg/90"><span className="font-semibold text-accent-strong">Result guarantee: </span>{promise}</p>
       </div>
     </div>
   );
@@ -66,7 +66,7 @@ export default function Services() {
       <FadeContent duration={0.6}>
         <span className="eyebrow">What we automate</span>
         <h2 id="services-title" className="h2 max-w-3xl">Four jobs your front desk shouldn’t have to do by hand.</h2>
-        <p className="lead">All four, together, for one $1,000 one-time.</p>
+        <p className="lead">All four, together, one simple one-time price.</p>
       </FadeContent>
       <div className="mt-12">
         <MagicBento

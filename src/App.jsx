@@ -36,8 +36,8 @@ const TITLES = {
 };
 
 const DESCRIPTIONS = {
-  '/': 'AI automation for Canadian clinics. Live in 7 days. Results in 14. Or your $1,000 back.',
-  '/assessment': 'Free AI opportunity assessment for Canadian clinics. Live in 7 days. Results in 14. Or your $1,000 back.',
+  '/': 'AI automation for Canadian clinics. Live in 7 days. Results in 14. Or a full refund.',
+  '/assessment': 'Free AI opportunity assessment for Canadian clinics. Live in 7 days. Results in 14. Or a full refund.',
   '/assessment/book': 'Book a free 15-minute AI opportunity assessment on Google Meet.',
   '/privacy': 'How Astra AI Automation handles personal information under PIPEDA, Canadian privacy law and CASL.',
   '/terms': 'Terms for using astraaiautomation.com and requesting a free assessment.',

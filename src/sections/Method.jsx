@@ -28,8 +28,8 @@ export default function Method() {
             <h2 id="method-title" className="h2">Four steps</h2>
             <p className="lead">You see the plan and the target before any work starts.</p>
             <div className="mt-8 rounded-2xl border border-accent/40 bg-accent/10 p-6">
-              <div className="flex items-center gap-3 text-accent-strong"><ShieldCheck className="size-6" aria-hidden="true" /><span className="font-display text-lg font-semibold">$1,000 one-time</span></div>
-              <p className="mt-3 leading-relaxed text-fg/90">One price: $1,000 one-time. Live in 7 days, results in 14, or your $1,000 back, and you keep everything we built.</p>
+              <div className="flex items-center gap-3 text-accent-strong"><ShieldCheck className="size-6" aria-hidden="true" /><span className="font-display text-lg font-semibold">One simple price</span></div>
+              <p className="mt-3 leading-relaxed text-fg/90">One simple one-time price. Live in 7 days, results in 14, or a full refund. And you keep everything we built.</p>
               <p className="mt-2 text-sm leading-relaxed text-fg-2">Your clinic pays its own texting and AI tool accounts directly, about $15–40 CAD a month. We set them up.</p>
             </div>
             <BookButton className="mt-8" />

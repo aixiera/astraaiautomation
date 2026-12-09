@@ -2,15 +2,15 @@ import { ShieldCheck } from 'lucide-react';
 import FadeContent from '../components/reactbits/FadeContent/FadeContent.jsx';
 
 const PROMISES = [
-  ['Appointment booking customer service bot 24/7', 'Every call, text and chat answered within 60 seconds, day or night. At least 2 new appointments booked by the bot in 14 days, or your $1,000 back.'],
-  ['Intake and forms data automation', 'No more retyping paperwork by day 7. If your staff still has to retype a single intake form after go-live, your $1,000 back.'],
-  ['Patient and community outreach', '5 overdue patients back in your chair within 14 days of go-live, or your $1,000 back.'],
-  ['Administrative automation to manage internal data', '5 hours of admin off your front desk every week, starting week 2, or your $1,000 back.'],
+  ['Appointment booking customer service bot 24/7', 'Every call, text and chat answered within 60 seconds, day or night. At least 2 new appointments booked by the bot in 14 days, or a full refund.'],
+  ['Intake and forms data automation', 'No more retyping paperwork by day 7. If your staff still has to retype a single intake form after go-live, you get a full refund.'],
+  ['Patient and community outreach', '5 overdue patients back in your chair within 14 days of go-live, or a full refund.'],
+  ['Administrative automation to manage internal data', '5 hours of admin off your front desk every week, starting week 2, or a full refund.'],
 ];
 
 const FINE_PRINT = [
   'The 7-day go-live starts once we have your system access, forms and patient list. Delays on your side pause the clock. The 14-day results window starts at go-live.',
-  'One refund per clinic, whichever promise we miss first, paid within 10 business days. You keep the system.',
+  'One full refund per clinic, whichever promise we miss first, paid within 10 business days. You keep the system.',
   'Every count comes from your weekly report and your own calendar. "New appointments" means bookings made through our text-back or booking bot.',
   'The outreach promise needs an overdue list of 200+ patients (12+ months since last visit). The booking promise is for clinics that miss about 10+ calls a week. The booking promise is also missed if more than 1 in 20 missed calls don\u2019t get an automatic text back within 60 seconds.',
   'Texts only go to patients who\u2019ve consented, as Canada\u2019s anti-spam law requires.',
@@ -23,7 +23,7 @@ export default function Guarantee() {
       <FadeContent duration={0.6}>
         <span className="eyebrow">The guarantee</span>
         <h2 id="guarantee-title" className="h2">How the guarantee works</h2>
-        <p className="lead">Live in 7 days. Results in 14. Or your $1,000 back. And you keep everything we built.</p>
+        <p className="lead">Live in 7 days. Results in 14. Or a full refund. And you keep everything we built.</p>
       </FadeContent>
       <div className="mt-10 grid gap-4 sm:grid-cols-2">
         {PROMISES.map(([name, promise]) => (

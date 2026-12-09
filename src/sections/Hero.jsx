@@ -6,7 +6,7 @@ import WorkflowConsole from '../components/fx/WorkflowConsole.jsx';
 import Marquee from '../components/fx/Marquee.jsx';
 
 const AUTOMATIONS = ['24/7 booking assistant', 'Missed-call text-back', 'Online intake forms', 'Recall reminders', 'No-show follow-up', 'Daily admin reports', 'Data entry between systems'];
-const PROOF = [['15 min', 'free assessment call'], ['$1,000', 'one-time'], ['24/7', 'patients can book']];
+const PROOF = [['15 min', 'free assessment call'], ['One-time', 'simple price'], ['24/7', 'patients can book']];
 
 export default function Hero() {
   return (
@@ -35,9 +35,9 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-ink" aria-hidden="true" />
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 pb-12 sm:px-8 lg:grid-cols-[1.12fr_0.88fr] lg:gap-14">
         <div className="hero-copy">
-          <p className="tag rise"><span className="pulse-dot" aria-hidden="true" />7/14-day guarantee &middot; Built in Canada</p>
+          <p className="tag rise"><span className="pulse-dot" aria-hidden="true" />Zero-risk guarantee &middot; Built in Canada</p>
           <h1 className="rise rise-2 mt-3 md:mt-5 text-[2rem] font-bold leading-[1.08] text-fg sm:text-[2.75rem] lg:text-[3.25rem]">
-            <span className="text-accent-strong">Live in 7 days. Results in 14.</span> Or your $1,000 back.
+            <span className="text-accent-strong">Live in 7 days. Results in 14.</span> Or you don’t pay. Zero-risk.
           </h1>
           <p className="rise rise-3 hero-subline mt-3 md:mt-5 max-w-xl text-xl font-semibold leading-snug text-fg md:text-2xl">
             And you keep everything we built.
@@ -45,7 +45,7 @@ export default function Hero() {
           <p className="rise rise-3 hero-sub mt-4 md:mt-6 max-w-xl text-base md:text-lg leading-relaxed text-fg-2">
             AI automation for{' '}
             <WordCycle words={['optometry', 'dental', 'physio', 'chiropractic']} className="rounded-md bg-accent/15 px-1.5 font-semibold text-accent-strong" />{' '}
-            clinics across Canada. All four automations, together, for one $1,000 one-time.
+            clinics across Canada. All four automations, together, one simple one-time price.
           </p>
           <div className="rise rise-4 hero-cta mt-4 md:mt-8 flex flex-col items-start gap-2 md:gap-3 sm:flex-row sm:items-center">
             <BookButton size="lg" />
