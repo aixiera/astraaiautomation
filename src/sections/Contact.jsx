@@ -59,7 +59,7 @@ export default function Contact({ navigate }) {
         <FadeContent duration={0.6}>
           <span className="eyebrow">Contact</span>
           <h2 id="contact-title" className="h2">Get your free AI opportunity assessment.</h2>
-          <p className="lead">In 15 minutes we find where your clinic loses the most time and what automating it would be worth. No cost, no obligation.</p>
+          <p className="lead">In 30 minutes we find where your clinic loses the most time and what automating it would be worth. No cost, no obligation.</p>
           <div className="mt-8 flex flex-col gap-4">
             <BookButton size="lg" className="self-start" />
             <a href={`mailto:${CONTACT_EMAIL}?subject=Free%20assessment`} className="inline-flex items-center gap-2 text-sm text-muted hover:text-fg"><Mail className="size-4" aria-hidden="true" />Prefer email? {CONTACT_EMAIL}</a>
