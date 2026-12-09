@@ -25,7 +25,7 @@ export default function Method() {
         <div className="lg:sticky lg:top-28 lg:self-start">
           <FadeContent duration={0.6}>
             <span className="eyebrow eyebrow--indigo">How it works</span>
-            <h2 id="method-title" className="h2">Four steps. No risk to you.</h2>
+            <h2 id="method-title" className="h2">Four steps. How the guarantee works.</h2>
             <p className="lead">You see the plan and the target before any work starts.</p>
             <div className="mt-8 rounded-2xl border border-accent/40 bg-accent/10 p-6">
               <div className="flex items-center gap-3 text-accent-strong"><ShieldCheck className="size-6" aria-hidden="true" /><span className="font-display text-lg font-semibold">$1,000 one-time</span></div>
