@@ -14,7 +14,7 @@ const S = [
   { h: 'Confidentiality and publicity', p: ['We keep your business and patient information confidential. We will not name your clinic or publish results without your written permission.'] },
   { h: 'Website use', p: ['The site content is provided for general information. Do not misuse the site, attempt to disrupt it or submit unlawful, harmful or patient health information through it.'] },
   { h: 'Limitation of liability', p: ['To the extent permitted by law, the website is provided “as is”, and Astra is not liable for indirect or consequential losses arising from its use. Liability under a paid engagement is set out in that engagement’s agreement.'] },
-  { h: 'Governing law and contact', p: [`These terms are governed by the laws of British Columbia and the federal laws of Canada that apply there. Questions: ${CONTACT_EMAIL}.`] },
+  { h: 'Governing law and contact', p: [`These terms are governed by the laws of Canada and the laws of the province that apply. Questions: ${CONTACT_EMAIL}.`] },
 ];
 
 export default function Terms() {

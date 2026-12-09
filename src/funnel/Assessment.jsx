@@ -15,7 +15,7 @@ const FAQ = [
   ['Is it really free?', 'Yes. The assessment is a free 15-minute call. You leave with a clear view of what to automate first, whether or not you work with us.'],
   ['What does “proven results” mean?', 'Before we build, we agree in writing on one measurable target (for example, admin hours per week) and how it’s measured. You pay the balance only once that target is met.'],
   ['What systems do you work with?', 'We check your booking and practice software on the call. Where a direct connection isn’t possible, we use secure forms or booking links.'],
-  ['Is patient data safe?', 'Data stays in accounts your clinic owns. We follow BC PIPA and PIPEDA and agree how information is handled before any work starts.'],
+  ['Is patient data safe?', 'Data stays in accounts your clinic owns. We follow PIPEDA and Canadian privacy law and agree how information is handled before any work starts.'],
 ];
 
 function Vsl() {
@@ -93,7 +93,7 @@ export default function Assessment({ navigate }) {
       <section className="mx-auto mt-16 max-w-3xl px-5">
         <div className="card flex flex-col items-center gap-5 p-6 text-center sm:flex-row sm:text-left">
           <img src="/logo-mark@2x.png" alt="" width="72" height="72" className="size-18 rounded-2xl bg-ink p-2" />
-          <div><h2 className="text-xl font-semibold text-fg">Who you’ll talk to</h2><p className="mt-1 text-muted">Alex Bi, founder of Astra AI Automation, based in British Columbia. Alex runs every assessment call personally.</p></div>
+          <div><h2 className="text-xl font-semibold text-fg">Who you’ll talk to</h2><p className="mt-1 text-muted">Alex Bi, founder of Astra AI Automation, based in Canada. Alex runs every assessment call personally.</p></div>
         </div>
       </section>
 

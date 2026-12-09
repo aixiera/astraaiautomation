@@ -8,8 +8,8 @@ const FAQS = [
   ['Does it work with our clinic software?', 'Usually, yes. We check your booking and records systems on the free call. If a direct connection isn’t possible, we use secure forms or booking links instead.'],
   ['What does it cost?', 'The assessment is free. After it, you get a fixed written quote. You pay full price only once the agreed result is proven.'],
   ['How long until it’s running?', 'It depends on your systems and the task. Your written plan includes a launch date before any work starts.'],
-  ['Is patient information safe?', 'We follow BC PIPA and PIPEDA, keep data in accounts you own, and agree how information is handled before we start.'],
-  ['Do you only work in BC?', 'No. We’re based in BC and work with clinics across Canada.'],
+  ['Is patient information safe?', 'We follow PIPEDA and Canadian privacy law, keep data in accounts you own, and agree how information is handled before we start.'],
+  ['Do you work with clinics across Canada?', 'Yes. We’re based in Canada and work with clinics across the country.'],
 ];
 
 export default function FAQ() {

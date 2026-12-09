@@ -35,7 +35,7 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-ink" aria-hidden="true" />
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 pb-12 sm:px-8 lg:grid-cols-[1.12fr_0.88fr] lg:gap-14">
         <div>
-          <p className="tag rise"><span className="pulse-dot" aria-hidden="true" />Zero-risk guarantee &middot; Built in BC</p>
+          <p className="tag rise"><span className="pulse-dot" aria-hidden="true" />Zero-risk guarantee &middot; Built in Canada</p>
           <h1 className="rise rise-2 mt-6 text-[2.35rem] font-bold leading-[1.04] text-fg sm:text-6xl lg:text-[4rem]">
             If we don&rsquo;t get you <span className="text-accent-strong">10&nbsp;clients in 15&nbsp;days</span>, you pay nothing. <span className="text-gradient">Zero-risk.</span>
           </h1>

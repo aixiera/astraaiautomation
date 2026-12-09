@@ -12,7 +12,7 @@ Stack: React 19 + Vite + Tailwind CSS v4 + 20 React Bits components (`src/compon
 | `/assessment/book` | Booking page: Google Calendar schedule visible at once, optional prep survey beside it (every Book button lands here) |
 | `/assessment/thanks` | Unqualified result (`?r=role` share with owner, `?r=fit` not a fit) |
 | `/thank-you` | Optional confirmation page (homepage form) |
-| `/privacy`, `/terms` | Legal (BC PIPA, PIPEDA, CASL, Quebec Law 25) |
+| `/privacy`, `/terms` | Legal (PIPEDA, Canadian privacy law, CASL, Quebec Law 25) |
 
 ## Settings (`src/config.js`)
 | Constant | What it does |

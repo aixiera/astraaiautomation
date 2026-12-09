@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:px-8 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <Logo electric />
-          <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">AI automation for Canadian clinics. Based in British Columbia.</p>
+          <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">AI automation for Canadian clinics. Based in Canada.</p>
           <a href={`mailto:${CONTACT_EMAIL}`} className="mt-3 inline-block text-sm text-accent-strong hover:underline">{CONTACT_EMAIL}</a>
         </div>
         <nav aria-label="Footer">
@@ -25,7 +25,7 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <p className="border-t border-line px-5 py-6 text-center text-xs text-muted">© {new Date().getFullYear()} Astra AI Automation · British Columbia, Canada</p>
+      <p className="border-t border-line px-5 py-6 text-center text-xs text-muted">© {new Date().getFullYear()} Astra AI Automation · Canada</p>
     </footer>
   );
 }

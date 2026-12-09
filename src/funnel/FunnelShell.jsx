@@ -14,7 +14,7 @@ export default function FunnelShell({ children, callout }) {
         <a href="/privacy" className="hover:text-fg">Privacy policy</a><span className="mx-2">·</span>
         <a href="/terms" className="hover:text-fg">Terms</a>
         {trackingConfigured() && <><span className="mx-2">·</span><button onClick={openPrivacyChoices} className="hover:text-fg">Privacy choices</button></>}
-        <p className="mt-2">Astra AI Automation, BC, Canada</p>
+        <p className="mt-2">Astra AI Automation, Canada</p>
       </footer>
     </div>
   );

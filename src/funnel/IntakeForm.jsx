@@ -26,7 +26,7 @@ function Select({ label, value, onChange, options, required = false }) {
 }
 
 export default function IntakeForm() {
-  const [a, setA] = useState({ firstName: '', email: '', phone: '', clinicType: '', role: '', locations: '', system: '', bottleneck: '', province: 'British Columbia', contactConsent: false, website: '' });
+  const [a, setA] = useState({ firstName: '', email: '', phone: '', clinicType: '', role: '', locations: '', system: '', bottleneck: '', province: '', contactConsent: false, website: '' });
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
   const started = useRef(false);
@@ -92,7 +92,7 @@ export default function IntakeForm() {
         <label className="label">First name<input className="field" required maxLength={60} autoComplete="given-name" value={a.firstName} onChange={e => set('firstName')(e.target.value)} /></label>
         <label className="label">Work email<input className="field" type="email" required maxLength={254} autoComplete="email" value={a.email} onChange={e => set('email')(e.target.value)} /></label>
         <label className="label">Mobile phone<span className="font-normal text-muted"> (optional)</span><input className="field" type="tel" maxLength={30} autoComplete="tel" value={a.phone} onChange={e => set('phone')(e.target.value)} /></label>
-        <label className="label">Province<select className="field" required value={a.province} onChange={e => set('province')(e.target.value)}>{PROVINCES.map(p => <option key={p}>{p}</option>)}</select></label>
+        <label className="label">Province<select className="field" required value={a.province} onChange={e => set('province')(e.target.value)}><option value="" disabled>Choose…</option>{PROVINCES.map(p => <option key={p}>{p}</option>)}</select></label>
       </div>
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" value={a.website} onChange={e => set('website')(e.target.value)} />
       <label className="mt-4 flex items-start gap-3 text-xs leading-relaxed text-muted">
