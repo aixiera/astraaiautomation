@@ -6,7 +6,7 @@ import WorkflowConsole from '../components/fx/WorkflowConsole.jsx';
 import Marquee from '../components/fx/Marquee.jsx';
 
 const AUTOMATIONS = ['24/7 booking assistant', 'Missed-call text-back', 'Online intake forms', 'Recall reminders', 'No-show follow-up', 'Daily admin reports', 'Data entry between systems'];
-const PROOF = [['15 min', 'free assessment call'], ['$0', 'until results are proven'], ['24/7', 'patients can book']];
+const PROOF = [['15 min', 'free assessment call'], ['$1,000', 'one-time'], ['24/7', 'patients can book']];
 
 export default function Hero() {
   return (
@@ -35,10 +35,17 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-ink" aria-hidden="true" />
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 pb-12 sm:px-8 lg:grid-cols-[1.12fr_0.88fr] lg:gap-14">
         <div>
-          <p className="tag rise"><span className="pulse-dot" aria-hidden="true" />Zero-risk guarantee &middot; Built in Canada</p>
-          <h1 className="rise rise-2 mt-6 text-[2.35rem] font-bold leading-[1.04] text-fg sm:text-6xl lg:text-[4rem]">
-            If we don&rsquo;t get you <span className="text-accent-strong">10&nbsp;clients in 15&nbsp;days</span>, you pay nothing. <span className="text-gradient">Zero-risk.</span>
+          <p className="tag rise"><span className="pulse-dot" aria-hidden="true" />10-in-15 guarantee &middot; Built in Canada</p>
+          <h1 className="rise rise-2 mt-5 text-[2rem] font-bold leading-[1.08] text-fg sm:text-[2.75rem] lg:text-[3.25rem]">
+            <span className="text-accent-strong">10 booked new patients in 15&nbsp;days</span>, or your $1,000 back, and we keep working free until you hit&nbsp;10.
           </h1>
+          <p id="guarantee" className="rise rise-3 mt-4 max-w-xl scroll-mt-28 text-[0.95rem] leading-relaxed text-fg sm:text-base">
+            The 15 days start when your ads go live. Booked = a new patient with a confirmed appointment in your calendar. Requires an ad budget of at least $75/day paid directly to Meta, open new-patient slots, and follow-up on leads within 1 business day. Full terms in your written agreement. For clinics in Canada.
+          </p>
+          <p className="rise rise-3 mt-3 flex max-w-xl items-start gap-2.5 rounded-xl border border-accent/25 bg-accent/[0.07] px-4 py-3 text-sm leading-relaxed text-fg-2 sm:text-[0.95rem]">
+            <ShieldCheck className="mt-0.5 size-4 shrink-0 text-accent-strong" aria-hidden="true" />
+            <span><span className="font-semibold text-accent-strong">Plus:</span> every missed call gets a text back within 60 seconds. If we miss more than 1 in 20 in your first 30 days, you get your $1,000 back.</span>
+          </p>
           <p className="rise rise-3 mt-6 max-w-xl text-lg leading-relaxed text-fg-2">
             AI automation for{' '}
             <WordCycle words={['optometry', 'dental', 'physio', 'chiropractic']} className="rounded-md bg-accent/15 px-1.5 font-semibold text-accent-strong" />{' '}
@@ -50,10 +57,7 @@ export default function Hero() {
               See what we automate <ArrowDown className="size-4" aria-hidden="true" />
             </a>
           </div>
-          <p className="rise rise-4 mt-3 flex items-start gap-2 text-sm text-muted">
-            <ShieldCheck className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />
-            <span>Free 15-minute call. The guarantee is agreed in writing before we start. <a href="/terms#s4" className="underline underline-offset-4 hover:text-fg">Terms</a></span>
-          </p>
+          <p className="rise rise-4 mt-3 text-sm text-fg-2">Free 15-minute call. No obligation.</p>
           <dl className="rise rise-5 mt-10 grid max-w-lg grid-cols-3 gap-px overflow-hidden rounded-2xl border border-line bg-line">
             {PROOF.map(([n, l]) => (
               <div key={l} className="flex flex-col bg-ink/85 px-4 py-3">

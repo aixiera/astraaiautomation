@@ -28,8 +28,8 @@ export default function Method() {
             <h2 id="method-title" className="h2">Four steps. No risk to you.</h2>
             <p className="lead">You see the plan and the target before any work starts.</p>
             <div className="mt-8 rounded-2xl border border-accent/40 bg-accent/10 p-6">
-              <div className="flex items-center gap-3 text-accent-strong"><ShieldCheck className="size-6" aria-hidden="true" /><span className="font-display text-lg font-semibold">Results-first pricing</span></div>
-              <p className="mt-3 leading-relaxed text-fg/90">You pay full price only once the agreed result is proven. If we miss the target, you don’t pay the balance.</p>
+              <div className="flex items-center gap-3 text-accent-strong"><ShieldCheck className="size-6" aria-hidden="true" /><span className="font-display text-lg font-semibold">$1,000 one-time</span></div>
+              <p className="mt-3 leading-relaxed text-fg/90">One price: $1,000 one-time. 10 booked new patients in 15 days, or your $1,000 back, and we keep working free until you hit 10.</p>
             </div>
             <BookButton className="mt-8" />
           </FadeContent>

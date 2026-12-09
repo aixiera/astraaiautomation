@@ -1,7 +1,7 @@
 // Headline + call-out swap by utm_content (funnel brief §3.1).
 const VARIANTS = {
   c01: { h1: '12 hours a week of manual work down to 3.' },
-  c02: { h1: 'A free AI assessment. You pay only once results are proven.' },
+  c02: { h1: 'A free AI assessment. 10 booked new patients in 15 days or your $1,000 back.' },
   c03: { h1: 'Less admin for your front desk. Built for optometry clinics.', callout: 'For optometry clinic owners' },
   c04: { h1: 'Stop retyping intake forms. Automate the admin.' },
 };

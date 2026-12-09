@@ -13,7 +13,7 @@ const OUTCOMES = [
 ];
 const FAQ = [
   ['Is it really free?', 'Yes. The assessment is a free 15-minute call. You leave with a clear view of what to automate first, whether or not you work with us.'],
-  ['What does “proven results” mean?', 'Before we build, we agree in writing on one measurable target (for example, admin hours per week) and how it’s measured. You pay the balance only once that target is met.'],
+  ['What is the 10-in-15 guarantee?', '10 booked new patients in 15 days, or your $1,000 back, and we keep working free until you hit 10. The 15 days start when your ads go live. Full terms are in your written agreement before we start. For clinics in Canada.'],
   ['What systems do you work with?', 'We check your booking and practice software on the call. Where a direct connection isn’t possible, we use secure forms or booking links.'],
   ['Is patient data safe?', 'Data stays in accounts your clinic owns. We follow PIPEDA and Canadian privacy law and agree how information is handled before any work starts.'],
 ];
@@ -77,16 +77,16 @@ export default function Assessment({ navigate }) {
       <section className="mx-auto mt-16 max-w-3xl px-5" aria-labelledby="how-title">
         <h2 id="how-title" className="text-center text-3xl font-semibold text-fg">How it works</h2>
         <ol className="mt-8 grid gap-4 sm:grid-cols-3">
-          {['Book a free assessment.', 'We map where your clinic loses time and give you a plain plan.', 'You approve, we build, and you pay only once results are proven.'].map((t, n) => (
+          {['Book a free assessment.', 'We map where your clinic loses time and give you a plain plan.', 'You approve, we build, and launch your ads and automations.'].map((t, n) => (
             <li key={t} className="card p-5"><span className="font-display text-sm font-semibold text-accent">Step {n + 1}</span><p className="mt-2 text-fg/90">{t}</p></li>
           ))}
         </ol>
         <div className="mt-6 rounded-2xl border border-accent/40 bg-accent/10 p-6">
-          <h3 className="font-semibold text-fg">The pay-after-results terms, in plain words</h3>
+          <h3 className="font-semibold text-fg">The 10-in-15 guarantee, in plain words</h3>
           <ul className="mt-3 space-y-2 text-sm text-fg/85">
-            {['We agree on one measurable result and how it’s measured before work starts.', 'We measure after an agreed number of days, together with you.', 'If the result is met, the balance is due. If not, you don’t pay it.', 'Any software costs and deposit are listed upfront in your written plan.'].map(t => <li key={t} className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />{t}</li>)}
+            {['10 booked new patients in 15 days, or your $1,000 back, and we keep working free until you hit 10.', 'The 15 days start when your ads go live. Booked = a new patient with a confirmed appointment in your calendar.', 'Requires an ad budget of at least $75/day paid directly to Meta, open new-patient slots, and follow-up on leads within 1 business day.', 'Plus: every missed call gets a text back within 60 seconds. If we miss more than 1 in 20 in your first 30 days, you get your $1,000 back.', 'Our price is $1,000 one-time. Full terms in your written agreement. For clinics in Canada.'].map(t => <li key={t} className="flex gap-2"><Check className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />{t}</li>)}
           </ul>
-          <a href="/terms#s4" className="mt-3 inline-block text-sm text-accent-strong underline">Full terms</a>
+          <a href="/#guarantee" className="mt-3 inline-block text-sm text-accent-strong underline">Guarantee details</a>
         </div>
       </section>
 

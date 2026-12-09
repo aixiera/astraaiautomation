@@ -36,7 +36,7 @@ const TITLES = {
 
 const DESCRIPTIONS = {
   '/': 'AI automation for Canadian clinics: 24/7 booking, intake forms, patient recalls and admin work. Based in Canada. Book a free assessment.',
-  '/assessment': 'Free AI opportunity assessment for Canadian clinics. Pay only once results are proven.',
+  '/assessment': 'Free AI opportunity assessment for Canadian clinics. 10 booked new patients in 15 days or your $1,000 back.',
   '/assessment/book': 'Book a free 15-minute AI opportunity assessment on Google Meet.',
   '/privacy': 'How Astra AI Automation handles personal information under PIPEDA, Canadian privacy law and CASL.',
   '/terms': 'Terms for using astraaiautomation.com and requesting a free assessment.',
