@@ -12,7 +12,7 @@ const FINE_PRINT = [
   'The 7-day go-live starts once we have your system access, forms and patient list. Delays on your side pause the clock. The 14-day results window starts at go-live.',
   'One refund per clinic, whichever promise we miss first, paid within 10 business days. You keep the system.',
   'Every count comes from your weekly report and your own calendar. "New appointments" means bookings made through our text-back or booking bot.',
-  'The outreach promise needs an overdue list of 200+ patients (12+ months since last visit). The booking promise is for clinics that miss about 10+ calls a week.',
+  'The outreach promise needs an overdue list of 200+ patients (12+ months since last visit). The booking promise is for clinics that miss about 10+ calls a week. The booking promise is also missed if more than 1 in 20 missed calls don\u2019t get an automatic text back within 60 seconds.',
   'Texts only go to patients who\u2019ve consented, as Canada\u2019s anti-spam law requires.',
   'We guarantee the system works and hits these numbers. Your clinic\u2019s own results beyond that aren\u2019t promised.',
 ];

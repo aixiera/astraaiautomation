@@ -5,7 +5,7 @@ import BookButton from '../components/BookButton.jsx';
 import { useEffect, useState } from 'react';
 
 const STEPS = [
-  { icon: PhoneCall, n: '01', title: 'Discovery call', text: 'A free 15-minute call. We learn where your team’s hours go and pick the task worth automating first.' },
+  { icon: PhoneCall, n: '01', title: 'Discovery call', text: 'A free 15-minute call. We learn where your team’s hours go and show you how all four will work in your clinic.' },
   { icon: Map, n: '02', title: 'Map the solution', text: 'You get a written plan: what we build, the result we’ll measure, the price and the timeline.' },
   { icon: Wrench, n: '03', title: 'Implement', text: 'We build it inside your existing tools and test it with your staff before patients see it.' },
   { icon: LineChart, n: '04', title: 'Measure results', text: 'After an agreed number of days, we compare hours and bookings against where you started.' },
@@ -30,6 +30,7 @@ export default function Method() {
             <div className="mt-8 rounded-2xl border border-accent/40 bg-accent/10 p-6">
               <div className="flex items-center gap-3 text-accent-strong"><ShieldCheck className="size-6" aria-hidden="true" /><span className="font-display text-lg font-semibold">$1,000 one-time</span></div>
               <p className="mt-3 leading-relaxed text-fg/90">One price: $1,000 one-time. Live in 7 days, results in 14, or your $1,000 back, and you keep everything we built.</p>
+              <p className="mt-2 text-sm leading-relaxed text-fg-2">Your clinic pays its own texting and AI tool accounts directly, about $15–40 CAD a month. We set them up.</p>
             </div>
             <BookButton className="mt-8" />
           </FadeContent>
