@@ -13,11 +13,15 @@ export const BOOKING_URL = import.meta.env.VITE_GOOGLE_CALENDAR_BOOKING_URL || D
 // Embeddable schedule (?gv=true): inline iframe + Google's pop-up button.
 export const BOOKING_EMBED_URL = import.meta.env.VITE_GOOGLE_CALENDAR_EMBED_URL || DEFAULT_BOOKING_EMBED_URL;
 
-export const CONTACT_EMAIL = 'bia446635@gmail.com';
+// Public contact address shown on the site (footer, contact section, legal pages, mailto links).
+export const CONTACT_EMAIL = 'kairui@astraaiautomation.com';
 
 // Contact + survey notification emails go through FormSubmit. The first
-// submission triggers an activation email to CONTACT_EMAIL (click once).
-export const FORM_ENDPOINT = `https://formsubmit.co/ajax/${CONTACT_EMAIL}`;
+// submission triggers an activation email to FORMSUBMIT_EMAIL (click once).
+// Kept separate from CONTACT_EMAIL on purpose, so changing the public address
+// does not change where form alerts are delivered.
+export const FORMSUBMIT_EMAIL = 'bia446635@gmail.com';
+export const FORM_ENDPOINT = `https://formsubmit.co/ajax/${FORMSUBMIT_EMAIL}`;
 
 // Optional 60–90 s VSL for /assessment (MP4 URL or YouTube/Vimeo embed URL).
 export const VSL_URL = '';
