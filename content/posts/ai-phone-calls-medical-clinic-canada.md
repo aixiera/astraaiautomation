@@ -19,7 +19,7 @@ faq:
   - q: "What is the difference between an AI answering service and an AI receptionist?"
     a: "The labels overlap. An answering service takes messages. A receptionist-style tool also books, reschedules and sends confirmations. Check what each product actually does."
   - q: "Does Astra build a voice agent that answers the phone?"
-    a: "My focus today is chat booking, intake, reminders and missed-call text-back. If you need live voice answering, I will say in the assessment whether I am the right fit."
+    a: "Voice call answering is a separate service from missed-call text-back and chat booking. The live demos are chat only, and I don't have voice results to publish. If you want a voice agent, ask in the assessment how it would be scoped for your clinic, and I will say plainly what is realistic."
   - q: "What about urgent calls after hours?"
     a: "Any automated tool should tell people to call emergency services (911) for emergencies and give your clinic's urgent instructions. Do not let a bot judge urgency alone."
 ---
@@ -37,7 +37,7 @@ Clinics usually mean one of three things:
 2. **Catch the calls nobody picks up** and follow up by text so the patient isn't lost (missed-call text-back).
 3. **Move the routine requests off the phone** onto chat or a booking page that works around the clock.
 
-Vendors in Canada sell all three, and some combine them. My own focus today is 2 and 3, together with intake and reminders. If you need option 1, I will say in the assessment whether I'm the right fit and I won't oversell. My live demos on [/demo](/demo) show the chat and intake side, not text-back.
+Vendors in Canada sell all three, and some combine them, but they are separate services with different setup, testing and risks. **Missed-call text-back** and **chat booking** are the text-based tools. **Voice call answering** (a voice agent that talks to the caller) is its own service, and I scope it separately. I don't have a public voice demo, voice results or case studies to show, so I won't quote any. My live demos on [/demo](/demo) show the chat booking assistant and the intake form only. They do not answer phone calls and they do not show text-back.
 
 ## What can reasonably be automated
 
@@ -68,19 +68,19 @@ For urgent matters, a tool should tell people to call 911 for an emergency and g
 
 ## AI answering service vs AI receptionist vs human service
 
-| | Traditional answering service | AI receptionist (voice or chat) | Chat + text-back booking |
-|---|---|---|---|
-| Takes a message | Yes | Yes | Yes |
-| Books into your calendar | Sometimes | Often | Yes (what I build) |
-| Handles a distressed caller | Human | Must hand off | Must hand off |
-| After-hours cost model | Often per call or per minute | Varies | Fixed project |
-| Main risk | Slow, messages only | Wrong answers, privacy | Needs patients to prefer text or chat |
+| | Traditional answering service | Voice agent (answers calls) | Chat booking assistant | Missed-call text-back |
+|---|---|---|---|---|
+| Takes a message | Yes | Yes | Yes | Replies with a booking link |
+| Books into your calendar | Sometimes | Often | Yes (what the live demo does) | Only through the link |
+| Handles a distressed caller | Human | Must hand off | Must hand off | Must hand off |
+| After-hours cost model | Often per call or per minute | Varies | Varies | Varies |
+| Main risk | Slow, messages only | Wrong answers, privacy | Needs patients to prefer chat | Needs patient consent for texts |
 
 Prices vary a lot, so I won't quote any. Ask each provider for the real monthly cost for your call volume.
 
 ## The Canada and BC angle
 
-- **Privacy:** calls and chats contain personal information. BC private clinics are generally under PIPA. Ask where recordings, transcripts and messages are stored. My rule for real clinic builds: patient data stays on Canadian servers. My demos use fake data only. See [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).
+- **Privacy:** calls and chats contain personal information. BC private clinics are generally under PIPA. Ask where recordings, transcripts and messages are stored. For real clinic builds, I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, without promising Canadian hosting. My demos use fake data only. See [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).
 - **Say it is automated.** The caller or chatter should know.
 - **Language:** Metro Vancouver clinics serve many languages. Ask any provider which languages it handles live, and what the fallback is for the rest.
 - **Consent for texts:** keep messages transactional (a booking link in reply to a call) and check CASL with an advisor.
@@ -106,7 +106,7 @@ The labels overlap. An answering service takes messages. A receptionist-style to
 
 ### Does Astra build a voice agent that answers the phone?
 
-My focus today is chat booking, intake, reminders and missed-call text-back. If you need live voice answering, I will say in the assessment whether I am the right fit.
+Voice call answering is a separate service from missed-call text-back and chat booking. The live demos are chat only, and I don't have voice results to publish. If you want a voice agent, ask in the assessment how it would be scoped for your clinic, and I will say plainly what is realistic.
 
 ### What about urgent calls after hours?
 

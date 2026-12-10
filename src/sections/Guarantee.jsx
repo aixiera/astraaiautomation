@@ -2,7 +2,7 @@ import { ShieldCheck } from 'lucide-react';
 import FadeContent from '../components/reactbits/FadeContent/FadeContent.jsx';
 
 const PROMISES = [
-  ['Appointment booking customer service bot 24/7', 'Every call, text and chat answered within 60 seconds, day or night. At least 2 new appointments booked by the bot in 14 days, or a full refund.'],
+  ['Appointment booking customer service bot 24/7', 'Every missed call gets a text back, and every chat message gets a reply, within 60 seconds, day or night. At least 2 new appointments booked by the bot in 14 days, or a full refund.'],
   ['Intake and forms data automation', 'No more retyping paperwork by day 7. If your staff still has to retype a single intake form after go-live, you get a full refund.'],
   ['Patient and community outreach', '5 overdue patients back in your chair within 14 days of go-live, or a full refund.'],
   ['Administrative automation to manage internal data', '5 hours of admin off your front desk every week, starting week 2, or a full refund.'],

@@ -6,7 +6,7 @@ import { track } from '../analytics.js';
 import { VSL_URL, VSL_POSTER } from '../config.js';
 
 const OUTCOMES = [
-  [CalendarClock, 'Appointment booking customer service bot 24/7', 'Every call, text and chat answered within 60 seconds, day or night. At least 2 new appointments booked by the bot in 14 days, or a full refund.'],
+  [CalendarClock, 'Appointment booking customer service bot 24/7', 'Every missed call gets a text back, and every chat message gets a reply, within 60 seconds, day or night. At least 2 new appointments booked by the bot in 14 days, or a full refund.'],
   [ClipboardList, 'Intake and forms data automation', 'No more retyping paperwork by day 7. If your staff still has to retype a single intake form after go-live, you get a full refund.'],
   [BellRing, 'Patient and community outreach', '5 overdue patients back in your chair within 14 days of go-live, or a full refund.'],
   [Database, 'Administrative automation to manage internal data', '5 hours of admin off your front desk every week, starting week 2, or a full refund.'],
@@ -15,7 +15,7 @@ const FAQ = [
   ['Is it really free?', 'Yes. The assessment is a free 15-minute call. You leave with a clear view of how all four will work in your clinic, whether or not you work with us.'],
   ['What is the 7/14-day guarantee?', 'Live in 7 days. Results in 14. Or a full refund. And you keep everything we built. Each of our four automations has its own promise; the fine print below explains how the guarantee works.'],
   ['What systems do you work with?', 'We check your booking and practice software on the call. Where a direct connection isn’t possible, we use secure forms or booking links.'],
-  ['Is patient data safe?', 'Data stays in accounts your clinic owns. We follow PIPEDA and Canadian privacy law and agree how information is handled before any work starts.'],
+  ['Is patient data safe?', 'Data stays in accounts your clinic owns. We work with each clinic to meet PIPEDA and provincial privacy requirements, and agree how information is handled and where it is stored before any work starts.'],
 ];
 
 function Vsl() {

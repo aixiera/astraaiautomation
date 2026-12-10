@@ -28,4 +28,4 @@ Native pieces (rolldown, lightningcss, @tailwindcss/oxide) ship as prebuilt opti
 
 ## Reporting
 
-Email bia446635@gmail.com with "Security" in the subject.
+Email kairui@astraaiautomation.com with "Security" in the subject.

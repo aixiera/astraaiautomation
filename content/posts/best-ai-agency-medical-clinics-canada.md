@@ -45,7 +45,7 @@ You should be able to use a working example. We have two live demos on [/demo](/
 
 ### 3. Where is patient data stored and processed?
 
-Ask for the answer in writing, including every sub-processor (hosting, AI model provider, email, spreadsheets). My rule for a real clinic build is that patient data stays on Canadian servers. My demos use fake data only, so they make no promise about patient data.
+Ask for the answer in writing, including every sub-processor (hosting, AI model provider, email, spreadsheets). For a real clinic build, I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored. I do not promise Canadian hosting, and I put hosting and every sub-processor in writing before I build. My demos use fake data only, so they make no promise about patient data.
 
 ### 4. Which law do you build around, and do you claim "compliance"?
 

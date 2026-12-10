@@ -230,6 +230,233 @@ export const MD_POSTS = [
     ]
   },
   {
+    "slug": "ai-patient-recall-optometry-clinics-canada",
+    "title": "AI Patient Recall for Optometry Clinics in Canada",
+    "description": "How an optometry clinic in Canada can bring overdue patients back with text recall: who is due, what CASL consent needs, and what to track. Not legal advice.",
+    "date": "2026-12-10",
+    "tag": "Patient growth",
+    "keywords": [
+      "optometry patient recall",
+      "optometry recall system canada",
+      "ai patient recall for optometry",
+      "eye exam reminder text",
+      "overdue patients optometry",
+      "optometry recall CASL",
+      "optometry front desk automation"
+    ],
+    "body": [
+      {
+        "p": "**The short answer:** recall is the quiet engine of an optometry practice. The patients on your overdue list already know you, already have a file, and are usually one clear message away from booking. Software can find who is due, send a short text with a booking link, stop when the patient books and hand every reply to your team. The hard parts are not technical. They are choosing the right interval, having a valid consent basis, and keeping the message free of health details."
+      },
+      {
+        "p": "I'm Kairui Bi, founder of Astra AI Automation in BC. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer, so treat the consent and privacy points below as orientation and confirm them with your own advisor."
+      },
+      {
+        "h2": "What recall is, and what it is not"
+      },
+      {
+        "p": "Recall means contacting patients who are due or overdue for their next exam. A **reminder** is a message about an appointment that is already booked. They look similar on a phone, but they work differently:"
+      },
+      {
+        "ul": [
+          "A reminder protects a slot you already filled.",
+          "A recall creates a new booking from someone who has drifted away."
+        ]
+      },
+      {
+        "p": "Both matter. I wrote about reminders and no-shows in [how to get more patients by not losing the ones you have](/blog/get-more-patients-medical-clinic-canada). This post is about the second one."
+      },
+      {
+        "h2": "Who is actually due?"
+      },
+      {
+        "p": "Start with your clinicians, not with software. The Canadian Association of Optometrists publishes a [position statement on eye exam frequency](https://www.opto.ca/sites/default/files/resources/documents/CAO_Position_Statement_Eye_Exam_Frequency_ENG.pdf) (reviewed July 2024). For low-risk patients without symptoms, it suggests:"
+      },
+      {
+        "table": {
+          "head": [
+            "Age group",
+            "Suggested comprehensive exam frequency"
+          ],
+          "rows": [
+            [
+              "Birth to 24 months",
+              "First exam between six and nine months"
+            ],
+            [
+              "2 to 5 years",
+              "At least one exam"
+            ],
+            [
+              "6 to 19 years",
+              "Annually"
+            ],
+            [
+              "20 to 64 years",
+              "Every two years"
+            ],
+            [
+              "65 and over",
+              "Annually, or as recommended"
+            ]
+          ]
+        }
+      },
+      {
+        "p": "The same statement says that only the examining clinician can decide when a particular patient should return, especially for high-risk or symptomatic patients. So a recall rule such as \"due 12 months after the last exam\" is a starting point. Your optometrists should confirm the intervals, and anyone with a clinical follow-up should stay out of automated recall and go to a person."
+      },
+      {
+        "p": "Coverage for eye exams and the rules for who qualifies differ by province, and change. A recall message should not tell a patient what their plan covers."
+      },
+      {
+        "h2": "The consent question (CASL)"
+      },
+      {
+        "p": "Canada's anti-spam law, [CASL](https://fightspam.gc.ca/eic/site/030.nsf/eng/00304.html), focuses on commercial electronic messages: messages that encourage participation in a commercial activity. An invitation to book an eye exam is likely one, so I treat recall texts and emails as if CASL applies unless a lawyer tells me otherwise."
+      },
+      {
+        "p": "CASL allows implied consent in some cases. The CRTC's [guidance on implied consent](https://crtc.gc.ca/eng/com500/guide.htm) describes an existing business relationship: for example, a patient who bought a service from you within the two years before the message, or who made an inquiry within the six months before it. Express consent is not time-limited, but implied consent is."
+      },
+      {
+        "p": "That has a practical consequence for recall lists:"
+      },
+      {
+        "ul": [
+          "A patient last seen 14 months ago may well fall inside the two-year window.",
+          "A patient last seen four years ago may not. They need a different route, such as a postcard or a call from staff, or an express opt-in collected another way.",
+          "Whatever the basis, every message needs to identify the clinic and give a working way to opt out, and opt-outs must be honoured promptly. The CRTC guidance says within 10 business days.",
+          "If you ever have to show consent, the burden of proof is on the sender. Keep a record of how and when each patient's consent was obtained."
+        ]
+      },
+      {
+        "p": "This is orientation, not legal advice. Ask your advisor to review your list rules and your message wording once, before the first send."
+      },
+      {
+        "h2": "Keep the message boring"
+      },
+      {
+        "p": "A text message is not a private channel. Recall wording should carry as little information as possible:"
+      },
+      {
+        "ul": [
+          "The clinic's name and a plain invitation: \"It's time to book your next eye exam.\"",
+          "A booking link and a way to reply STOP.",
+          "No diagnoses, no condition names (such as a diabetic eye exam), no prescription details, no mention of what the exam is for."
+        ]
+      },
+      {
+        "p": "The same minimum-collection habit applies to the booking page. Ask for what the booking needs. For the wider privacy checklist, see [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc)."
+      },
+      {
+        "h2": "A recall workflow that holds up"
+      },
+      {
+        "ol": [
+          "**Define due rules with your optometrists.** Interval by age group and any exclusions (patients under active clinical follow-up, patients who have asked not to be contacted, patients who have moved).",
+          "**Export and clean the list.** Take it from your practice software. Remove duplicates, missing contact details and anyone without a valid consent basis.",
+          "**Split by consent basis.** Patients inside the implied-consent window go to text or email. Others go to a human route.",
+          "**Write one short message and one follow-up.** Keep a clear cap on how many messages one patient can receive.",
+          "**Link straight to booking.** The fewer taps between the message and a booked slot, the better.",
+          "**Stop on booking, reply or opt-out.** Nothing is more irritating than a recall text after the patient has already booked.",
+          "**Send replies to staff.** Questions about symptoms, billing or insurance go to a person with the context attached.",
+          "**Review weekly.** Look at the numbers below and change one thing at a time."
+        ]
+      },
+      {
+        "h2": "What to track"
+      },
+      {
+        "p": "I won't quote an industry average here, because published figures vary and your clinic is the one that matters. Track your own:"
+      },
+      {
+        "ul": [
+          "How many patients were due.",
+          "How many were contacted (and how many were left out for consent or clinical reasons).",
+          "How many replied, booked and then actually attended.",
+          "How many opted out."
+        ]
+      },
+      {
+        "p": "If the opt-out count climbs, the wording or the list is wrong. Fix that before you send more."
+      },
+      {
+        "h2": "Where AI helps, and where it does not"
+      },
+      {
+        "p": "Software is good at the repetitive parts: finding the due list, sending the message on schedule, stopping at the right moment and logging what happened. A chat assistant can also answer routine replies such as hours or location and offer booking times, which I describe in [how our AI booking assistant works](/blog/how-our-ai-booking-assistant-works). People should handle clinical questions, complaints and anything unusual. I cover that split in [what changes for front-desk staff and patients](/blog/ai-front-desk-staff-patients-soft-review)."
+      },
+      {
+        "p": "Be clear about scope when you compare vendors. Text and email recall is one thing. An automated voice call that rings patients is a separate service with its own consent and recording questions. I explain the difference in [what AI can take over on the phones](/blog/ai-phone-calls-medical-clinic-canada)."
+      },
+      {
+        "p": "One honest note about my own demos: the live demos on [/demo](/demo) show a chat booking assistant and an intake form, with fake data. They do not run a recall campaign, and I have no recall results to publish. The recall flow on this site is a description of how I would set it up with a clinic."
+      },
+      {
+        "h2": "FAQ"
+      },
+      {
+        "h3": "What is patient recall in optometry?"
+      },
+      {
+        "p": "Recall is how a clinic contacts patients who are due or overdue for their next eye exam: a text, email, postcard or call that invites them to book. It is different from a reminder for an appointment that is already booked."
+      },
+      {
+        "h3": "How often should optometry patients be recalled?"
+      },
+      {
+        "p": "The Canadian Association of Optometrists suggests annual exams for ages 6 to 19 and 65 and over, and every two years for healthy adults 20 to 64. Only the examining optometrist can set the interval for a specific patient, so your recall rules should come from your clinicians."
+      },
+      {
+        "h3": "Do I need consent to text patients about an eye exam?"
+      },
+      {
+        "p": "Probably, in some form. CASL covers commercial electronic messages, and an invitation to book an exam is likely one. Implied consent from an existing business relationship has time limits, so check your list and your wording with your own advisor."
+      },
+      {
+        "h3": "Can AI send recall messages for me?"
+      },
+      {
+        "p": "Software can build the due list, send a short text with a booking link, stop when the patient books, and route replies to your team. People should still set the rules, approve the wording and handle every reply that is not a simple booking."
+      },
+      {
+        "h3": "Does recall mean calling patients with an automated voice?"
+      },
+      {
+        "p": "No. This post covers text and email recall. Automated voice calls are a separate service with their own consent, recording and privacy questions."
+      },
+      {
+        "h2": "Want to look at your overdue list?"
+      },
+      {
+        "p": "If you would like a second pair of eyes on how recall could work at your clinic, I offer a free 15-minute assessment. I will tell you plainly whether automation would help. [Book a free 15-minute assessment](/assessment/book), or [try the live demos first](/demo)."
+      }
+    ],
+    "author": "Kairui Bi",
+    "primaryKeyword": "optometry patient recall",
+    "faq": [
+      {
+        "q": "What is patient recall in optometry?",
+        "a": "Recall is how a clinic contacts patients who are due or overdue for their next eye exam: a text, email, postcard or call that invites them to book. It is different from a reminder for an appointment that is already booked."
+      },
+      {
+        "q": "How often should optometry patients be recalled?",
+        "a": "The Canadian Association of Optometrists suggests annual exams for ages 6 to 19 and 65 and over, and every two years for healthy adults 20 to 64. Only the examining optometrist can set the interval for a specific patient, so your recall rules should come from your clinicians."
+      },
+      {
+        "q": "Do I need consent to text patients about an eye exam?",
+        "a": "Probably, in some form. Canada's anti-spam law (CASL) covers commercial electronic messages, and an invitation to book an exam is likely one. Implied consent from an existing business relationship has time limits, so check your list and your wording with your own advisor."
+      },
+      {
+        "q": "Can AI send recall messages for me?",
+        "a": "Software can build the due list, send a short text with a booking link, stop when the patient books, and route replies to your team. People should still set the rules, approve the wording and handle every reply that is not a simple booking."
+      },
+      {
+        "q": "Does recall mean calling patients with an automated voice?",
+        "a": "No. This post covers text and email recall. Automated voice calls are a separate service with their own consent, recording and privacy questions."
+      }
+    ]
+  },
+  {
     "slug": "ai-phone-calls-medical-clinic-canada",
     "title": "AI Receptionist for Medical Clinics in Canada: What It Can Take Over",
     "description": "What an AI receptionist can take over for a Canadian clinic's phones, what stays human, and where missed-call text-back and chat fit. From a BC builder.",
@@ -264,7 +491,7 @@ export const MD_POSTS = [
         ]
       },
       {
-        "p": "Vendors in Canada sell all three, and some combine them. My own focus today is 2 and 3, together with intake and reminders. If you need option 1, I will say in the assessment whether I'm the right fit and I won't oversell. My live demos on [/demo](/demo) show the chat and intake side, not text-back."
+        "p": "Vendors in Canada sell all three, and some combine them, but they are separate services with different setup, testing and risks. **Missed-call text-back** and **chat booking** are the text-based tools. **Voice call answering** (a voice agent that talks to the caller) is its own service, and I scope it separately. I don't have a public voice demo, voice results or case studies to show, so I won't quote any. My live demos on [/demo](/demo) show the chat booking assistant and the intake form only. They do not answer phone calls and they do not show text-back."
       },
       {
         "h2": "What can reasonably be automated"
@@ -315,25 +542,29 @@ export const MD_POSTS = [
           "head": [
             "",
             "Traditional answering service",
-            "AI receptionist (voice or chat)",
-            "Chat + text-back booking"
+            "Voice agent (answers calls)",
+            "Chat booking assistant",
+            "Missed-call text-back"
           ],
           "rows": [
             [
               "Takes a message",
               "Yes",
               "Yes",
-              "Yes"
+              "Yes",
+              "Replies with a booking link"
             ],
             [
               "Books into your calendar",
               "Sometimes",
               "Often",
-              "Yes (what I build)"
+              "Yes (what the live demo does)",
+              "Only through the link"
             ],
             [
               "Handles a distressed caller",
               "Human",
+              "Must hand off",
               "Must hand off",
               "Must hand off"
             ],
@@ -341,13 +572,15 @@ export const MD_POSTS = [
               "After-hours cost model",
               "Often per call or per minute",
               "Varies",
-              "Fixed project"
+              "Varies",
+              "Varies"
             ],
             [
               "Main risk",
               "Slow, messages only",
               "Wrong answers, privacy",
-              "Needs patients to prefer text or chat"
+              "Needs patients to prefer chat",
+              "Needs patient consent for texts"
             ]
           ]
         }
@@ -360,7 +593,7 @@ export const MD_POSTS = [
       },
       {
         "ul": [
-          "**Privacy:** calls and chats contain personal information. BC private clinics are generally under PIPA. Ask where recordings, transcripts and messages are stored. My rule for real clinic builds: patient data stays on Canadian servers. My demos use fake data only. See [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).",
+          "**Privacy:** calls and chats contain personal information. BC private clinics are generally under PIPA. Ask where recordings, transcripts and messages are stored. For real clinic builds, I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, without promising Canadian hosting. My demos use fake data only. See [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).",
           "**Say it is automated.** The caller or chatter should know.",
           "**Language:** Metro Vancouver clinics serve many languages. Ask any provider which languages it handles live, and what the fallback is for the rest.",
           "**Consent for texts:** keep messages transactional (a booking link in reply to a call) and check CASL with an advisor."
@@ -399,7 +632,7 @@ export const MD_POSTS = [
         "h3": "Does Astra build a voice agent that answers the phone?"
       },
       {
-        "p": "My focus today is chat booking, intake, reminders and missed-call text-back. If you need live voice answering, I will say in the assessment whether I am the right fit."
+        "p": "Voice call answering is a separate service from missed-call text-back and chat booking. The live demos are chat only, and I don't have voice results to publish. If you want a voice agent, ask in the assessment how it would be scoped for your clinic, and I will say plainly what is realistic."
       },
       {
         "h3": "What about urgent calls after hours?"
@@ -427,7 +660,7 @@ export const MD_POSTS = [
       },
       {
         "q": "Does Astra build a voice agent that answers the phone?",
-        "a": "My focus today is chat booking, intake, reminders and missed-call text-back. If you need live voice answering, I will say in the assessment whether I am the right fit."
+        "a": "Voice call answering is a separate service from missed-call text-back and chat booking. The live demos are chat only, and I don't have voice results to publish. If you want a voice agent, ask in the assessment how it would be scoped for your clinic, and I will say plainly what is realistic."
       },
       {
         "q": "What about urgent calls after hours?",
@@ -481,7 +714,7 @@ export const MD_POSTS = [
         "h3": "3. Where is patient data stored and processed?"
       },
       {
-        "p": "Ask for the answer in writing, including every sub-processor (hosting, AI model provider, email, spreadsheets). My rule for a real clinic build is that patient data stays on Canadian servers. My demos use fake data only, so they make no promise about patient data."
+        "p": "Ask for the answer in writing, including every sub-processor (hosting, AI model provider, email, spreadsheets). For a real clinic build, I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored. I do not promise Canadian hosting, and I put hosting and every sub-processor in writing before I build. My demos use fake data only, so they make no promise about patient data."
       },
       {
         "h3": "4. Which law do you build around, and do you claim \"compliance\"?"
@@ -947,7 +1180,7 @@ export const MD_POSTS = [
         "ol": [
           "**Collect the minimum.** A booking needs contact details and a visit type. Not a medical history.",
           "**Fake data in demos.** Always.",
-          "**Real patient data stays on Canadian servers.** I confirm hosting, the AI provider and every sub-processor in writing before I build, and I do not promise \"compliance.\"",
+          "**Data location is agreed with the clinic.** I work with each clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored. I confirm hosting, the AI provider and every sub-processor in writing before I build, and I do not promise Canadian hosting or \"compliance.\"",
           "**A person reviews.** Summaries and flags are for staff. They never replace staff judgment.",
           "**Logs exist and can be deleted.** A chat log is useful, and it is also personal information, so retention is a setting you control."
         ]
@@ -962,7 +1195,7 @@ export const MD_POSTS = [
         "ul": [
           "It is a demo of a pattern, not a certified product.",
           "It doesn't connect to an electronic medical record (EMR). It uses a calendar and a sheet.",
-          "It does not do voice. For the phone side, see [what AI can take over on the phones](/blog/ai-phone-calls-medical-clinic-canada).",
+          "It is a chat assistant. It does not answer phone calls, and it does not send missed-call texts. Voice call answering (a voice agent) and missed-call text-back are separate services; see [what AI can take over on the phones](/blog/ai-phone-calls-medical-clinic-canada).",
           "A real clinic setup needs your own hosting, privacy review and wording."
         ]
       },
@@ -985,7 +1218,7 @@ export const MD_POSTS = [
         "h3": "Where is real patient data kept?"
       },
       {
-        "p": "My rule for real clinic builds is that patient data stays on Canadian servers. I confirm the hosting and every sub-processor in writing before building."
+        "p": "That is decided with each clinic. I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, and I confirm hosting and every sub-processor in writing before building. I do not promise Canadian hosting."
       },
       {
         "h3": "What happens if the AI model fails?"
@@ -1013,7 +1246,7 @@ export const MD_POSTS = [
       },
       {
         "q": "Where is real patient data kept?",
-        "a": "My rule for real clinic builds is that patient data stays on Canadian servers. I confirm the hosting and every sub-processor in writing before building."
+        "a": "That is decided with each clinic. I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, and I confirm hosting and every sub-processor in writing before building. I do not promise Canadian hosting."
       },
       {
         "q": "What happens if the AI model fails?",
@@ -1040,7 +1273,7 @@ export const MD_POSTS = [
     ],
     "body": [
       {
-        "p": "**The short answer:** start with one front-desk job that has clear rules (after-hours booking, intake forms, reminders), tell patients when they're dealing with automation, collect only what the job needs, keep real patient data on Canadian servers, and keep a person in charge of anything clinical. Add the next job only when the first one works. That's it. The rest of this post explains how I'd do each step for a BC clinic."
+        "p": "**The short answer:** start with one front-desk job that has clear rules (after-hours booking, intake forms, reminders), tell patients when they're dealing with automation, collect only what the job needs, decide in writing where real patient data is stored, and keep a person in charge of anything clinical. Add the next job only when the first one works. That's it. The rest of this post explains how I'd do each step for a BC clinic."
       },
       {
         "p": "I'm Kairui Bi, a BC-based founder building AI automation for Canadian clinics, starting with optometry. I'm a builder and not a lawyer or a clinician, so treat privacy points as plain-language orientation and confirm the details with your own advisor or your regulator."
@@ -1102,7 +1335,7 @@ export const MD_POSTS = [
           "**Collect the minimum.** A booking needs a name, contact details and a visit type, not a medical history.",
           "**Say it's automated.** The assistant introduces itself as automated.",
           "**Fake data for demos.** My public demos use made-up patients only. See the [live demos](/demo).",
-          "**Real patient data stays on Canadian servers.** I do not send real patient information through the demo stack, and for a clinic build I host the workflow in Canada.",
+          "**Agree where data lives.** I do not send real patient information through the demo stack. For a clinic build, I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored. I do not promise Canadian hosting.",
           "**Hand-offs.** Anything urgent or clinical goes to a person, with the context attached."
         ]
       },
@@ -1153,7 +1386,7 @@ export const MD_POSTS = [
         "ul": [
           "Most private clinics are covered by PIPA, while health authorities and public bodies come under different law. Know which one is yours.",
           "The College of Physicians and Surgeons of BC has a guideline, [Ethical Principles for Artificial Intelligence in Medicine](https://www.cpsbc.ca/files/pdf/CPSBC-PG-Artificial-Intelligence.pdf), that is aimed at physicians. Optometrists and other professions should check their own college.",
-          "Data location is a decision you make, not a given. I choose Canadian hosting for real patient data so there is less to explain to patients.",
+          "Data location is a decision you make, not a given. I help each clinic choose where data is stored and put the answer in writing, so there is less to explain to patients.",
           "Check with a lawyer or your regulator for the final answer on your situation."
         ]
       },
@@ -1211,7 +1444,7 @@ export const MD_POSTS = [
         "h3": "Can I keep patient data in Canada?"
       },
       {
-        "p": "Yes, if you choose tools and hosting that support it, and ask each vendor in writing where data is stored. For real patient data, I use Canadian servers."
+        "p": "Sometimes, if you choose tools and hosting that support it, and ask each vendor in writing where data is stored. I work with each clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, and I do not promise Canadian hosting."
       },
       {
         "h2": "Next step"
@@ -1237,7 +1470,241 @@ export const MD_POSTS = [
       },
       {
         "q": "Can I keep patient data in Canada?",
-        "a": "Yes, if you choose tools and hosting that support it, and ask each vendor in writing where data is stored. For real patient data, I use Canadian servers."
+        "a": "Sometimes, if you choose tools and hosting that support it, and ask each vendor in writing where data is stored. I work with each clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, and I do not promise Canadian hosting."
+      }
+    ]
+  },
+  {
+    "slug": "is-ai-front-desk-software-pipeda-compliant",
+    "title": "Is AI Front Desk Software PIPEDA Compliant? What to Check",
+    "description": "No software is PIPEDA compliant on its own. What Canadian clinics should check before using AI at the front desk: law, consent, vendors, data location. Not legal advice.",
+    "date": "2026-12-10",
+    "tag": "AI integration and privacy",
+    "keywords": [
+      "is ai front desk software pipeda compliant",
+      "pipeda compliant ai clinic",
+      "pipeda ai chatbot",
+      "ai privacy checklist canadian clinic",
+      "pipeda ai vendor questions",
+      "ai receptionist privacy canada",
+      "PIPEDA PIPA AI clinic"
+    ],
+    "body": [
+      {
+        "p": "**The short answer:** no software is \"PIPEDA compliant\" by itself. The law applies to organizations and to how they collect, use, disclose and protect personal information, so a clinic that adds an AI tool stays responsible for what happens to patient information. A badge on a vendor's website is not an answer. A written description of what the tool collects, where the data goes, who can see it and how long it is kept is."
+      },
+      {
+        "p": "I'm Kairui Bi, founder of Astra AI Automation in BC. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer or a privacy officer. This is plain-language orientation, not legal advice, so confirm your own situation with your regulator's guidance or an advisor."
+      },
+      {
+        "h2": "First, which law applies to your clinic?"
+      },
+      {
+        "p": "Canada has several overlapping privacy laws. The Office of the Privacy Commissioner of Canada (OPC) explains the basics in [PIPEDA requirements in brief](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_brief/). In short:"
+      },
+      {
+        "ul": [
+          "PIPEDA applies to private-sector organizations that collect, use or disclose personal information in the course of commercial activity.",
+          "Alberta, British Columbia and Quebec have their own private-sector privacy laws that are considered substantially similar. Organizations covered by them are generally exempt from PIPEDA for information handled within that province. In BC, that law is the Personal Information Protection Act (PIPA).",
+          "Ontario, New Brunswick, Nova Scotia and Newfoundland and Labrador have health-information laws that are considered substantially similar for personal health information.",
+          "Information that crosses provincial or national borders in the course of commercial activity can still be subject to PIPEDA.",
+          "Public bodies, such as health authorities, come under different laws again."
+        ]
+      },
+      {
+        "p": "So the honest first answer to \"is it PIPEDA compliant?\" is \"which law are we talking about, and who is the accountable organization?\" For BC clinics specifically, I go through PIPA in [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc)."
+      },
+      {
+        "h2": "Use the 10 principles as a checklist"
+      },
+      {
+        "p": "PIPEDA is built on ten fair information principles. They make a useful vendor questionnaire, even where a provincial law applies instead:"
+      },
+      {
+        "table": {
+          "head": [
+            "Principle",
+            "A question for an AI front-desk vendor"
+          ],
+          "rows": [
+            [
+              "Accountability",
+              "Who in your organization is responsible for privacy, and who is it for us?"
+            ],
+            [
+              "Identifying purposes",
+              "What is the tool collecting, and for which job (booking, intake, reminders)?"
+            ],
+            [
+              "Consent",
+              "How are patients told it is automated, and how is consent handled?"
+            ],
+            [
+              "Limiting collection",
+              "Can we turn off fields we do not need? Does it avoid health details?"
+            ],
+            [
+              "Limiting use, disclosure and retention",
+              "Who sees the data? How long are chats, forms and recordings kept? Can we delete them?"
+            ],
+            [
+              "Accuracy",
+              "How do staff see the source details and correct a wrong summary?"
+            ],
+            [
+              "Safeguards",
+              "What access controls, sign-in protections and encryption are in place?"
+            ],
+            [
+              "Openness",
+              "Is there a plain-language description we can show patients?"
+            ],
+            [
+              "Individual access",
+              "If a patient asks what we hold, can we find and export it?"
+            ],
+            [
+              "Challenging compliance",
+              "What is the process when a patient complains or something goes wrong?"
+            ]
+          ]
+        }
+      },
+      {
+        "p": "The OPC's own list is in the [10 principles](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/). Read them as a checklist, not as a certificate."
+      },
+      {
+        "h2": "Vendors and sub-processors: you stay accountable"
+      },
+      {
+        "p": "Most AI front-desk tools are several services stacked together: a workflow engine, an AI model provider, a calendar, email or texting, and a database or spreadsheet. Each one may see patient information."
+      },
+      {
+        "p": "The OPC's [guidelines for processing personal data across borders](https://www.priv.gc.ca/en/privacy-topics/airports-and-borders/gl_dab_090127/) explain the principle. An organization remains responsible for personal information it transfers to a third party for processing, and should use contracts or other means to provide a comparable level of protection. The guidelines also say PIPEDA does not distinguish between domestic and international transfers, and that organizations should be transparent with individuals about them. A contract cannot override the laws of a foreign country, so the OPC says organizations should weigh the risks, and that some information may be too sensitive to send abroad at all."
+      },
+      {
+        "p": "In plain terms:"
+      },
+      {
+        "ul": [
+          "**Ask for every sub-processor in writing**, not only the vendor's name.",
+          "**Ask where data is stored and processed.** PIPEDA, as the OPC describes it, is about accountability and transparency rather than a blanket ban on processing outside Canada. Other rules for your province or organization may add conditions, so check yours. I do not promise Canadian hosting, and I would be wary of anyone who gives a blanket promise without naming the sub-processors.",
+          "**Ask whether your data is used to train AI models.** Get the answer in writing.",
+          "**Ask what happens to the data when you leave.**"
+        ]
+      },
+      {
+        "h2": "AI-specific questions"
+      },
+      {
+        "p": "The OPC has published [principles for responsible, trustworthy and privacy-protective generative AI](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai) (December 2023). They stress that these tools sit inside existing privacy law. They are aimed at developers and organizations using generative AI, and they cover things such as having a legal basis and consent, limiting collection and use, being open about it, and being accountable."
+      },
+      {
+        "p": "For a front desk, that turns into a short list:"
+      },
+      {
+        "ol": [
+          "**Tell patients it is automated.** Say so in the first message.",
+          "**Collect the minimum.** A booking needs a name, contact details and a visit type, not a medical history.",
+          "**Keep a person in charge.** Anything about symptoms, urgency or complaints goes to staff. For emergencies, patients call 911.",
+          "**Let staff see and correct.** Summaries and flags are for people to check.",
+          "**Treat chat logs as personal information.** Decide how long they are kept and who can read them.",
+          "**Plan for a breach.** Where PIPEDA applies, organizations must report breaches of security safeguards that pose a real risk of significant harm to the OPC, notify the people affected and keep records. The OPC explains this in its [breach reporting guidance](https://www.priv.gc.ca/en/privacy-topics/privacy-breaches/respond-to-a-privacy-breach-at-your-business/gd_pb_201810/). Check what applies in your province, and ask your vendor how it would tell you about an incident."
+        ]
+      },
+      {
+        "p": "Voice is a separate topic. If a tool answers calls by voice, recordings and transcripts are personal information too, and that service has its own questions about recording, retention and consent. I keep that apart from chat and text tools. See [what AI can take over on the phones](/blog/ai-phone-calls-medical-clinic-canada)."
+      },
+      {
+        "h2": "How I answer these questions"
+      },
+      {
+        "p": "I don't call my work \"PIPEDA compliant\" or \"PIPA compliant,\" for the same reason a vendor badge should not satisfy you. For a real clinic build, I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored. I confirm hosting, the AI model provider and every sub-processor in writing before I build. I do not promise Canadian hosting."
+      },
+      {
+        "p": "My public demos use made-up patients only. Our privacy policy lists the services behind them, including n8n for workflows (servers in the European Union), an OpenAI model and Google Workspace. That is acceptable for fake data. It is also a good example of the data-flow question a real clinic would need to review before any real patient information goes near a similar stack. I explain the build in [how our AI booking assistant works](/blog/how-our-ai-booking-assistant-works), and you can [try the demos](/demo) yourself."
+      },
+      {
+        "h2": "A short pre-signing checklist"
+      },
+      {
+        "ul": [
+          "[ ] I know which privacy law covers my clinic.",
+          "[ ] I have a written list of every sub-processor and where each stores or processes data.",
+          "[ ] I know whether my data trains any model.",
+          "[ ] Patients are told the tool is automated.",
+          "[ ] The tool collects only what the job needs.",
+          "[ ] I know how long chats and logs are kept and how to delete them.",
+          "[ ] There is a human hand-off for anything clinical or urgent.",
+          "[ ] I know how the vendor would report a breach to me, and what I would do next.",
+          "[ ] My privacy officer or advisor has reviewed the answers."
+        ]
+      },
+      {
+        "p": "For the staff side of rolling this out, read [what changes for front-desk staff and patients](/blog/ai-front-desk-staff-patients-soft-review), and for a list of questions to put to any agency, see [10 questions to ask an AI agency](/blog/best-ai-agency-medical-clinics-canada)."
+      },
+      {
+        "h2": "FAQ"
+      },
+      {
+        "h3": "Is there such a thing as PIPEDA compliant AI software?"
+      },
+      {
+        "p": "Not as a certificate. PIPEDA applies to organizations and how they handle personal information, not to a product on its own, and BC's privacy commissioner notes there is no Canadian accreditation program that approves a vendor's compliance claim. Ask for a written description of the data flow instead of a badge."
+      },
+      {
+        "h3": "Does PIPEDA or PIPA apply to my clinic?"
+      },
+      {
+        "p": "It depends on your province and the type of organization. Alberta, British Columbia and Quebec have their own private-sector laws, and several provinces have health-information laws. Confirm which applies to you with the regulator's guidance or an advisor."
+      },
+      {
+        "h3": "Does patient data have to stay in Canada?"
+      },
+      {
+        "p": "PIPEDA does not prohibit sending personal information to a processor in another country, according to the Privacy Commissioner's guidelines, but the clinic stays accountable, needs a comparable level of protection and should be transparent. Other rules for your province or organization may add conditions, so check yours."
+      },
+      {
+        "h3": "Can a clinic use a chat assistant if patients might type health details?"
+      },
+      {
+        "p": "It can be designed to collect as little as possible, tell patients it is automated and point health questions to staff. Whether and how you use any tool with real patient information is a decision to make with your privacy officer or advisor first."
+      },
+      {
+        "h3": "What should I ask an AI vendor before signing?"
+      },
+      {
+        "p": "Where data is stored and processed, which sub-processors and AI models see it, whether your data is used to train models, how long chats and recordings are kept, how breaches are reported, and what happens to the data when you leave. Get the answers in writing."
+      },
+      {
+        "h2": "Want to talk it through?"
+      },
+      {
+        "p": "If you are weighing an AI front desk and want to go through these questions for your clinic, I offer a free 15-minute assessment. I will tell you plainly whether automation is a fit. [Book a free 15-minute assessment](/assessment/book)."
+      }
+    ],
+    "author": "Kairui Bi",
+    "primaryKeyword": "pipeda compliant ai front desk",
+    "faq": [
+      {
+        "q": "Is there such a thing as PIPEDA compliant AI software?",
+        "a": "Not as a certificate. PIPEDA applies to organizations and how they handle personal information, not to a product on its own, and BC's privacy commissioner notes there is no Canadian accreditation program that approves a vendor's compliance claim. Ask for a written description of the data flow instead of a badge."
+      },
+      {
+        "q": "Does PIPEDA or PIPA apply to my clinic?",
+        "a": "It depends on your province and the type of organization. Alberta, British Columbia and Quebec have their own private-sector laws, and several provinces have health-information laws. Confirm which applies to you with the regulator's guidance or an advisor."
+      },
+      {
+        "q": "Does patient data have to stay in Canada?",
+        "a": "PIPEDA does not prohibit sending personal information to a processor in another country, according to the Privacy Commissioner's guidelines, but the clinic stays accountable, needs a comparable level of protection and should be transparent. Other rules for your province or organization may add conditions, so check yours."
+      },
+      {
+        "q": "Can a clinic use a chat assistant if patients might type health details?",
+        "a": "It can be designed to collect as little as possible, tell patients it is automated and point health questions to staff. Whether and how you use any tool with real patient information is a decision to make with your privacy officer or advisor first."
+      },
+      {
+        "q": "What should I ask an AI vendor before signing?",
+        "a": "Where data is stored and processed, which sub-processors and AI models see it, whether your data is used to train models, how long chats and recordings are kept, how breaches are reported, and what happens to the data when you leave. Get the answers in writing."
       }
     ]
   }

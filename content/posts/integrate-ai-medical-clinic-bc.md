@@ -24,11 +24,11 @@ faq:
   - q: "Do patients need to know they are talking to AI?"
     a: "I recommend always telling them. It is also the approach regulators and professional bodies encourage for AI in health settings."
   - q: "Can I keep patient data in Canada?"
-    a: "Yes, if you choose tools and hosting that support it, and ask each vendor in writing where data is stored. For real patient data, I use Canadian servers."
+    a: "Sometimes, if you choose tools and hosting that support it, and ask each vendor in writing where data is stored. I work with each clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, and I do not promise Canadian hosting."
 ---
 # How to Integrate AI Into a Medical Clinic in BC
 
-**The short answer:** start with one front-desk job that has clear rules (after-hours booking, intake forms, reminders), tell patients when they're dealing with automation, collect only what the job needs, keep real patient data on Canadian servers, and keep a person in charge of anything clinical. Add the next job only when the first one works. That's it. The rest of this post explains how I'd do each step for a BC clinic.
+**The short answer:** start with one front-desk job that has clear rules (after-hours booking, intake forms, reminders), tell patients when they're dealing with automation, collect only what the job needs, decide in writing where real patient data is stored, and keep a person in charge of anything clinical. Add the next job only when the first one works. That's it. The rest of this post explains how I'd do each step for a BC clinic.
 
 I'm Kairui Bi, a BC-based founder building AI automation for Canadian clinics, starting with optometry. I'm a builder and not a lawyer or a clinician, so treat privacy points as plain-language orientation and confirm the details with your own advisor or your regulator.
 
@@ -69,7 +69,7 @@ My rules for any build:
 1. **Collect the minimum.** A booking needs a name, contact details and a visit type, not a medical history.
 2. **Say it's automated.** The assistant introduces itself as automated.
 3. **Fake data for demos.** My public demos use made-up patients only. See the [live demos](/demo).
-4. **Real patient data stays on Canadian servers.** I do not send real patient information through the demo stack, and for a clinic build I host the workflow in Canada.
+4. **Agree where data lives.** I do not send real patient information through the demo stack. For a clinic build, I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored. I do not promise Canadian hosting.
 5. **Hand-offs.** Anything urgent or clinical goes to a person, with the context attached.
 
 The federal, provincial and territorial privacy regulators also adopted a [joint resolution on responsible AI in health](https://www.priv.gc.ca/en/about-the-opc/what-we-do/provincial-and-territorial-collaboration/joint-resolutions-with-provinces-and-territories/res_20260915_aihealth/) in September 2026. Read it for the direction regulators are heading. It's a good reminder that privacy should be designed in and not added later.
@@ -103,7 +103,7 @@ Run the first job for a few weeks beside your normal process. Track what it hand
 
 - Most private clinics are covered by PIPA, while health authorities and public bodies come under different law. Know which one is yours.
 - The College of Physicians and Surgeons of BC has a guideline, [Ethical Principles for Artificial Intelligence in Medicine](https://www.cpsbc.ca/files/pdf/CPSBC-PG-Artificial-Intelligence.pdf), that is aimed at physicians. Optometrists and other professions should check their own college.
-- Data location is a decision you make, not a given. I choose Canadian hosting for real patient data so there is less to explain to patients.
+- Data location is a decision you make, not a given. I help each clinic choose where data is stored and put the answer in writing, so there is less to explain to patients.
 - Check with a lawyer or your regulator for the final answer on your situation.
 
 ## A simple rollout plan
@@ -131,7 +131,7 @@ I recommend always telling them. It is also the approach regulators and professi
 
 ### Can I keep patient data in Canada?
 
-Yes, if you choose tools and hosting that support it, and ask each vendor in writing where data is stored. For real patient data, I use Canadian servers.
+Sometimes, if you choose tools and hosting that support it, and ask each vendor in writing where data is stored. I work with each clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, and I do not promise Canadian hosting.
 
 ## Next step
 

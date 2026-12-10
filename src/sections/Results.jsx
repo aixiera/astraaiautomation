@@ -45,7 +45,7 @@ function Calculator() {
 
 const TRUST = [
   { icon: KeyRound, title: 'Your data, your accounts', text: 'Everything runs in accounts your clinic owns. Leave any time and keep it all.' },
-  { icon: Scale, title: 'PIPEDA & Canadian privacy law', text: 'Built to meet Canadian privacy law. Data handling is agreed in writing first.' },
+  { icon: Scale, title: 'PIPEDA & Canadian privacy law', text: 'We work with each clinic to meet PIPEDA and provincial privacy requirements. How data is handled, and where it is stored, is agreed in writing first.' },
   { icon: Users, title: 'Staff stay in charge', text: 'Clinical or unusual questions go straight to your team. Nothing is sent without your approval.' },
   { icon: Lock, title: 'Least access needed', text: 'We only request the access a task requires, and remove it at handover.' },
 ];

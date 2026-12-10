@@ -19,7 +19,7 @@ faq:
   - q: "Is the demo using real patient data?"
     a: "No. Both demos use made-up data only, and I ask visitors not to enter real health information. Demo 2 emails go only to a demo inbox. Demo 1 sends its booking confirmation to whatever email address you type into the chat, so use a test address."
   - q: "Where is real patient data kept?"
-    a: "My rule for real clinic builds is that patient data stays on Canadian servers. I confirm the hosting and every sub-processor in writing before building."
+    a: "That is decided with each clinic. I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, and I confirm hosting and every sub-processor in writing before building. I do not promise Canadian hosting."
   - q: "What happens if the AI model fails?"
     a: "The workflow switches to a second model. Each chat session is also capped at 25 messages so a loop or abuse cannot run forever."
 ---
@@ -89,7 +89,7 @@ My design principles for any clinic build:
 
 1. **Collect the minimum.** A booking needs contact details and a visit type. Not a medical history.
 2. **Fake data in demos.** Always.
-3. **Real patient data stays on Canadian servers.** I confirm hosting, the AI provider and every sub-processor in writing before I build, and I do not promise "compliance."
+3. **Data location is agreed with the clinic.** I work with each clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored. I confirm hosting, the AI provider and every sub-processor in writing before I build, and I do not promise Canadian hosting or "compliance."
 4. **A person reviews.** Summaries and flags are for staff. They never replace staff judgment.
 5. **Logs exist and can be deleted.** A chat log is useful, and it is also personal information, so retention is a setting you control.
 
@@ -99,7 +99,7 @@ BC private clinics generally fall under PIPA. BC's privacy commissioner's [AI sc
 
 - It is a demo of a pattern, not a certified product.
 - It doesn't connect to an electronic medical record (EMR). It uses a calendar and a sheet.
-- It does not do voice. For the phone side, see [what AI can take over on the phones](/blog/ai-phone-calls-medical-clinic-canada).
+- It is a chat assistant. It does not answer phone calls, and it does not send missed-call texts. Voice call answering (a voice agent) and missed-call text-back are separate services; see [what AI can take over on the phones](/blog/ai-phone-calls-medical-clinic-canada).
 - A real clinic setup needs your own hosting, privacy review and wording.
 
 ## FAQ
@@ -114,7 +114,7 @@ No. Both demos use made-up data only, and I ask visitors not to enter real healt
 
 ### Where is real patient data kept?
 
-My rule for real clinic builds is that patient data stays on Canadian servers. I confirm the hosting and every sub-processor in writing before building.
+That is decided with each clinic. I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, and I confirm hosting and every sub-processor in writing before building. I do not promise Canadian hosting.
 
 ### What happens if the AI model fails?
 

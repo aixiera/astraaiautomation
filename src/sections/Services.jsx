@@ -8,7 +8,7 @@ import useReducedMotion from '../hooks/useReducedMotion.js';
 const SERVICES = [
   {
     icon: CalendarClock, title: 'Appointment booking customer service bot 24/7',
-    promise: 'Every call, text and chat answered within 60 seconds, day or night. At least 2 new appointments booked by the bot in 14 days, or a full refund.',
+    promise: 'Every missed call gets a text back, and every chat message gets a reply, within 60 seconds, day or night. At least 2 new appointments booked by the bot in 14 days, or a full refund.',
     colSpan: 2,
   },
   {
