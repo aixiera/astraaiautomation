@@ -68,10 +68,10 @@ export default function Contact({ navigate }) {
           <p className="mt-8 text-sm text-muted">Rather send details first? Use the short form. Please don’t include patient health information.</p>
           <figure className="mt-8 flex max-w-sm items-center gap-4 rounded-2xl border border-line bg-panel/50 p-3 pr-5">
             <div className="aspect-[4/5] w-28 shrink-0 overflow-hidden rounded-xl border border-line sm:w-32">
-              <Picture name="alex-kneeling" widths={[480, 800]} width={800} height={1000} sizes="128px"
-                alt="Alex, founder of Astra AI Automation, kneeling in a navy suit and gold tie" className="h-full w-full object-cover object-top" />
+              <Picture name="kairui-kneeling" widths={[480, 800]} width={800} height={1000} sizes="128px"
+                alt="Kairui, founder of Astra AI Automation, kneeling in a navy suit and gold tie" className="h-full w-full object-cover object-top" />
             </div>
-            <figcaption className="text-sm leading-relaxed text-fg-2"><span className="font-semibold text-fg">Your call is with Alex,</span> the founder of Astra AI Automation.</figcaption>
+            <figcaption className="text-sm leading-relaxed text-fg-2"><span className="font-semibold text-fg">Your call is with Kairui,</span> the founder of Astra AI Automation.</figcaption>
           </figure>
         </FadeContent>
 

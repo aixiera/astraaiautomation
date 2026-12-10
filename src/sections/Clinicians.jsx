@@ -8,7 +8,7 @@ const POINTS = [
   { icon: ShieldCheck, text: 'Nothing is sent to a patient without your approval.' },
   { icon: KeyRound, text: 'Everything runs in accounts your clinic owns.' },
 ];
-const PHOTO_ALT = 'Alex, founder of Astra AI Automation, in a navy suit and gold tie with arms crossed against a brick wall';
+const PHOTO_ALT = 'Kairui, founder of Astra AI Automation, in a navy suit and gold tie with arms crossed against a brick wall';
 
 export default function Clinicians() {
   return (
@@ -31,10 +31,10 @@ export default function Clinicians() {
           </FadeContent>
           <figure className="mx-auto w-full max-w-md lg:max-w-none">
             <div className="clinician-frame relative aspect-[4/5] overflow-hidden rounded-3xl border border-line">
-              <Picture name="alex-founder" widths={[480, 800]} width={800} height={1000} sizes="(min-width: 1024px) 480px, (min-width: 448px) 448px, 100vw"
+              <Picture name="kairui-founder" widths={[480, 800]} width={800} height={1000} sizes="(min-width: 1024px) 480px, (min-width: 448px) 448px, 100vw"
                 alt={PHOTO_ALT} className="absolute inset-0 h-full w-full object-cover" />
             </div>
-            <figcaption className="mt-3 text-xs text-muted">Alex, founder of Astra AI Automation.</figcaption>
+            <figcaption className="mt-3 text-xs text-muted">Kairui, founder of Astra AI Automation.</figcaption>
           </figure>
         </div>
       </section>

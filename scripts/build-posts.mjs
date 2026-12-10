@@ -3,7 +3,8 @@
 // Runs automatically before every build. To import posts from elsewhere:
 //   node scripts/build-posts.mjs "F:\coding\astra-seo\posts"   (reads that folder; also copy the .md files into content/posts to keep them in the repo)
 // Front matter: title, slug (default: file name), description, date (YYYY-MM-DD), updated, tag, keywords, faq[].
-// Supported markdown: ## and ### headings, paragraphs, - / 1. lists, [links](url), **bold**, *italic*.
+// Supported markdown: ## and ### headings, paragraphs, - / 1. lists, | tables |, [links](url), **bold**, *italic*.
+// Links to https://astraaiautomation.com/... are turned into site-relative links.
 import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join, basename, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -59,9 +60,17 @@ export function mdToBlocks(md) {
   let list = null;
   const flushP = () => { if (para.length) { blocks.push({ p: para.join(' ') }); para = []; } };
   const flushL = () => { if (list) { blocks.push(list); list = null; } };
+  let table = null;
+  const cells = l => l.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(c => c.trim());
+  const flushT = () => {
+    if (!table) return;
+    const rows = table.filter(l => !/^\s*\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?\s*$/.test(l)).map(cells);
+    if (rows.length) blocks.push({ table: { head: rows[0], rows: rows.slice(1) } });
+    table = null;
+  };
   for (const raw of md.replace(/\r/g, '').split('\n')) {
     const line = raw.trimEnd();
-    if (!line.trim()) { flushP(); flushL(); continue; }
+    if (!line.trim()) { flushP(); flushL(); flushT(); continue; }
     let m;
     if ((m = line.match(/^(#{1,6})\s+(.*)$/))) {
       flushP(); flushL();
@@ -69,6 +78,13 @@ export function mdToBlocks(md) {
       if (n > 1) blocks.push(n === 2 ? { h2: m[2].trim() } : { h3: m[2].trim() });
       continue;
     }
+    if (/^\s*\|/.test(line)) {
+      flushP(); flushL();
+      if (!table) table = [];
+      table.push(line);
+      continue;
+    }
+    if (table) flushT();
     if (/^\s*([-*_])\1{2,}\s*$/.test(line)) { flushP(); flushL(); continue; }
     if ((m = line.match(/^\s*[-*+]\s+(.*)$/))) {
       flushP();
@@ -86,12 +102,14 @@ export function mdToBlocks(md) {
     flushL();
     para.push(line.trim());
   }
-  flushP(); flushL();
+  flushP(); flushL(); flushT();
   return blocks;
 }
 
 function toPost(file) {
-  const { data, body } = parseFrontMatter(readFileSync(file, 'utf8'), basename(file));
+  const parsed = parseFrontMatter(readFileSync(file, 'utf8'), basename(file));
+  const data = parsed.data;
+  const body = parsed.body.replace(/\]\(https?:\/\/(?:www\.)?astraaiautomation\.com(?=[/#)])/g, '](').replace(/\]\(\)/g, '](/)');
   const slug = data.slug || basename(file, '.md');
   const need = ['title', 'description', 'date'];
   for (const k of need) if (!data[k]) throw new Error(`${basename(file)}: front matter "${k}" is required`);
@@ -101,7 +119,9 @@ function toPost(file) {
   if (data.description.length > 165) console.warn(`${basename(file)}: description is ${data.description.length} characters (aim for under 160)`);
   const keywords = Array.isArray(data.keywords) ? data.keywords : String(data.keywords || '').split(',').map(s => s.trim()).filter(Boolean);
   const faq = (data.faq || []).map(f => { if (!f.q || !f.a) throw new Error(`${basename(file)}: each faq item needs q and a`); return { q: f.q, a: f.a }; });
-  const post = { slug, title: String(data.title), description: String(data.description), date: String(data.date), tag: data.tag || 'Article', keywords, body: mdToBlocks(body) };
+  const post = { slug, title: String(data.title), description: String(data.description), date: String(data.date), tag: data.tag || data.cluster || 'Article', keywords, body: mdToBlocks(body) };
+  if (data.author) post.author = String(data.author);
+  if (data.primaryKeyword) post.primaryKeyword = String(data.primaryKeyword);
   if (data.updated) post.updated = String(data.updated);
   if (faq.length) post.faq = faq;
   return post;

@@ -41,6 +41,9 @@ function setMeta(path) {
   set('meta[property="og:url"]', 'content', m.canonical);
   set('meta[name="twitter:title"]', 'content', m.title);
   set('meta[name="twitter:description"]', 'content', m.description);
+  set('meta[property="og:image"]', 'content', m.image);
+  set('meta[property="og:image:alt"]', 'content', m.imageAlt);
+  set('meta[name="twitter:image"]', 'content', m.image);
 }
 
 const clean = p => (p.replace(/\/+$/, '') || '/');

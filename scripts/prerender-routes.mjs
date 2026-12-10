@@ -1,7 +1,7 @@
 // Post-build step. The site is a client-rendered React app (the built index.html has an empty #root),
-// so this writes real per-page HTML for /demo, /blog and every post: title, description, canonical,
+// so this writes real per-page HTML for /assessment, /demo, /blog, /privacy, /terms and every post: title, description, canonical,
 // Open Graph / Twitter tags, robots, JSON-LD (Article, BreadcrumbList, FAQPage) and a plain-HTML copy of the
-// content inside #root. Crawlers and link previews that don't run JavaScript see the content; in a browser
+// content inside #root (for /demo, /blog and posts; the other routes get head tags only). Crawlers and link previews that don't run JavaScript see the content; in a browser
 // React replaces it on load. It also regenerates dist/sitemap.xml from the route list.
 // Vercel (cleanUrls) serves dist/blog.html at /blog and dist/blog/<slug>.html at /blog/<slug>.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
@@ -9,7 +9,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pageMeta, postPath, SITE } from '../src/routeMeta.js';
 import { POSTS, POST_BY_SLUG } from '../src/content/posts.js';
-import { formatDate, readingMinutes } from '../src/content/postUtils.js';
+import { formatDate, readingMinutes, slugify } from '../src/content/postUtils.js';
 
 const dist = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
 const base = readFileSync(join(dist, 'index.html'), 'utf8');
@@ -26,7 +26,8 @@ function replaceOnce(html, re, to, label) {
 
 function blocksHtml(blocks) {
   return blocks.map(b => {
-    if (b.h2) return `<h2>${inline(b.h2)}</h2>`;
+    if (b.h2) return `<h2 id="${slugify(b.h2)}">${inline(b.h2)}</h2>`;
+    if (b.table) return `<table><thead><tr>${b.table.head.map(c => `<th>${inline(c)}</th>`).join('')}</tr></thead><tbody>${b.table.rows.map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
     if (b.h3) return `<h3>${inline(b.h3)}</h3>`;
     if (b.ul) return `<ul>${b.ul.map(t => `<li>${inline(t)}</li>`).join('')}</ul>`;
     if (b.ol) return `<ol>${b.ol.map(t => `<li>${inline(t)}</li>`).join('')}</ol>`;
@@ -35,8 +36,9 @@ function blocksHtml(blocks) {
 }
 
 function snapshot(path) {
+  if (!['/demo', '/blog'].includes(path) && !path.startsWith('/blog/')) return null; // other routes: head tags only
   if (path === '/blog') {
-    return `<main id="main"><h1>Notes for Canadian clinic owners</h1><p>Plain-language write-ups of what we build and how clinics can get found and booked online.</p><ul>${POSTS.map(p => `<li><a href="${postPath(p.slug)}">${esc(p.title)}</a> <p>${esc(p.description)}</p></li>`).join('')}</ul><p><a href="/assessment/book">Book a free assessment</a> · <a href="/demo">Try the live demo</a></p></main>`;
+    return `<main id="main"><h1>AI for Canadian clinics: guides and reviews</h1><p>Plain-English guides on AI front desks, privacy in BC and Canada, and how our clinic booking assistant works. Written by founder Kairui Bi.</p><ul>${POSTS.map(p => `<li><a href="${postPath(p.slug)}">${esc(p.title)}</a> <p>${esc(p.description)}</p></li>`).join('')}</ul><p><a href="/assessment/book">Book a free assessment</a> · <a href="/demo">Try the live demo</a></p></main>`;
   }
   if (path === '/demo') {
     return `<main id="main"><h1>Two automations, built for a clinic</h1><p>Example data only, with a fictional clinic (Clearview Eye Care).</p>
@@ -46,7 +48,7 @@ function snapshot(path) {
   }
   const post = POST_BY_SLUG[path.replace('/blog/', '')];
   const faq = post.faq?.length ? `<h2>Frequently asked questions</h2>${post.faq.map(f => `<h3>${inline(f.q)}</h3><p>${inline(f.a)}</p>`).join('')}` : '';
-  return `<main id="main"><nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog">Blog</a></nav><article><h1>${esc(post.title)}</h1><p>By Alex, founder of Astra AI Automation · <time datetime="${post.date}">${formatDate(post.date)}</time> · ${readingMinutes(post)} min read</p>\n${blocksHtml(post.body)}\n${faq}</article><p><a href="/assessment/book">Book a free assessment</a> · <a href="/demo">Try the live demo</a> · <a href="/blog">More posts</a></p></main>`;
+  return `<main id="main"><nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog">Blog</a></nav><article><h1>${esc(post.title)}</h1><p>By Kairui Bi, founder of Astra AI Automation · <time datetime="${post.date}">${formatDate(post.date)}</time> · ${readingMinutes(post)} min read</p>\n${blocksHtml(post.body)}\n${faq}</article><p><a href="/assessment/book">Book a free assessment</a> · <a href="/demo">Try the live demo</a> · <a href="/blog">More posts</a></p></main>`;
 }
 
 function render(path) {
@@ -59,17 +61,22 @@ function render(path) {
   h = replaceOnce(h, /(<meta property="og:title" content=")[^"]*(")/, r => `${r[1]}${esc(m.title)}${r[2]}`, 'og:title');
   h = replaceOnce(h, /(<meta property="og:description" content=")[^"]*(")/, r => `${r[1]}${esc(m.description)}${r[2]}`, 'og:description');
   h = replaceOnce(h, /(<meta property="og:url" content=")[^"]*(")/, r => `${r[1]}${esc(m.canonical)}${r[2]}`, 'og:url');
+  h = replaceOnce(h, /(<meta property="og:image" content=")[^"]*(")/, r => `${r[1]}${m.image}${r[2]}`, 'og:image');
+  h = replaceOnce(h, /(<meta property="og:image:alt" content=")[^"]*(")/, r => `${r[1]}${esc(m.imageAlt)}${r[2]}`, 'og:image:alt');
+  h = replaceOnce(h, /(<meta name="twitter:image" content=")[^"]*(")/, r => `${r[1]}${m.image}${r[2]}`, 'twitter:image');
   h = replaceOnce(h, /(<meta name="twitter:title" content=")[^"]*(")/, r => `${r[1]}${esc(m.title)}${r[2]}`, 'twitter:title');
   h = replaceOnce(h, /(<meta name="twitter:description" content=")[^"]*(")/, r => `${r[1]}${esc(m.description)}${r[2]}`, 'twitter:description');
   let extra = `<meta name="robots" content="${m.robots}" />`;
   for (const obj of m.jsonLd) extra += `\n    <script type="application/ld+json" data-prerendered>${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`;
-  extra += `\n    <style>#root>main{max-width:46rem;margin:0 auto;padding:7rem 1.25rem 4rem;line-height:1.7}#root>main a{color:#8fbbdb}#root>main h1{font-size:2rem;line-height:1.2;margin:0 0 1rem}#root>main h2{font-size:1.4rem;margin:2rem 0 .5rem}#root>main li{margin:.4rem 0}</style>`;
+  const snap = snapshot(path);
+  if (snap) extra += `\n    <style>#root>main{max-width:46rem;margin:0 auto;padding:7rem 1.25rem 4rem;line-height:1.7}#root>main a{color:#8fbbdb}#root>main h1{font-size:2rem;line-height:1.2;margin:0 0 1rem}#root>main h2{font-size:1.4rem;margin:2rem 0 .5rem}#root>main li{margin:.4rem 0}</style>`;
+  if (m.ogType === 'article') extra += `\n    <meta property="article:published_time" content="${POST_BY_SLUG[path.replace('/blog/', '')].date}" />\n    <meta property="article:author" content="Kairui Bi" />`;
   h = replaceOnce(h, /<\/head>/, () => `    ${extra}\n  </head>`, 'head end');
-  h = replaceOnce(h, /<div id="root"><\/div>/, () => `<div id="root">${snapshot(path)}</div>`, 'root');
+  if (snap) h = replaceOnce(h, /<div id="root"><\/div>/, () => `<div id="root">${snap}</div>`, 'root');
   return h;
 }
 
-const routes = ['/demo', '/blog', ...POSTS.map(p => postPath(p.slug))];
+const routes = ['/assessment', '/demo', '/blog', '/privacy', '/terms', ...POSTS.map(p => postPath(p.slug))];
 for (const r of routes) {
   const file = join(dist, `${r.slice(1)}.html`);
   mkdirSync(dirname(file), { recursive: true });

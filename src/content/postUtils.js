@@ -12,10 +12,12 @@ export function postWords(post) {
     if (b.p) parts.push(b.p);
     if (b.ul) parts.push(...b.ul);
     if (b.ol) parts.push(...b.ol);
+    if (b.table) parts.push(...b.table.head, ...b.table.rows.flat());
   }
   for (const f of post.faq || []) parts.push(f.q, f.a);
   return stripMd(parts.join(' ')).split(/\s+/).filter(Boolean).length;
 }
+export const slugify = t => stripMd(t).toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 export const readingMinutes = post => Math.max(1, Math.round(postWords(post) / 200));
 export const formatDate = iso => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 

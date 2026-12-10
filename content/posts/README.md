@@ -39,5 +39,5 @@ Paragraph with a [link](/demo), **bold** and *italic*.
 ```
 
 Supported: `##`/`###` headings (the title comes from front matter, so skip `#`), paragraphs, bullet and numbered
-lists, links, bold, italic. Not supported yet: images, tables, code blocks. House rule: no invented statistics,
+lists, pipe tables, links, bold, italic. Not supported yet: images, code blocks. House rule: no invented statistics,
 client names, testimonials or citations.

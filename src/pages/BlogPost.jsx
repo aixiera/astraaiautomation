@@ -4,7 +4,7 @@ import BookButton from '../components/BookButton.jsx';
 import { POSTS } from '../content/posts.js';
 import useJsonLd from '../components/useJsonLd.js';
 import { jsonLdFor, postPath } from '../routeMeta.js';
-import { formatDate, readingMinutes, relatedPosts } from '../content/postUtils.js';
+import { formatDate, readingMinutes, relatedPosts, slugify } from '../content/postUtils.js';
 import './blog.css';
 
 export default function BlogPost({ post }) {
@@ -12,6 +12,8 @@ export default function BlogPost({ post }) {
   useJsonLd(jsonLdFor(postPath(post.slug)));
 
   const more = relatedPosts(post, POSTS, 3);
+  const toc = post.body.filter(x => x.h2).map(x => x.h2);
+  if (post.faq?.length) toc.push('Frequently asked questions');
 
   return (
     <main id="main" className="blog-page mx-auto max-w-3xl px-4 pb-20 pt-28 sm:px-8 md:pt-36">
@@ -30,17 +32,32 @@ export default function BlogPost({ post }) {
           <span className="tag tag--mint">{post.tag}</span>
           <h1 className="mt-4 text-[1.85rem] font-bold leading-tight text-fg sm:text-4xl">{post.title}</h1>
           <div className="mt-5 flex items-center gap-3">
-            <Picture name="alex-avatar" widths={[160, 320]} width={320} height={320} sizes="48px" alt="Alex" className="size-12 rounded-full border border-line object-cover" loading="eager" />
+            <Picture name="kairui-avatar" widths={[160, 320]} width={320} height={320} sizes="48px" alt="Kairui" className="size-12 rounded-full border border-line object-cover" loading="eager" />
             <p className="text-sm text-muted">
-              <span className="font-medium text-fg">Alex</span>, founder of Astra AI Automation<br />
+              By <span className="font-medium text-fg">Kairui Bi</span>, founder of Astra AI Automation<br />
               <time dateTime={post.date}>{formatDate(post.date)}</time> · {readingMinutes(post)} min read
             </p>
           </div>
         </header>
 
+        {toc.length >= 3 && (
+          <nav aria-label="Table of contents" className="post-toc mt-8">
+            <p className="post-toc__title">In this post</p>
+            <ol>{toc.map(t => <li key={t}><a href={`#${slugify(t)}`}>{t}</a></li>)}</ol>
+          </nav>
+        )}
+
         <div className="post-prose mt-8">
           {post.body.map((b, i) => {
-            if (b.h2) return <h2 key={i}>{b.h2}</h2>;
+            if (b.h2) return <h2 key={i} id={slugify(b.h2)}>{b.h2}</h2>;
+            if (b.table) return (
+              <div key={i} className="post-table" role="region" tabIndex={0} aria-label="Table">
+                <table>
+                  <thead><tr>{b.table.head.map((c, j) => <th key={j} scope="col"><RichText text={c} /></th>)}</tr></thead>
+                  <tbody>{b.table.rows.map((r, j) => <tr key={j}>{r.map((c, k) => <td key={k}><RichText text={c} /></td>)}</tr>)}</tbody>
+                </table>
+              </div>
+            );
             if (b.h3) return <h3 key={i}>{b.h3}</h3>;
             if (b.ol) return <ol key={i}>{b.ol.map((t, j) => <li key={j}><RichText text={t} /></li>)}</ol>;
             if (b.ul) return <ul key={i}>{b.ul.map((t, j) => <li key={j}><RichText text={t} /></li>)}</ul>;
@@ -49,8 +66,8 @@ export default function BlogPost({ post }) {
         </div>
 
         {post.faq?.length > 0 && (
-          <section className="post-prose post-faq mt-10" aria-labelledby="faq-title">
-            <h2 id="faq-title">Frequently asked questions</h2>
+          <section className="post-prose post-faq mt-10" aria-labelledby="frequently-asked-questions">
+            <h2 id="frequently-asked-questions">Frequently asked questions</h2>
             {post.faq.map((f, i) => (
               <div key={i}>
                 <h3><RichText text={f.q} /></h3>
@@ -72,12 +89,12 @@ export default function BlogPost({ post }) {
 
       <section className="mt-10 grid items-center gap-5 rounded-2xl border border-line bg-panel/50 p-5 sm:grid-cols-[9rem_1fr]" aria-label="About the author">
         <div className="mx-auto aspect-[4/5] w-36 overflow-hidden rounded-xl border border-line sm:w-full">
-          <Picture name="alex-author" widths={[480, 800]} width={800} height={1000} sizes="144px"
-            alt="Alex, founder of Astra AI Automation, in a navy suit with arms crossed against a brick wall" className="h-full w-full object-cover" />
+          <Picture name="kairui-author" widths={[480, 800]} width={800} height={1000} sizes="144px"
+            alt="Kairui, founder of Astra AI Automation, in a navy suit with arms crossed against a brick wall" className="h-full w-full object-cover" />
         </div>
         <div>
           <p className="font-semibold text-fg">About the author</p>
-          <p className="mt-1 text-sm leading-relaxed text-muted">I’m Alex, founder of Astra AI Automation. I build booking, intake and follow-up automation for Canadian clinics and write down what I learn. This post is general information, not legal, privacy or medical advice.</p>
+          <p className="mt-1 text-sm leading-relaxed text-muted">I’m Kairui Bi, founder of Astra AI Automation, based in BC. I build booking, intake and follow-up automation for Canadian clinics and write down what I learn. This post is general information, not legal, privacy or medical advice.</p>
         </div>
       </section>
 
