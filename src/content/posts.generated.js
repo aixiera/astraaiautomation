@@ -175,33 +175,6 @@ export const MD_POSTS = [
         "p": "For phones in particular, read [what AI can take over on the phones](/blog/ai-phone-calls-medical-clinic-canada). For the growth angle, see [how to get more patients by not losing the ones you have](/blog/get-more-patients-medical-clinic-canada)."
       },
       {
-        "h2": "FAQ"
-      },
-      {
-        "h3": "Will an AI front desk replace my receptionists?"
-      },
-      {
-        "p": "I design it to take repeat tasks off staff, not to remove staff. Patients still need people for anything clinical, sensitive or complicated."
-      },
-      {
-        "h3": "What do patients think of booking with an AI assistant?"
-      },
-      {
-        "p": "I don't have clinic data on that yet. Be open that it is automated, offer a human option, and ask your patients."
-      },
-      {
-        "h3": "What is the first thing staff notice?"
-      },
-      {
-        "p": "Fewer repeat questions and a calendar that fills while the desk is busy. Also a new job: checking what the assistant did."
-      },
-      {
-        "h3": "What should staff do when the AI gets it wrong?"
-      },
-      {
-        "p": "Have a simple way to fix the booking and flag the case, then review flagged cases weekly with whoever maintains the system."
-      },
-      {
         "h2": "See what your patients would see"
       },
       {
@@ -390,39 +363,6 @@ export const MD_POSTS = [
       },
       {
         "p": "One honest note about my own demos: the live demos on [/demo](/demo) show a chat booking assistant and an intake form, with fake data. They do not run a recall campaign, and I have no recall results to publish. The recall flow on this site is a description of how I would set it up with a clinic."
-      },
-      {
-        "h2": "FAQ"
-      },
-      {
-        "h3": "What is patient recall in optometry?"
-      },
-      {
-        "p": "Recall is how a clinic contacts patients who are due or overdue for their next eye exam: a text, email, postcard or call that invites them to book. It is different from a reminder for an appointment that is already booked."
-      },
-      {
-        "h3": "How often should optometry patients be recalled?"
-      },
-      {
-        "p": "The Canadian Association of Optometrists suggests annual exams for ages 6 to 19 and 65 and over, and every two years for healthy adults 20 to 64. Only the examining optometrist can set the interval for a specific patient, so your recall rules should come from your clinicians."
-      },
-      {
-        "h3": "Do I need consent to text patients about an eye exam?"
-      },
-      {
-        "p": "Probably, in some form. CASL covers commercial electronic messages, and an invitation to book an exam is likely one. Implied consent from an existing business relationship has time limits, so check your list and your wording with your own advisor."
-      },
-      {
-        "h3": "Can AI send recall messages for me?"
-      },
-      {
-        "p": "Software can build the due list, send a short text with a booking link, stop when the patient books, and route replies to your team. People should still set the rules, approve the wording and handle every reply that is not a simple booking."
-      },
-      {
-        "h3": "Does recall mean calling patients with an automated voice?"
-      },
-      {
-        "p": "No. This post covers text and email recall. Automated voice calls are a separate service with their own consent, recording and privacy questions."
       },
       {
         "h2": "Want to look at your overdue list?"
@@ -614,33 +554,6 @@ export const MD_POSTS = [
         "p": "I wrote more about what changes for your people in [what changes for front-desk staff and patients](/blog/ai-front-desk-staff-patients-soft-review), and how my assistant is built in [how our AI booking assistant works](/blog/how-our-ai-booking-assistant-works)."
       },
       {
-        "h2": "FAQ"
-      },
-      {
-        "h3": "Can an AI receptionist take over all my clinic's phone calls?"
-      },
-      {
-        "p": "Not all, and it shouldn't. Routine, rule-based requests can be automated. Clinical questions, urgent symptoms and upset patients should reach a person."
-      },
-      {
-        "h3": "What is the difference between an AI answering service and an AI receptionist?"
-      },
-      {
-        "p": "The labels overlap. An answering service takes messages. A receptionist-style tool also books, reschedules and sends confirmations. Check what each product actually does."
-      },
-      {
-        "h3": "Does Astra build a voice agent that answers the phone?"
-      },
-      {
-        "p": "Voice call answering is a separate service from missed-call text-back and chat booking. The live demos are chat only, and I don't have voice results to publish. If you want a voice agent, ask in the assessment how it would be scoped for your clinic, and I will say plainly what is realistic."
-      },
-      {
-        "h3": "What about urgent calls after hours?"
-      },
-      {
-        "p": "Any automated tool should tell people to call emergency services (911) for emergencies and give your clinic's urgent instructions. Do not let a bot judge urgency alone."
-      },
-      {
         "h2": "See it, then decide"
       },
       {
@@ -814,33 +727,6 @@ export const MD_POSTS = [
         ]
       },
       {
-        "h2": "FAQ"
-      },
-      {
-        "h3": "How do I choose the best AI agency for my clinic?"
-      },
-      {
-        "p": "Judge them on scope, proof you can test, privacy answers in writing and how clearly they say what they will not do. A ranking list cannot tell you that."
-      },
-      {
-        "h3": "Should an AI agency for a clinic be Canadian?"
-      },
-      {
-        "p": "Not by itself. What matters is where patient data is stored and processed, and who is accountable. Ask, and get the answer in writing."
-      },
-      {
-        "h3": "What should a good AI agency refuse to do?"
-      },
-      {
-        "p": "Give medical advice, diagnose, or promise results it cannot measure. It should also refuse to take real patient data into a demo."
-      },
-      {
-        "h3": "Is Astra the best AI agency for clinics?"
-      },
-      {
-        "p": "I can't honestly say that. I'm a small BC studio with working demos and a clear scope. Try them and compare against other options."
-      },
-      {
         "h2": "Compare us with the checklist"
       },
       {
@@ -994,33 +880,6 @@ export const MD_POSTS = [
           "Week 3: add reminders and track the no-show rate.",
           "Week 4: ask for reviews and decide whether more ads make sense."
         ]
-      },
-      {
-        "h2": "FAQ"
-      },
-      {
-        "h3": "What is the fastest way to get more patients for a medical clinic?"
-      },
-      {
-        "p": "Usually it is not new advertising. Make sure the people who already find you can book easily and get a quick reply. Then check your Google Business Profile and reviews."
-      },
-      {
-        "h3": "Do I need AI to get more patients?"
-      },
-      {
-        "p": "No. Fix your profile, website booking and follow-up first. AI helps when the limit is how fast you can answer, mainly after hours or at busy times."
-      },
-      {
-        "h3": "Can I text patients and prospects for marketing in Canada?"
-      },
-      {
-        "p": "CASL has consent rules for commercial electronic messages. Replying to someone who contacted you is different from sending promotions. Ask your own advisor before you set up marketing messages."
-      },
-      {
-        "h3": "How many new patients will this bring?"
-      },
-      {
-        "p": "I do not know your numbers and I will not guess. Measure enquiries, bookings and show-ups. Improve the weakest step."
       },
       {
         "h2": "Want help finding your leak?"
@@ -1198,33 +1057,6 @@ export const MD_POSTS = [
           "It is a chat assistant. It does not answer phone calls, and it does not send missed-call texts. Voice call answering (a voice agent) and missed-call text-back are separate services; see [what AI can take over on the phones](/blog/ai-phone-calls-medical-clinic-canada).",
           "A real clinic setup needs your own hosting, privacy review and wording."
         ]
-      },
-      {
-        "h2": "FAQ"
-      },
-      {
-        "h3": "What is the booking assistant built with?"
-      },
-      {
-        "p": "n8n workflows, an AI model with a second model as a fallback, Google Calendar for availability, Google Sheets for the chat log, and Gmail for confirmations."
-      },
-      {
-        "h3": "Is the demo using real patient data?"
-      },
-      {
-        "p": "No. Both demos use made-up data only, and I ask visitors not to enter real health information. Demo 2 emails go only to a demo inbox. Demo 1 sends its booking confirmation to whatever email address you type into the chat, so use a test address."
-      },
-      {
-        "h3": "Where is real patient data kept?"
-      },
-      {
-        "p": "That is decided with each clinic. I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, and I confirm hosting and every sub-processor in writing before building. I do not promise Canadian hosting."
-      },
-      {
-        "h3": "What happens if the AI model fails?"
-      },
-      {
-        "p": "The workflow switches to a second model. Each chat session is also capped at 25 messages so a loop or abuse cannot run forever."
       },
       {
         "h2": "Try it or talk it through"
@@ -1418,33 +1250,6 @@ export const MD_POSTS = [
             ]
           ]
         }
-      },
-      {
-        "h2": "FAQ"
-      },
-      {
-        "h3": "Where should a BC clinic start with AI?"
-      },
-      {
-        "p": "Start with one front-desk job that has clear rules, such as after-hours booking or intake forms. Avoid anything clinical."
-      },
-      {
-        "h3": "Does BC privacy law apply to AI tools?"
-      },
-      {
-        "p": "Private-sector clinics in BC are generally covered by PIPA. Any AI tool that handles patient information falls under your responsibility. Confirm your own situation with the commissioner's guidance or an advisor."
-      },
-      {
-        "h3": "Do patients need to know they are talking to AI?"
-      },
-      {
-        "p": "I recommend always telling them. It is also the approach regulators and professional bodies encourage for AI in health settings."
-      },
-      {
-        "h3": "Can I keep patient data in Canada?"
-      },
-      {
-        "p": "Sometimes, if you choose tools and hosting that support it, and ask each vendor in writing where data is stored. I work with each clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, and I do not promise Canadian hosting."
       },
       {
         "h2": "Next step"
@@ -1642,39 +1447,6 @@ export const MD_POSTS = [
       },
       {
         "p": "For the staff side of rolling this out, read [what changes for front-desk staff and patients](/blog/ai-front-desk-staff-patients-soft-review), and for a list of questions to put to any agency, see [10 questions to ask an AI agency](/blog/best-ai-agency-medical-clinics-canada)."
-      },
-      {
-        "h2": "FAQ"
-      },
-      {
-        "h3": "Is there such a thing as PIPEDA compliant AI software?"
-      },
-      {
-        "p": "Not as a certificate. PIPEDA applies to organizations and how they handle personal information, not to a product on its own, and BC's privacy commissioner notes there is no Canadian accreditation program that approves a vendor's compliance claim. Ask for a written description of the data flow instead of a badge."
-      },
-      {
-        "h3": "Does PIPEDA or PIPA apply to my clinic?"
-      },
-      {
-        "p": "It depends on your province and the type of organization. Alberta, British Columbia and Quebec have their own private-sector laws, and several provinces have health-information laws. Confirm which applies to you with the regulator's guidance or an advisor."
-      },
-      {
-        "h3": "Does patient data have to stay in Canada?"
-      },
-      {
-        "p": "PIPEDA does not prohibit sending personal information to a processor in another country, according to the Privacy Commissioner's guidelines, but the clinic stays accountable, needs a comparable level of protection and should be transparent. Other rules for your province or organization may add conditions, so check yours."
-      },
-      {
-        "h3": "Can a clinic use a chat assistant if patients might type health details?"
-      },
-      {
-        "p": "It can be designed to collect as little as possible, tell patients it is automated and point health questions to staff. Whether and how you use any tool with real patient information is a decision to make with your privacy officer or advisor first."
-      },
-      {
-        "h3": "What should I ask an AI vendor before signing?"
-      },
-      {
-        "p": "Where data is stored and processed, which sub-processors and AI models see it, whether your data is used to train models, how long chats and recordings are kept, how breaches are reported, and what happens to the data when you leave. Get the answers in writing."
       },
       {
         "h2": "Want to talk it through?"

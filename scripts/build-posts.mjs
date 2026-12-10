@@ -119,7 +119,13 @@ function toPost(file) {
   if (data.description.length > 165) console.warn(`${basename(file)}: description is ${data.description.length} characters (aim for under 160)`);
   const keywords = Array.isArray(data.keywords) ? data.keywords : String(data.keywords || '').split(',').map(s => s.trim()).filter(Boolean);
   const faq = (data.faq || []).map(f => { if (!f.q || !f.a) throw new Error(`${basename(file)}: each faq item needs q and a`); return { q: f.q, a: f.a }; });
-  const post = { slug, title: String(data.title), description: String(data.description), date: String(data.date), tag: data.tag || data.cluster || 'Article', keywords, body: mdToBlocks(body) };
+  let blocks = mdToBlocks(body);
+  // The page renders front-matter faq itself (and as FAQ JSON-LD), so drop a duplicate "## FAQ" section from the body.
+  if (faq.length) {
+    const i = blocks.findIndex(b => b.h2 && /^(faq|frequently asked questions)$/i.test(b.h2.trim()));
+    if (i >= 0) { let j = i + 1; while (j < blocks.length && !blocks[j].h2) j++; blocks = [...blocks.slice(0, i), ...blocks.slice(j)]; }
+  }
+  const post = { slug, title: String(data.title), description: String(data.description), date: String(data.date), tag: data.tag || data.cluster || 'Article', keywords, body: blocks };
   if (data.author) post.author = String(data.author);
   if (data.primaryKeyword) post.primaryKeyword = String(data.primaryKeyword);
   if (data.updated) post.updated = String(data.updated);
