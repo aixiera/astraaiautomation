@@ -3,6 +3,7 @@ import { ArrowRight, ArrowLeft, Mail, Send } from 'lucide-react';
 import Stepper, { Step } from '../components/reactbits/Stepper/Stepper.jsx';
 import FadeContent from '../components/reactbits/FadeContent/FadeContent.jsx';
 import BookButton from '../components/BookButton.jsx';
+import Picture from '../components/Picture.jsx';
 import { CONTACT_EMAIL, FORM_ENDPOINT } from '../config.js';
 import { track } from '../analytics.js';
 
@@ -65,6 +66,13 @@ export default function Contact({ navigate }) {
             <a href={`mailto:${CONTACT_EMAIL}?subject=Free%20assessment`} className="inline-flex items-center gap-2 text-sm text-muted hover:text-fg"><Mail className="size-4" aria-hidden="true" />Prefer email? {CONTACT_EMAIL}</a>
           </div>
           <p className="mt-8 text-sm text-muted">Rather send details first? Use the short form. Please don’t include patient health information.</p>
+          <figure className="mt-8 flex max-w-sm items-center gap-4 rounded-2xl border border-line bg-panel/50 p-3 pr-5">
+            <div className="aspect-[4/5] w-28 shrink-0 overflow-hidden rounded-xl border border-line sm:w-32">
+              <Picture name="alex-kneeling" widths={[480, 800]} width={800} height={1000} sizes="128px"
+                alt="Alex, founder of Astra AI Automation, kneeling in a navy suit and gold tie" className="h-full w-full object-cover object-top" />
+            </div>
+            <figcaption className="text-sm leading-relaxed text-fg-2"><span className="font-semibold text-fg">Your call is with Alex,</span> the founder of Astra AI Automation.</figcaption>
+          </figure>
         </FadeContent>
 
         <form ref={formRef} onSubmit={submit} className="card p-6 sm:p-8" noValidate={false}>

@@ -1,14 +1,14 @@
 import { ShieldCheck, UserCheck, KeyRound } from 'lucide-react';
-import LazyScene from '../components/fx/LazyScene.jsx';
 import FadeContent from '../components/reactbits/FadeContent/FadeContent.jsx';
 import BookButton from '../components/BookButton.jsx';
+import Picture from '../components/Picture.jsx';
 
 const POINTS = [
   { icon: UserCheck, text: 'Clinical or unusual questions go straight to your team.' },
   { icon: ShieldCheck, text: 'Nothing is sent to a patient without your approval.' },
   { icon: KeyRound, text: 'Everything runs in accounts your clinic owns.' },
 ];
-const PHOTO_ALT = 'A smiling clinician in a white coat with a stethoscope and crossed arms (illustrative stock photo)';
+const PHOTO_ALT = 'Alex, founder of Astra AI Automation, in a navy suit and gold tie with arms crossed against a brick wall';
 
 export default function Clinicians() {
   return (
@@ -31,28 +31,10 @@ export default function Clinicians() {
           </FadeContent>
           <figure className="mx-auto w-full max-w-md lg:max-w-none">
             <div className="clinician-frame relative aspect-[4/5] overflow-hidden rounded-3xl border border-line">
-              {/* Static photo: always present, and the only thing shown for reduced motion / low-end / phones. */}
-              <img src="/media/clinician.webp" alt={PHOTO_ALT} width="1000" height="1250" loading="lazy" decoding="async" className="clinician-photo absolute inset-0 h-full w-full object-cover" />
-              <LazyScene
-                scene="dither"
-                interactive
-                src="/media/clinician.webp"
-                fit="cover"
-                pattern="bayer"
-                pixelSize={3}
-                levels={2}
-                inkColor="#07101a"
-                paperColor="#9cc3df"
-                contrast={1.25}
-                revealRadius={170}
-                softness={0.55}
-                linger={1.4}
-                wander
-                clickBurst
-                className="clinician-dither"
-              />
+              <Picture name="alex-founder" widths={[480, 800]} width={800} height={1000} sizes="(min-width: 1024px) 480px, (min-width: 448px) 448px, 100vw"
+                alt={PHOTO_ALT} className="absolute inset-0 h-full w-full object-cover" />
             </div>
-            <figcaption className="mt-3 text-xs text-muted">Illustrative stock photo by RDNE Stock project / Pexels. Move your cursor over it.</figcaption>
+            <figcaption className="mt-3 text-xs text-muted">Alex, founder of Astra AI Automation.</figcaption>
           </figure>
         </div>
       </section>

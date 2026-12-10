@@ -1,71 +1,9 @@
-/* /demo page: dark theme for the @n8n/chat widget, plus the banner and chat frame. */
-.demo-eyebrow { white-space: normal; text-align: left; line-height: 1.35; }
 
-.demo-banner { display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.85rem 1rem; border-radius: 14px; border: 1px solid rgb(232 194 122 / 0.45); background: rgb(232 194 122 / 0.09); color: #f1dca8; font-size: 0.95rem; line-height: 1.5; }
-.demo-banner strong { color: #ffe9b8; font-weight: 650; }
-
-.demo-chat { position: relative; height: min(680px, calc(100dvh - 12rem)); min-height: 30rem; overflow: hidden; border-radius: 20px; border: 1px solid rgb(143 187 219 / 0.3); background: var(--color-panel); box-shadow: 0 24px 60px -30px rgb(110 157 192 / 0.55), 0 0 0 4px rgb(110 157 192 / 0.06); }
-.demo-chat__status { position: absolute; inset: 0; display: grid; place-items: center; padding: 1.5rem; text-align: center; font-size: 0.95rem; color: var(--color-muted); background: var(--color-panel); }
-.demo-chat__status a { color: var(--color-accent-strong); text-decoration: underline; text-underline-offset: 4px; }
-@media (max-width: 640px) { .demo-chat { height: calc(100dvh - 15rem); min-height: 27rem; border-radius: 16px; } }
-
-/* Widget theme (variables are defined on :root by @n8n/chat; these win because they sit closer to the widget). */
-.demo-chat {
-  --chat--font-family: var(--font-sans, 'DM Sans', system-ui, sans-serif);
-  --chat--color--primary: #6e9dc0;
-  --chat--color-primary-shade-50: #8fbbdb;
-  --chat--color--primary-shade-50: #8fbbdb;
-  --chat--color--primary--shade-100: #8fbbdb;
-  --chat--color--secondary: #7fd1c4;
-  --chat--color-secondary-shade-50: #7fd1c4;
-  --chat--color-white: #0c1219;
-  --chat--color-light: #121b26;
-  --chat--color-light-shade-50: rgb(255 255 255 / 0.1);
-  --chat--color-light-shade-100: rgb(255 255 255 / 0.22);
-  --chat--color-medium: rgb(255 255 255 / 0.16);
-  --chat--color-dark: #eef2f6;
-  --chat--color-disabled: #5b6b7a;
-  --chat--color-typing: #a9b6c3;
-  --chat--border-radius: 14px;
-  --chat--spacing: 1rem;
-  --chat--body--background: #0c1219;
-  --chat--header--background: #121b26;
-  --chat--header--color: #eef2f6;
-  --chat--header--border-bottom: 1px solid rgb(255 255 255 / 0.1);
-  --chat--heading--font-size: 1.25rem;
-  --chat--subtitle--font-size: 0.85rem;
-  --chat--message--font-size: 0.98rem;
-  --chat--message--padding: 0.75rem 0.95rem;
-  --chat--message--border-radius: 16px;
-  --chat--message--bot--background: #162231;
-  --chat--message--bot--color: #eef2f6;
-  --chat--message--bot--border: 1px solid rgb(255 255 255 / 0.08);
-  --chat--message--user--background: #6e9dc0;
-  --chat--message--user--color: #061018;
-  --chat--message--user--border: none;
-  --chat--message--pre--background: #0a1017;
-  --chat--footer--background: #0c1219;
-  --chat--footer--color: #a9b6c3;
-  --chat--footer--border-top: 1px solid rgb(255 255 255 / 0.1);
-  --chat--input--background: #0a1017;
-  --chat--input--text-color: #eef2f6;
-  --chat--input--border: 1px solid rgb(255 255 255 / 0.14);
-  --chat--input--border-active: 1px solid #8fbbdb;
-  --chat--input--border-radius: 14px;
-  --chat--input--container--background: #0c1219;
-  --chat--input--container--border: none;
-  --chat--input--font-size: 1rem;
-  --chat--input--send--button--background: #6e9dc0;
-  --chat--input--send--button--color: #061018;
-  --chat--input--send--button--background-hover: #8fbbdb;
-  --chat--input--send--button--color-hover: #061018;
-  --chat--button--background--primary: #6e9dc0;
-  --chat--button--color--primary: #061018;
-  --chat--button--background--primary--hover: #8fbbdb;
-  --chat--button--color--primary--hover: #061018;
-  --chat--window--border: none;
-  --chat--window--border-radius: 0;
-}
-.demo-chat #clearview-chat, .demo-chat .chat-layout, .demo-chat .chat-wrapper { height: 100%; width: 100%; max-width: none; }
-.demo-chat a { color: var(--color-accent-strong); }
-.demo-chat textarea { font-size: 16px; } /* stops iOS zoom on focus */
+/* Demos page: estimate callout + screenshots */
+.demo-estimate { display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.9rem 1.1rem; border-radius: 14px; border: 1px solid rgb(127 209 196 / 0.35); background: rgb(127 209 196 / 0.07); color: var(--color-fg-2); font-size: 0.97rem; line-height: 1.55; }
+.demo-estimate > svg { color: var(--color-mint); }
+.demo-estimate strong { color: var(--color-fg); font-weight: 650; }
+.demo-estimate__label { margin-bottom: 0.15rem; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-mint); }
+.demo-shot a { display: block; overflow: hidden; border-radius: 16px; border: 1px solid rgb(143 187 219 / 0.3); background: #07101a; }
+.demo-shot img { display: block; }
+.demo-shot a:focus-visible { outline: 2px solid var(--color-accent-strong); outline-offset: 3px; }

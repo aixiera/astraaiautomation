@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
-    "build": "vite build",
+    "posts": "node scripts/build-posts.mjs",
+    "build": "node scripts/build-posts.mjs && vite build && node scripts/prerender-routes.mjs",
     "preview": "vite preview --host 127.0.0.1",
     "review": "powershell -ExecutionPolicy Bypass -File tools/review.ps1",
     "check:api": "node tools/api-check.mjs"
