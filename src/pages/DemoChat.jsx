@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Bot, CalendarCheck, CheckCircle2, ClipboardList, Mail, MessageCircleQuestion, Repeat, ShieldCheck, Siren, Sparkles, Timer, UserCheck } from 'lucide-react';
+import { Bot, CalendarCheck, CheckCircle2, ClipboardList, Mail, MessageCircleQuestion, Repeat, ShieldCheck, Send, Siren, Sparkles, Timer, UserCheck } from 'lucide-react';
 import BookButton from '../components/BookButton.jsx';
 import Picture from '../components/Picture.jsx';
 import { CONTACT_EMAIL } from '../config.js';
@@ -18,13 +18,13 @@ const DEMO1 = [
   { icon: CalendarCheck, text: 'Books an exam: it checks the calendar for open times.' },
   { icon: Mail, text: 'Emails the patient a confirmation and the team an alert.' },
   { icon: Repeat, text: 'Moves or cancels a booking.' },
-  { icon: Siren, text: 'If it’s an emergency, it doesn’t try to book.' },
+  { icon: Siren, text: 'Emergencies get a fixed safety message first.' },
 ];
 const DEMO2 = [
   { icon: Mail, text: 'After a new booking, emails the patient a link to a 3-minute form.' },
   { icon: ClipboardList, text: 'The form has 20+ questions: patient details, health and medications, family history, insurance and email consent.' },
   { icon: Sparkles, text: 'An AI writes a short summary and adds tags like “New Patient”, “Diabetic” or “URGENT”.' },
-  { icon: UserCheck, text: 'Only sends if you approve.' },
+  { icon: Send, text: 'Sends your team the summary automatically after the form is done.' },
 ];
 
 function WhatItDoes({ items }) {

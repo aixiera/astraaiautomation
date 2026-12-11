@@ -42,8 +42,8 @@ function snapshot(path) {
   }
   if (path === '/demo') {
     return `<main id="main"><h1>Two automations, built for a clinic</h1><p>Example data only, with a fictional clinic (Clearview Eye Care).</p>
-<h2>Demo 1: Chat booking bot</h2><ul><li>Answers clinic questions from your FAQ.</li><li>Books an exam: it checks the calendar for open times.</li><li>Emails the patient a confirmation and the team an alert.</li><li>Moves or cancels a booking.</li><li>If it’s an emergency, it doesn’t try to book.</li></ul>
-<h2>Demo 2: Intake form + nurture</h2><ul><li>After a new booking, emails the patient a link to a 3-minute form.</li><li>The form has 20+ questions: patient details, health and medications, family history, insurance and email consent.</li><li>An AI writes a short summary and adds tags like “New Patient”, “Diabetic” or “URGENT”.</li><li>Only sends if you approve.</li></ul>
+<h2>Demo 1: Chat booking bot</h2><ul><li>Answers clinic questions from your FAQ.</li><li>Books an exam: it checks the calendar for open times.</li><li>Emails the patient a confirmation and the team an alert.</li><li>Moves or cancels a booking.</li><li>Emergencies get a fixed safety message first.</li></ul>
+<h2>Demo 2: Intake form + nurture</h2><ul><li>After a new booking, emails the patient a link to a 3-minute form.</li><li>The form has 20+ questions: patient details, health and medications, family history, insurance and email consent.</li><li>An AI writes a short summary and adds tags like “New Patient”, “Diabetic” or “URGENT”.</li><li>Sends your team the summary automatically after the form is done.</li></ul>
 <p><a href="/assessment/book">Book a free assessment</a> · <a href="/blog">Read the blog</a></p></main>`;
   }
   const post = POST_BY_SLUG[path.replace('/blog/', '')];
