@@ -84,6 +84,7 @@ export default function BlogPost({ post }) {
         <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
           <BookButton />
           <a href="/demo" className="text-sm font-medium text-fg-2 underline-offset-4 hover:text-fg hover:underline">Try the live demo</a>
+          <a href="/ai-front-desk-for-clinics" className="text-sm font-medium text-fg-2 underline-offset-4 hover:text-fg hover:underline">AI front desk for clinics in Canada</a>
         </div>
       </div>
 
@@ -94,7 +95,7 @@ export default function BlogPost({ post }) {
         </div>
         <div>
           <p className="font-semibold text-fg">About the author</p>
-          <p className="mt-1 text-sm leading-relaxed text-muted">I’m Kairui Bi, founder of Astra AI Automation, based in BC. I build booking, intake and follow-up automation for Canadian clinics and write down what I learn. This post is general information, not legal, privacy or medical advice.</p>
+          <p className="mt-1 text-sm leading-relaxed text-muted">I’m Kairui Bi, founder of Astra AI Automation, based in Canada. I build booking, intake and follow-up automation for Canadian clinics and write down what I learn. This post is general information, not legal, privacy or medical advice.</p>
         </div>
       </section>
 

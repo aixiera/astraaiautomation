@@ -179,6 +179,9 @@ export const MD_POSTS = [
       },
       {
         "p": "[Open the demos](/demo) and play the patient. Then [book a free 15-minute assessment](/assessment/book) and I will walk through what would change for your front desk, and what should not."
+      },
+      {
+        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",
@@ -369,6 +372,9 @@ export const MD_POSTS = [
       },
       {
         "p": "If you would like a second pair of eyes on how recall could work at your clinic, I offer a free 15-minute assessment. I will tell you plainly whether automation would help. [Book a free 15-minute assessment](/assessment/book), or [try the live demos first](/demo)."
+      },
+      {
+        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",
@@ -558,6 +564,9 @@ export const MD_POSTS = [
       },
       {
         "p": "[Try the booking demo](/demo) with fake data, then [book a free 15-minute assessment](/assessment/book). I will tell you plainly whether your phones are a good fit for automation."
+      },
+      {
+        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",
@@ -731,6 +740,9 @@ export const MD_POSTS = [
       },
       {
         "p": "Run these ten questions past me. [Book a free 15-minute assessment](/assessment/book) and bring the list. I would rather you choose with clear eyes than sign with a list-topper. Or [try the demos](/demo) first."
+      },
+      {
+        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",
@@ -886,6 +898,9 @@ export const MD_POSTS = [
       },
       {
         "p": "If you'd like a second pair of eyes on your funnel, I offer a free 15-minute assessment. We look at where enquiries drop off and I tell you plainly whether automation would help or not. [Book a free 15-minute assessment](/assessment/book), or [try the live demos first](/demo)."
+      },
+      {
+        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",
@@ -1063,6 +1078,9 @@ export const MD_POSTS = [
       },
       {
         "p": "[Open the live demos](/demo) and try to break them. If you would like to see how this would map onto your clinic, [book a free 15-minute assessment](/assessment/book)."
+      },
+      {
+        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",
@@ -1256,6 +1274,9 @@ export const MD_POSTS = [
       },
       {
         "p": "If you'd like to talk through which front-desk job to automate first, [book a free 15-minute assessment](/assessment/book). Or [try the two live demos](/demo) and see what a first job looks like. For the bigger picture on picking a partner, read [how to choose an AI agency for a clinic](/blog/best-ai-agency-medical-clinics-canada)."
+      },
+      {
+        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",
@@ -1453,6 +1474,9 @@ export const MD_POSTS = [
       },
       {
         "p": "If you are weighing an AI front desk and want to go through these questions for your clinic, I offer a free 15-minute assessment. I will tell you plainly whether automation is a fit. [Book a free 15-minute assessment](/assessment/book)."
+      },
+      {
+        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",

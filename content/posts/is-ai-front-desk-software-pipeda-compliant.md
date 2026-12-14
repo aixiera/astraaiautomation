@@ -136,3 +136,5 @@ Where data is stored and processed, which sub-processors and AI models see it, w
 ## Want to talk it through?
 
 If you are weighing an AI front desk and want to go through these questions for your clinic, I offer a free 15-minute assessment. I will tell you plainly whether automation is a fit. [Book a free 15-minute assessment](/assessment/book).
+
+For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).

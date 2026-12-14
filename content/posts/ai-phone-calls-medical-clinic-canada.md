@@ -115,3 +115,5 @@ Any automated tool should tell people to call emergency services (911) for emerg
 ## See it, then decide
 
 [Try the booking demo](/demo) with fake data, then [book a free 15-minute assessment](/assessment/book). I will tell you plainly whether your phones are a good fit for automation.
+
+For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).

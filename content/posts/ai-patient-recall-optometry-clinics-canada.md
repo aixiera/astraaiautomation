@@ -137,3 +137,5 @@ No. This post covers text and email recall. Automated voice calls are a separate
 ## Want to look at your overdue list?
 
 If you would like a second pair of eyes on how recall could work at your clinic, I offer a free 15-minute assessment. I will tell you plainly whether automation would help. [Book a free 15-minute assessment](/assessment/book), or [try the live demos first](/demo).
+
+For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).

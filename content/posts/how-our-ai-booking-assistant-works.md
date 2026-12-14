@@ -123,3 +123,5 @@ The workflow switches to a second model. Each chat session is also capped at 25 
 ## Try it or talk it through
 
 [Open the live demos](/demo) and try to break them. If you would like to see how this would map onto your clinic, [book a free 15-minute assessment](/assessment/book).
+
+For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).

@@ -118,3 +118,5 @@ I do not know your numbers and I will not guess. Measure enquiries, bookings and
 ## Want help finding your leak?
 
 If you'd like a second pair of eyes on your funnel, I offer a free 15-minute assessment. We look at where enquiries drop off and I tell you plainly whether automation would help or not. [Book a free 15-minute assessment](/assessment/book), or [try the live demos first](/demo).
+
+For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).

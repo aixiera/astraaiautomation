@@ -9,6 +9,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pageMeta, postPath, SITE } from '../src/routeMeta.js';
 import { POSTS, POST_BY_SLUG } from '../src/content/posts.js';
+import { MONEY, MONEY_PATH } from '../src/content/moneyPage.js';
 import { formatDate, readingMinutes, slugify } from '../src/content/postUtils.js';
 
 const dist = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
@@ -36,9 +37,15 @@ function blocksHtml(blocks) {
 }
 
 function snapshot(path) {
-  if (!['/demo', '/blog'].includes(path) && !path.startsWith('/blog/')) return null; // other routes: head tags only
+  if (![MONEY_PATH, '/demo', '/blog'].includes(path) && !path.startsWith('/blog/')) return null; // other routes: head tags only
   if (path === '/blog') {
-    return `<main id="main"><h1>AI for Canadian clinics: guides and reviews</h1><p>Plain-English guides on AI front desks, privacy in BC and Canada, and how our clinic booking assistant works. Written by founder Kairui Bi.</p><ul>${POSTS.map(p => `<li><a href="${postPath(p.slug)}">${esc(p.title)}</a> <p>${esc(p.description)}</p></li>`).join('')}</ul><p><a href="/assessment/book">Book a free assessment</a> · <a href="/demo">Try the live demo</a></p></main>`;
+    return `<main id="main"><h1>AI for Canadian clinics: guides and reviews</h1><p>Plain-English guides on AI front desks, privacy in Canada, and how our clinic booking assistant works. Written by founder Kairui Bi.</p><ul>${POSTS.map(p => `<li><a href="${postPath(p.slug)}">${esc(p.title)}</a> <p>${esc(p.description)}</p></li>`).join('')}</ul><p><a href="/assessment/book">Book a free assessment</a> · <a href="/demo">Try the live demo</a></p></main>`;
+  }
+  if (path === MONEY_PATH) {
+    const faq = `<h2>Frequently asked questions</h2>${MONEY.faq.map(f => `<h3>${inline(f.q)}</h3><p>${inline(f.a)}</p>`).join('')}`;
+    return `<main id="main"><nav aria-label="Breadcrumb"><a href="/">Home</a> / AI front desk for clinics</nav><article><h1>${esc(MONEY.h1)}</h1><p>${inline(MONEY.answer)}</p>
+${blocksHtml(MONEY.body)}
+${faq}</article><p><a href="/assessment/book">Book a free assessment</a> · <a href="/demo">Try the live demo</a></p></main>`;
   }
   if (path === '/demo') {
     return `<main id="main"><h1>Two automations, built for a clinic</h1><p>Example data only, with a fictional clinic (Clearview Eye Care).</p>
@@ -66,6 +73,7 @@ function render(path) {
   h = replaceOnce(h, /(<meta name="twitter:image" content=")[^"]*(")/, r => `${r[1]}${m.image}${r[2]}`, 'twitter:image');
   h = replaceOnce(h, /(<meta name="twitter:title" content=")[^"]*(")/, r => `${r[1]}${esc(m.title)}${r[2]}`, 'twitter:title');
   h = replaceOnce(h, /(<meta name="twitter:description" content=")[^"]*(")/, r => `${r[1]}${esc(m.description)}${r[2]}`, 'twitter:description');
+  if (snapshot(path)) h = h.replace(/(<noscript>\s*)<h1>([^<]*)<\/h1>/, '$1<p><strong>$2</strong></p>');
   let extra = `<meta name="robots" content="${m.robots}" />`;
   for (const obj of m.jsonLd) extra += `\n    <script type="application/ld+json" data-prerendered>${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`;
   const snap = snapshot(path);
@@ -76,7 +84,7 @@ function render(path) {
   return h;
 }
 
-const routes = ['/assessment', '/demo', '/blog', '/privacy', '/terms', ...POSTS.map(p => postPath(p.slug))];
+const routes = ['/assessment', '/demo', '/blog', MONEY_PATH, '/privacy', '/terms', ...POSTS.map(p => postPath(p.slug))];
 for (const r of routes) {
   const file = join(dist, `${r.slice(1)}.html`);
   mkdirSync(dirname(file), { recursive: true });
@@ -84,7 +92,7 @@ for (const r of routes) {
 }
 
 const urls = [
-  ['/', '2026-12-07'], ['/assessment', '2026-12-07'], ['/demo', '2026-12-09'], ['/blog', POSTS[0]?.updated || POSTS[0]?.date || '2026-12-09'],
+  ['/', '2026-12-07'], ['/assessment', '2026-12-07'], ['/demo', '2026-12-09'], ['/blog', POSTS[0]?.updated || POSTS[0]?.date || '2026-12-09'], [MONEY_PATH, MONEY.updated],
   ...POSTS.map(p => [postPath(p.slug), p.updated || p.date]),
   ['/privacy', '2026-12-07'], ['/terms', '2026-12-07'],
 ];

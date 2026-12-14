@@ -12,6 +12,7 @@ import Method from './sections/Method.jsx';
 import Guarantee from './sections/Guarantee.jsx';
 import Results from './sections/Results.jsx';
 import FAQ from './sections/FAQ.jsx';
+import Guides from './sections/Guides.jsx';
 import Contact from './sections/Contact.jsx';
 import FinalCTA from './sections/FinalCTA.jsx';
 import ConsentBanner from './components/ConsentBanner.jsx';
@@ -23,6 +24,7 @@ const Privacy = lazy(() => import('./pages/Privacy.jsx'));
 const Terms = lazy(() => import('./pages/Terms.jsx'));
 const ThankYou = lazy(() => import('./pages/ThankYou.jsx'));
 const DemoChat = lazy(() => import('./pages/DemoChat.jsx'));
+const AiFrontDesk = lazy(() => import('./pages/AiFrontDesk.jsx'));
 const Blog = lazy(() => import('./pages/Blog.jsx'));
 const BlogPost = lazy(() => import('./pages/BlogPost.jsx'));
 const Assessment = lazy(() => import('./funnel/Assessment.jsx'));
@@ -96,6 +98,7 @@ export default function App() {
         <Guarantee />
         <Showcase />
         <Results />
+        <Guides />
         <div className="band band-mist"><FAQ /></div>
         <div className="band band-deep"><Contact navigate={navigate} /></div>
         <FinalCTA />
@@ -106,6 +109,7 @@ export default function App() {
   else if (path === '/thank-you') page = <ThankYou />;
   else if (path === '/demo') page = <DemoChat />;
   else if (path === '/blog') page = <Blog />;
+  else if (path === '/ai-front-desk-for-clinics') page = <AiFrontDesk />;
   else if (POST_BY_PATH[path]) page = <BlogPost key={path} post={POST_BY_PATH[path]} />;
   else page = (
     <main id="main" className="mx-auto flex min-h-[70vh] max-w-xl flex-col items-center justify-center px-5 pt-28 text-center">

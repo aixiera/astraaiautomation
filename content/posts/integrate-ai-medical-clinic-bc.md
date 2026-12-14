@@ -136,3 +136,5 @@ Sometimes, if you choose tools and hosting that support it, and ask each vendor 
 ## Next step
 
 If you'd like to talk through which front-desk job to automate first, [book a free 15-minute assessment](/assessment/book). Or [try the two live demos](/demo) and see what a first job looks like. For the bigger picture on picking a partner, read [how to choose an AI agency for a clinic](/blog/best-ai-agency-medical-clinics-canada).
+
+For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).

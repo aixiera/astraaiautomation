@@ -14,7 +14,7 @@ export default function Blog() {
       <span className="eyebrow">Blog</span>
       <h1 className="text-[1.9rem] font-bold leading-tight text-fg sm:text-4xl md:text-5xl">AI for Canadian clinics: guides and reviews</h1>
       <p className="lead">
-        Plain-English guides on AI front desks, privacy in BC and Canada, and how our clinic booking assistant works. Written by founder Kairui Bi.
+        Plain-English guides on AI front desks, privacy in Canada, and how our clinic booking assistant works. Written by founder Kairui Bi.
       </p>
 
       <div className="mt-10 grid gap-8 lg:grid-cols-[1fr_17rem] lg:items-start">
@@ -42,7 +42,7 @@ export default function Blog() {
               alt="Kairui, founder of Astra AI Automation, in a navy suit with arms crossed against a brick wall" className="h-full w-full object-cover" />
           </div>
           <p className="mt-4 text-sm font-semibold text-fg">Written by Kairui Bi</p>
-          <p className="mt-1 text-sm leading-relaxed text-muted">Founder of Astra AI Automation, based in BC. I build booking, intake and follow-up automation for Canadian clinics.</p>
+          <p className="mt-1 text-sm leading-relaxed text-muted">Founder of Astra AI Automation, based in Canada. I build booking, intake and follow-up automation for Canadian clinics.</p>
           <div className="mt-4"><BookButton size="sm" /></div>
         </aside>
       </div>

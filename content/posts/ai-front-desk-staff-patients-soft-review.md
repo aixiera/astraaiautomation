@@ -132,3 +132,5 @@ Have a simple way to fix the booking and flag the case, then review flagged case
 ## See what your patients would see
 
 [Open the demos](/demo) and play the patient. Then [book a free 15-minute assessment](/assessment/book) and I will walk through what would change for your front desk, and what should not.
+
+For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).

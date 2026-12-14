@@ -3,6 +3,7 @@
 // get matches what visitors see. Posts come from src/content/posts.js.
 import { POSTS } from './content/posts.js';
 import { stripMd } from './content/postUtils.js';
+import { MONEY, MONEY_PATH } from './content/moneyPage.js';
 
 export const SITE = 'https://astraaiautomation.com';
 export const ORG_ID = `${SITE}/#organization`;
@@ -23,6 +24,7 @@ export const TITLES = {
   '/terms': 'Terms of Service | Astra AI Automation',
   '/demo': 'Live AI Booking and Intake Demo for Clinics | Astra',
   '/blog': 'AI for Canadian Clinics: Guides and Reviews | Astra',
+  [MONEY_PATH]: MONEY.title,
 };
 
 export const DESCRIPTIONS = {
@@ -34,10 +36,11 @@ export const DESCRIPTIONS = {
   '/privacy': 'How Astra AI Automation collects, uses and protects personal information.',
   '/terms': 'The terms for using the Astra AI Automation website and services.',
   '/demo': 'Try two live demos with fake data: a chat assistant that books appointments, and an intake form with an AI summary and follow-up emails.',
-  '/blog': 'Plain-English guides on AI front desks, privacy in BC and Canada, and how our clinic booking assistant works. Written by founder Kairui Bi.',
+  '/blog': 'Plain-English guides on AI front desks, privacy in Canada, and how our clinic booking assistant works. Written by founder Kairui Bi.',
+  [MONEY_PATH]: MONEY.description,
 };
 
-export const INDEXED = new Set(['/', '/assessment', '/privacy', '/terms', '/demo', '/blog']);
+export const INDEXED = new Set(['/', '/assessment', '/privacy', '/terms', '/demo', '/blog', MONEY_PATH]);
 const NOINDEX_NOFOLLOW = new Set(['/assessment/thanks']);
 
 export const postPath = slug => `/blog/${slug}`;
@@ -84,6 +87,27 @@ export const faqJsonLd = post => ({
   mainEntity: post.faq.map(f => ({ '@type': 'Question', name: stripMd(f.q), acceptedAnswer: { '@type': 'Answer', text: stripMd(f.a) } })),
 });
 
+export const moneyJsonLd = () => [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': abs(MONEY_PATH) + '#service',
+    name: 'AI front desk for clinics',
+    serviceType: 'AI front desk automation: booking, intake, outreach and administrative automation',
+    description: MONEY.description,
+    url: abs(MONEY_PATH),
+    provider: { '@id': ORG_ID },
+    areaServed: { '@type': 'Country', name: 'Canada' },
+    audience: { '@type': 'Audience', audienceType: 'Canadian clinics, starting with optometry' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: MONEY.faq.map(f => ({ '@type': 'Question', name: stripMd(f.q), acceptedAnswer: { '@type': 'Answer', text: stripMd(f.a) } })),
+  },
+  breadcrumbJsonLd([['Home', '/'], ['AI front desk for clinics', MONEY_PATH]]),
+];
+
 export const blogJsonLd = () => ({
   '@context': 'https://schema.org',
   '@type': 'Blog',
@@ -105,6 +129,7 @@ export function jsonLdFor(path) {
     ];
   }
   if (path === '/blog') return [blogJsonLd(), breadcrumbJsonLd([['Home', '/'], ['Blog', '/blog']])];
+  if (path === MONEY_PATH) return moneyJsonLd();
   if (path === '/demo') return [breadcrumbJsonLd([['Home', '/'], ['Demo', '/demo']])];
   return [];
 }

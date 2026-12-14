@@ -114,3 +114,5 @@ I can't honestly say that. I'm a small BC studio with working demos and a clear 
 ## Compare us with the checklist
 
 Run these ten questions past me. [Book a free 15-minute assessment](/assessment/book) and bring the list. I would rather you choose with clear eyes than sign with a list-topper. Or [try the demos](/demo) first.
+
+For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).
