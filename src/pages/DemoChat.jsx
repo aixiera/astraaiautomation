@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Bot, CalendarCheck, CheckCircle2, ClipboardList, Mail, MessageCircleQuestion, Repeat, ShieldCheck, Send, Siren, Sparkles, Timer, UserCheck } from 'lucide-react';
 import BookButton from '../components/BookButton.jsx';
 import Picture from '../components/Picture.jsx';
+import DemoVideoRow from '../components/DemoVideoRow.jsx';
 import { CONTACT_EMAIL } from '../config.js';
 import './demo-chat.css';
 
@@ -127,6 +128,9 @@ export default function DemoChat() {
         <a href="#demo-1" className="rounded-full border border-line px-4 py-2 text-fg-2 hover:border-accent hover:text-fg">Demo 1 · Chat booking bot</a>
         <a href="#demo-2" className="rounded-full border border-line px-4 py-2 text-fg-2 hover:border-accent hover:text-fg">Demo 2 · Intake form + nurture</a>
       </nav>
+
+      {/* Two demo videos, side by side (stacked on narrow screens). Links: DEMO_VIDEO_URLS in src/config.js. */}
+      <DemoVideoRow />
 
       {/* ───────── Demo 1 ───────── */}
       <section id="demo-1" className="demo-section mt-14 scroll-mt-28" aria-labelledby="demo-1-title">

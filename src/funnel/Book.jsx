@@ -4,7 +4,6 @@ import FunnelShell from './FunnelShell.jsx';
 import IntakeForm from './IntakeForm.jsx';
 import BookingEmbed from '../components/BookingEmbed.jsx';
 import PrecallVideo from '../components/PrecallVideo.jsx';
-import DemoVideoRow from '../components/DemoVideoRow.jsx';
 import SchedulingButton from '../components/SchedulingButton.jsx';
 import { track } from '../analytics.js';
 import { BOOKING_READY, BOOKING_URL, CONTACT_EMAIL } from '../config.js';
@@ -29,7 +28,6 @@ export default function Book() {
             {FACTS.map(([Icon, t]) => <li key={t} className="flex items-center gap-2"><Icon className="size-4 text-accent" aria-hidden="true" />{t}</li>)}
           </ul>
           <PrecallVideo />
-          <DemoVideoRow />
         </div>
         <div className="mt-8 grid gap-6 lg:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)] lg:items-start">
           <div>

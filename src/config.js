@@ -32,7 +32,7 @@ export const VSL_POSTER = '';
 // between the quotes. Empty = a "Pre-call video coming soon" placeholder is shown.
 export const PRECALL_VIDEO_URL = '';
 
-// Two demo videos in one row under the pre-call video on /assessment/book.
+// Two demo videos in one row on /demo, between the intro and the Demo 1 section.
 // Paste each link between the quotes (YouTube link, or /demo for the demo page).
 // Empty = a "Demo video N coming soon" placeholder is shown.
 export const DEMO_VIDEO_URLS = ['', ''];
