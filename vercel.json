@@ -4,9 +4,20 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/blog/how-our-ai-booking-assistant-and-intake-automation-work",
+      "destination": "/blog/how-our-ai-booking-assistant-works",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/assessment/book",
+      "destination": "/index"
+    },
+    {
+      "source": "/assessment/book/",
       "destination": "/index"
     },
     {
@@ -14,7 +25,15 @@
       "destination": "/index"
     },
     {
+      "source": "/assessment/thanks/",
+      "destination": "/index"
+    },
+    {
       "source": "/thank-you",
+      "destination": "/index"
+    },
+    {
+      "source": "/thank-you/",
       "destination": "/index"
     }
   ],
