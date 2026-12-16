@@ -1,0 +1,32 @@
+# Astra AI Automation
+
+> Astra AI Automation builds AI automation for clinics across Canada, starting with optometry. It sets up a 24/7 booking assistant, missed-call text-back, intake forms, patient recall and admin automation, so a small front desk spends less time on phones, forms and retyping. Founder: Kairui Bi. Contact: kairui@astraaiautomation.com.
+
+Key facts:
+- Services: (1) a booking assistant that answers questions from the clinic's own FAQ and books appointments around the clock, plus missed-call text-back; (2) intake forms whose answers go straight into the clinic's records, with a short summary sent automatically to the team; (3) patient outreach and recall; (4) admin automation for internal data. Voice call answering is a separate service from text-back and chat booking.
+- Guarantee: "Live in 7 days. Results in 14. Or a full refund." The results window starts at go-live. Terms: https://astraaiautomation.com/#guarantee
+- Price: one one-time price for all four services, shared on your free call. The clinic pays its own AI and software accounts, usually about $15 to $40 CAD a month.
+- Privacy: the clinic owns its data, and Astra never resells or reuses it. No software is PIPEDA compliant on its own, so how information is handled and where it is stored is agreed with each clinic before starting. This is general information, not legal advice.
+- Safety: the assistant does not give medical advice. Clinical questions, urgent symptoms and unusual requests go to a person. If a message sounds urgent, it gives a fixed safety message first.
+- Area served: Canada. Astra builds automation only. It does not run ads or sell leads.
+
+## Main pages
+- [AI front desk for clinics in Canada](https://astraaiautomation.com/ai-front-desk-for-clinics): what an AI front desk does, what stays with staff, how setup works, cost, privacy and FAQs.
+- [Home](https://astraaiautomation.com/): overview of the four automations and the guarantee.
+- [Live demos](https://astraaiautomation.com/demo): two live demos with fake data, a chat booking assistant and an intake form with an AI summary.
+- [Free 15-minute assessment](https://astraaiautomation.com/assessment): book a free call to see whether automation fits the clinic.
+- [Blog](https://astraaiautomation.com/blog): guides on AI front desks and privacy for Canadian clinics.
+
+## Guides
+- [AI receptionist for medical clinics in Canada: what it can take over](https://astraaiautomation.com/blog/ai-phone-calls-medical-clinic-canada)
+- [How our AI booking assistant works](https://astraaiautomation.com/blog/how-our-ai-booking-assistant-works)
+- [AI front desk for a medical office: what changes for staff and patients](https://astraaiautomation.com/blog/ai-front-desk-staff-patients-soft-review)
+- [AI patient recall for optometry clinics in Canada](https://astraaiautomation.com/blog/ai-patient-recall-optometry-clinics-canada)
+- [Best AI agency for medical clinics in Canada? 10 questions to ask](https://astraaiautomation.com/blog/best-ai-agency-medical-clinics-canada)
+- [How to get more patients for your clinic](https://astraaiautomation.com/blog/get-more-patients-medical-clinic-canada)
+- [How to integrate AI into a medical clinic](https://astraaiautomation.com/blog/integrate-ai-medical-clinic-bc)
+- [Is AI front desk software PIPEDA compliant? What to check](https://astraaiautomation.com/blog/is-ai-front-desk-software-pipeda-compliant)
+
+## Optional
+- [Privacy policy](https://astraaiautomation.com/privacy)
+- [Terms of service](https://astraaiautomation.com/terms)

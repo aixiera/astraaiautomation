@@ -6,7 +6,15 @@
   "cleanUrls": true,
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/assessment/book",
+      "destination": "/index"
+    },
+    {
+      "source": "/assessment/thanks",
+      "destination": "/index"
+    },
+    {
+      "source": "/thank-you",
       "destination": "/index"
     }
   ],
