@@ -27,6 +27,16 @@ export const FORM_ENDPOINT = `https://formsubmit.co/ajax/${FORMSUBMIT_EMAIL}`;
 export const VSL_URL = '';
 export const VSL_POSTER = '';
 
+// Pre-call YouTube video shown on /assessment/book, under the facts row and above
+// the Google Calendar embed. Paste the YouTube link (watch, youtu.be or embed URL)
+// between the quotes. Empty = a "Pre-call video coming soon" placeholder is shown.
+export const PRECALL_VIDEO_URL = '';
+
+// Two demo videos in one row under the pre-call video on /assessment/book.
+// Paste each link between the quotes (YouTube link, or /demo for the demo page).
+// Empty = a "Demo video N coming soon" placeholder is shown.
+export const DEMO_VIDEO_URLS = ['', ''];
+
 // META PIXEL: set VITE_META_PIXEL_ID in Vercel env (or paste the ID here).
 // Empty = no Meta code loads and no consent banner is shown.
 export const META_PIXEL_ID = import.meta.env.VITE_META_PIXEL_ID || '';

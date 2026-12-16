@@ -3,6 +3,8 @@ import { Mail, CalendarCheck, Video, ShieldCheck, ExternalLink } from 'lucide-re
 import FunnelShell from './FunnelShell.jsx';
 import IntakeForm from './IntakeForm.jsx';
 import BookingEmbed from '../components/BookingEmbed.jsx';
+import PrecallVideo from '../components/PrecallVideo.jsx';
+import DemoVideoRow from '../components/DemoVideoRow.jsx';
 import SchedulingButton from '../components/SchedulingButton.jsx';
 import { track } from '../analytics.js';
 import { BOOKING_READY, BOOKING_URL, CONTACT_EMAIL } from '../config.js';
@@ -22,10 +24,12 @@ export default function Book() {
         <div className="max-w-3xl">
           <p className="tag"><span className="pulse-dot" aria-hidden="true" />Pick a time &middot; instant invite</p>
           <h1 className="mt-5 text-4xl font-bold leading-[1.05] text-fg sm:text-5xl">Book your free assessment.</h1>
-          <p className="mt-4 text-lg text-muted">Choose a time that suits you. You&rsquo;ll get a calendar invite with the Google Meet link right away.</p>
+          <p className="mt-4 text-lg text-muted">We guarantee results in 14 days after delivery. You and I both win, or you don&rsquo;t pay!</p>
           <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm text-fg/85">
             {FACTS.map(([Icon, t]) => <li key={t} className="flex items-center gap-2"><Icon className="size-4 text-accent" aria-hidden="true" />{t}</li>)}
           </ul>
+          <PrecallVideo />
+          <DemoVideoRow />
         </div>
         <div className="mt-8 grid gap-6 lg:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)] lg:items-start">
           <div>
