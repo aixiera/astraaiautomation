@@ -11,6 +11,7 @@ import { pageMeta, postPath, SITE } from '../src/routeMeta.js';
 import { POSTS, POST_BY_SLUG } from '../src/content/posts.js';
 import { MONEY, MONEY_PATH } from '../src/content/moneyPage.js';
 import { formatDate, readingMinutes, slugify } from '../src/content/postUtils.js';
+import { HOME_FAQ, ASSESSMENT_FAQ } from './faq-data.mjs';
 
 const dist = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
 const base = readFileSync(join(dist, 'index.html'), 'utf8');
@@ -55,7 +56,7 @@ ${faq}</article><p><a href="/assessment/book">Book a free assessment</a> · <a h
   }
   const post = POST_BY_SLUG[path.replace('/blog/', '')];
   const faq = post.faq?.length ? `<h2>Frequently asked questions</h2>${post.faq.map(f => `<h3>${inline(f.q)}</h3><p>${inline(f.a)}</p>`).join('')}` : '';
-  return `<main id="main"><nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog">Blog</a></nav><article><h1>${esc(post.title)}</h1><p>By Kairui Bi, founder of Astra AI Automation · <time datetime="${post.date}">${formatDate(post.date)}</time> · ${readingMinutes(post)} min read</p>\n${blocksHtml(post.body)}\n${faq}</article><p><a href="/assessment/book">Book a free assessment</a> · <a href="/demo">Try the live demo</a> · <a href="/blog">More posts</a></p></main>`;
+  return `<main id="main"><nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog">Blog</a></nav><article><h1>${esc(post.h1 || post.title)}</h1><p>By Kairui Bi, founder of Astra AI Automation · <time datetime="${post.date}">${formatDate(post.date)}</time> · ${readingMinutes(post)} min read</p>\n${blocksHtml(post.body)}\n${faq}</article><p><a href="/assessment/book">Book a free assessment</a> · <a href="/demo">Try the live demo</a> · <a href="/blog">More posts</a></p></main>`;
 }
 
 function render(path) {
@@ -99,3 +100,17 @@ const urls = [
 const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([p, d]) => `  <url><loc>${SITE}${p === '/' ? '/' : p}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`;
 writeFileSync(join(dist, 'sitemap.xml'), xml);
 console.log(`prerender: wrote ${routes.length} route files and sitemap.xml`);
+
+// FAQPage JSON-LD for pages whose FAQ lives in a React component (home, /assessment). The Q&As are read from
+// the component source by scripts/faq-data.mjs, so the schema always matches the visible questions.
+const faqPageLd = faq => ({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
+const ldTag = obj => '<script type="application/ld+json" data-prerendered>' + JSON.stringify(obj).replace(/</g, '\\u003c') + '<\/script>';
+function addFaqSchema(file, faq) {
+  let h = readFileSync(file, 'utf8');
+  if (h.includes('"FAQPage"')) throw new Error('prerender: ' + file + ' already has FAQPage');
+  if (!h.includes('</head>')) throw new Error('prerender: no </head> in ' + file);
+  h = h.replace('</head>', () => '  ' + ldTag(faqPageLd(faq)) + '\n  </head>');
+  writeFileSync(file, h);
+}
+addFaqSchema(join(dist, 'index.html'), HOME_FAQ);
+addFaqSchema(join(dist, 'assessment.html'), ASSESSMENT_FAQ);

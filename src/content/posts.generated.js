@@ -404,8 +404,8 @@ export const MD_POSTS = [
   },
   {
     "slug": "ai-phone-calls-medical-clinic-canada",
-    "title": "AI Receptionist for Medical Clinics in Canada: What It Can Take Over",
-    "description": "What an AI receptionist can take over for a Canadian clinic's phones, what stays human, and where missed-call text-back and chat fit. From a BC builder.",
+    "title": "Medical Answering Service for Clinics in Canada: After Hours",
+    "description": "How a medical answering service handles after-hours calls for Canadian clinics, compared with missed-call text-back, and what stays with staff.",
     "date": "2026-12-10",
     "tag": "AI front desk and phone coverage",
     "keywords": [
@@ -418,10 +418,10 @@ export const MD_POSTS = [
     ],
     "body": [
       {
-        "p": "**The short answer:** an AI receptionist can take over the repetitive, rule-based parts of your clinic's phone work, such as after-hours booking, confirmations, \"what are your hours\" questions and follow-up on missed calls. It should not take over clinical judgment, urgent symptoms or a distressed caller. The honest question is not \"can AI replace my phones?\" but \"which parts of my phones are rule-based enough to hand off?\""
+        "p": "**The short answer:** a medical answering service takes the calls your clinic can't pick up, after hours or when the front desk is busy, and passes on a message or a booking request. Clinics in Canada can choose a traditional human answering service, an AI answering service, missed-call text-back, or a chat booking assistant. They solve different problems, and the right mix depends on how many calls you miss and when. Clinical questions, urgent symptoms and upset callers should always reach a person."
       },
       {
-        "p": "I'm Kairui Bi, founder of Astra AI Automation in BC. I build front-desk automation for Canadian clinics, starting with optometry. I'll say upfront what I build and what I don't, because this search term attracts a lot of overblown claims."
+        "p": "I'm Kairui Bi, founder of Astra AI Automation. I build front-desk automation for Canadian clinics, starting with optometry. I'll say upfront what I build and what I don't, because this search term attracts a lot of overblown claims."
       },
       {
         "h2": "What I mean by \"take over phone calls\""
@@ -438,6 +438,32 @@ export const MD_POSTS = [
       },
       {
         "p": "Vendors in Canada sell all three, and some combine them, but they are separate services with different setup, testing and risks. **Missed-call text-back** and **chat booking** are the text-based tools. **Voice call answering** (a voice agent that talks to the caller) is its own service, and I scope it separately. I don't have a public voice demo, voice results or case studies to show, so I won't quote any. My live demos on [/demo](/demo) show the chat booking assistant and the intake form only. They do not answer phone calls and they do not show text-back."
+      },
+      {
+        "h2": "What does a medical answering service do after hours?"
+      },
+      {
+        "p": "After hours, a medical answering service answers in the clinic's name, finds out why the person called, and either takes a message, sends a booking link or follows the clinic's urgent-call instructions. A traditional service uses people and usually bills per call or per minute. An automated service uses chat, text or voice to collect the request and book routine appointments. Either way, set three rules first: which calls count as urgent, what the caller is told about emergencies (call 911), and by when the clinic calls back in the morning."
+      },
+      {
+        "h3": "After-hours calls usually fall into four groups"
+      },
+      {
+        "ul": [
+          "Routine booking or rescheduling: safe to automate with a booking link or chat assistant.",
+          "Questions about hours, location or preparation: safe to automate with answers your staff supply.",
+          "Urgent symptoms: the tool gives the clinic's urgent instructions and tells the caller to call 911 in an emergency. It doesn't judge urgency.",
+          "Existing patients with a concern: take a message and promise a callback time."
+        ]
+      },
+      {
+        "h3": "Medical answering service vs missed-call text-back"
+      },
+      {
+        "p": "An answering service picks up or responds while the caller is still trying to reach you. Missed-call text-back sends a short text with a booking link after a call goes unanswered. Many clinics use both: text-back for callers who hang up, and an answering flow for after-hours requests."
+      },
+      {
+        "p": "When a call goes unanswered, the caller gets a short text with a booking link. The goal of the first message is a reply or a booked slot, not a long conversation. Keep the wording free of clinical detail, and remember that Canada's anti-spam law (CASL) has consent rules for commercial messages. A reply to someone who just called you is different from promotion, but check with your advisor on your exact wording."
       },
       {
         "h2": "What can reasonably be automated"
@@ -481,7 +507,7 @@ export const MD_POSTS = [
         "p": "For urgent matters, a tool should tell people to call 911 for an emergency and give your clinic's own urgent instructions. I do not let a bot judge how urgent a medical problem is. In my intake demo, a keyword check flags words that suggest urgency so that staff see them first, but it is a flag for people, not a decision."
       },
       {
-        "h2": "AI answering service vs AI receptionist vs human service"
+        "h2": "AI answering service vs [AI front desk for clinics](/ai-front-desk-for-clinics) vs human service"
       },
       {
         "table": {
@@ -535,13 +561,13 @@ export const MD_POSTS = [
         "p": "Prices vary a lot, so I won't quote any. Ask each provider for the real monthly cost for your call volume."
       },
       {
-        "h2": "The Canada and BC angle"
+        "h2": "The Canada angle"
       },
       {
         "ul": [
-          "**Privacy:** calls and chats contain personal information. BC private clinics are generally under PIPA. Ask where recordings, transcripts and messages are stored. For real clinic builds, I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, without promising Canadian hosting. My demos use fake data only. See [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).",
+          "**Privacy:** calls and chats contain personal information. Private clinics in Canada are generally covered by PIPEDA or a provincial privacy law. Ask where recordings, transcripts and messages are stored. For real clinic builds, I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, without promising Canadian hosting. My demos use fake data only. See [how to integrate AI into a clinic](/blog/integrate-ai-medical-clinic-bc).",
           "**Say it is automated.** The caller or chatter should know.",
-          "**Language:** Metro Vancouver clinics serve many languages. Ask any provider which languages it handles live, and what the fallback is for the rest.",
+          "**Language:** Many Canadian clinics serve patients in several languages. Ask any provider which languages it handles live, and what the fallback is for the rest.",
           "**Consent for texts:** keep messages transactional (a booking link in reply to a call) and check CASL with an advisor."
         ]
       },
@@ -571,7 +597,21 @@ export const MD_POSTS = [
     ],
     "author": "Kairui Bi",
     "primaryKeyword": "ai receptionist for medical clinic",
+    "updated": "2026-12-17",
+    "h1": "Medical answering service for Canadian clinics: what to do with after-hours calls",
     "faq": [
+      {
+        "q": "What is a medical answering service?",
+        "a": "A service that answers calls the clinic can't pick up, often after hours, and takes a message or a booking request. It can be run by people or automated."
+      },
+      {
+        "q": "How much does a medical answering service cost in Canada?",
+        "a": "Prices vary by provider and by call volume. Human services often charge per call or per minute, and automated tools usually charge monthly. Ask each provider for the real monthly cost for your call volume."
+      },
+      {
+        "q": "Can an answering service book appointments?",
+        "a": "Some can. A traditional service usually takes a message for staff to book later. A booking assistant can check the calendar and book a routine appointment directly, as the chat demo on /demo shows."
+      },
       {
         "q": "Can an AI receptionist take over all my clinic's phone calls?",
         "a": "Not all, and it shouldn't. Routine, rule-based requests can be automated. Clinical questions, urgent symptoms and upset patients should reach a person."
@@ -585,8 +625,162 @@ export const MD_POSTS = [
         "a": "Voice call answering is a separate service from missed-call text-back and chat booking. The live demos are chat only, and I don't have voice results to publish. If you want a voice agent, ask in the assessment how it would be scoped for your clinic, and I will say plainly what is realistic."
       },
       {
-        "q": "What about urgent calls after hours?",
+        "q": "What happens to urgent calls after hours?",
         "a": "Any automated tool should tell people to call emergency services (911) for emergencies and give your clinic's urgent instructions. Do not let a bot judge urgency alone."
+      }
+    ]
+  },
+  {
+    "slug": "ai-receptionist-for-chinese-medicine-clinics-canada",
+    "title": "AI Receptionist for Chinese Medicine Clinics in Canada",
+    "description": "AI receptionist for Chinese medicine and acupuncture clinics in Canada: 24/7 booking, intake forms and recall reminders, and what stays with practitioners.",
+    "date": "2026-12-17",
+    "tag": "AI front desk and phone coverage",
+    "keywords": [
+      "ai receptionist for chinese medicine clinics",
+      "ai receptionist for tcm clinics",
+      "ai receptionist for acupuncture clinics",
+      "chinese medicine clinic booking automation"
+    ],
+    "body": [
+      {
+        "p": "**The short answer:** an AI receptionist for a Chinese medicine or acupuncture clinic handles the repetitive front-desk work. It answers routine booking questions day or night, books acupuncture sessions, herbal consultations and follow-ups, texts back missed calls, sends intake forms before a first visit, and reminds patients on an ongoing treatment plan when their next visit is due. It does not assess patients. Questions about symptoms, pulse or tongue findings, herbal formulas, and anything urgent stay with the practitioner and staff. Astra AI Automation builds and sets this up for clinics across Canada."
+      },
+      {
+        "p": "I'm Kairui Bi, founder of Astra AI Automation. I build front-desk automation for Canadian clinics, starting with optometry, and I'm upfront that Astra has no Chinese medicine clients or case studies yet. Below is how I would set this up for a TCM or acupuncture clinic, and what I would leave to people."
+      },
+      {
+        "h2": "What an AI receptionist can take over in a TCM or acupuncture clinic"
+      },
+      {
+        "h3": "Routine booking for acupuncture, herbal consultations and follow-ups"
+      },
+      {
+        "p": "Patients often book in series: an initial visit, then regular acupuncture sessions, then follow-ups to adjust a plan. A [booking assistant](/ai-front-desk-for-clinics) can:"
+      },
+      {
+        "ul": [
+          "Check real calendar availability and offer open times for a new-patient visit, an acupuncture session or a follow-up.",
+          "Use the appointment lengths your clinic sets for each visit type, so a first consultation gets more time than a short follow-up.",
+          "Book with the practitioner the patient asks for, or offer the next available one.",
+          "Send a confirmation and a reminder with an easy way to reschedule.",
+          "Text back anyone whose call went unanswered, with a link to book."
+        ]
+      },
+      {
+        "p": "It answers from your clinic's own FAQ: hours, location, parking, what to wear, how long a session takes, and what to bring to a first visit. It does not answer questions about whether a treatment is right for someone."
+      },
+      {
+        "h3": "Inquiries in English, Mandarin or Cantonese"
+      },
+      {
+        "p": "Many Chinese medicine clinics in Canada serve patients who prefer English, Mandarin or Cantonese. If that matters to your clinic, ask any vendor, including me, three plain questions before you decide:"
+      },
+      {
+        "ol": [
+          "Which languages can the assistant reply in, and does it match the language the patient writes in?",
+          "What happens when a patient writes in a language it does not handle well? It should pass the message to a member of staff who speaks that language, not guess.",
+          "Who reviews the translated replies for tone and accuracy before launch?"
+        ]
+      },
+      {
+        "p": "I will confirm on the free call what language support can realistically be set up for your clinic, and I won't promise a language I haven't tested with you."
+      },
+      {
+        "h3": "Digital intake forms that cut clipboard retyping"
+      },
+      {
+        "p": "New patients at a TCM clinic often fill in a long paper history: main concerns, medications, past treatments, lifestyle questions, and consent. With intake automation, the patient gets a digital intake form by email after booking. The answers land in your clinic's records or sheet, on their booking, with nothing retyped from a clipboard. Your team gets a short summary automatically once the form is submitted."
+      },
+      {
+        "p": "The practitioner still reads the history and decides what it means. The automation only moves the information so staff don't copy it by hand."
+      },
+      {
+        "h3": "Recall reminders for ongoing treatment plans"
+      },
+      {
+        "p": "Treatment plans often involve a series of visits, and patients can drift away between them. Recall automation can send a short, friendly reminder when a patient is due for their next session or follow-up, with a booking link, and stop as soon as they book or opt out. Your practitioners set the timing. The message should stay free of health details, for example \"It's time to book your next visit at [clinic name]\", and Canada's anti-spam law (CASL) has consent rules for commercial messages, so check your list and wording with your advisor."
+      },
+      {
+        "h3": "Admin automation"
+      },
+      {
+        "p": "Moving bookings, form answers and reminder lists between the tools your front desk already uses, so staff stop copying data by hand."
+      },
+      {
+        "h2": "What stays with practitioners and staff"
+      },
+      {
+        "ul": [
+          "Assessing the patient, including pulse and tongue observation and symptom history.",
+          "Choosing or adjusting treatment, acupuncture points or herbal formulas.",
+          "Answering questions about symptoms, medications or whether a treatment is suitable.",
+          "Anything urgent. If a message sounds urgent, the assistant gives a fixed safety message first, such as telling the person to call emergency services (911), and does not give medical advice.",
+          "Upset patients, billing disputes, exceptions, and anyone who asks for a person."
+        ]
+      },
+      {
+        "p": "An AI receptionist should take the repetitive work off the front desk so the team can focus on the patient in front of them. It should not replace clinical judgment."
+      },
+      {
+        "h2": "Phone calls: voice answering is separate"
+      },
+      {
+        "p": "\"AI receptionist\" can mean different things. Astra's booking assistant and missed-call text-back are text-based. Answering phone calls by voice is a separate service, scoped separately. I explain the difference in [medical answering service and after-hours calls](/blog/ai-phone-calls-medical-clinic-canada)."
+      },
+      {
+        "p": "The live demos on [/demo](/demo) use fake data and a fictional clinic. They show the chat booking assistant and the intake form with an AI summary only. They do not answer phone calls by voice and they do not show texting."
+      },
+      {
+        "h2": "Privacy: PIPEDA and Canadian privacy laws"
+      },
+      {
+        "p": "Patient health information is sensitive. Private-sector clinics in Canada are generally covered by PIPEDA or by applicable Canadian provincial health and privacy laws, depending on where they operate. No software is PIPEDA compliant on its own. It depends on consent, how your clinic uses it and what the vendor does with data."
+      },
+      {
+        "p": "With Astra, your clinic owns its data, and we never resell or reuse it. We agree with each clinic how information is handled and where it is stored before we start. Read [what to check about PIPEDA for AI front desk software](/blog/is-ai-front-desk-software-pipeda-compliant). This is general information, not legal advice."
+      },
+      {
+        "h2": "Cost and setup"
+      },
+      {
+        "p": "It is one one-time price for all four services, shared on your free call. Your clinic pays its own AI and software accounts directly, usually about $15 to $40 CAD a month, so there is no markup and no lock-in."
+      },
+      {
+        "p": "Setup follows the same steps as for any clinic: a free 15-minute call, a written system design, then go live in 7 days once we have your system access, forms and patient list. Live in 7 days. Results in 14. Or a full refund, and you keep everything we built. [Terms apply](/#guarantee)."
+      },
+      {
+        "h2": "See it for your clinic"
+      },
+      {
+        "p": "[Try the live demos](/demo) with fake data, or [book a free 15-minute assessment](/assessment). I'll look at where your front desk loses time and tell you plainly whether automation fits your clinic."
+      },
+      {
+        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
+      }
+    ],
+    "author": "Kairui Bi",
+    "primaryKeyword": "ai receptionist for chinese medicine clinics",
+    "faq": [
+      {
+        "q": "What is an AI receptionist for a Chinese medicine clinic?",
+        "a": "It is software that handles repetitive front-desk work for a TCM or acupuncture clinic: answering routine questions from the clinic's own FAQ, booking acupuncture sessions, consultations and follow-ups, sending confirmations, collecting intake forms and reminding patients about upcoming visits. Practitioners and staff handle anything clinical, urgent or unusual."
+      },
+      {
+        "q": "Can it book acupuncture sessions and herbal consultations?",
+        "a": "Yes. A booking assistant can check the calendar, offer open times for the visit type the patient chooses, book with the right practitioner and send a confirmation. Your clinic sets the appointment lengths and rules."
+      },
+      {
+        "q": "Can it reply to patients in Mandarin or Cantonese?",
+        "a": "Ask before you decide, and test it. Confirm which languages the assistant replies in, what happens with a language it does not handle well, and who reviews replies before launch. Messages it cannot handle confidently should go to a member of staff."
+      },
+      {
+        "q": "Does an AI receptionist replace the practitioner or front desk staff?",
+        "a": "No. It takes repetitive booking, forms and reminders off their plate. Assessment, treatment decisions, herbal formulas, urgent cases and upset patients stay with the practitioner and staff."
+      },
+      {
+        "q": "Is an AI receptionist for a TCM clinic PIPEDA compliant?",
+        "a": "No software is compliant on its own. Private-sector clinics in Canada are generally covered by PIPEDA or applicable Canadian provincial health and privacy laws. We agree how information is handled and where it is stored with each clinic before we start. This is general information, not legal advice."
       }
     ]
   },

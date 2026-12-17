@@ -3,7 +3,7 @@ import FadeContent from '../components/reactbits/FadeContent/FadeContent.jsx';
 // Home-page links into the money page and the blog cluster (internal links for readers and crawlers).
 const GUIDES = [
   ['/ai-front-desk-for-clinics', 'AI front desk for clinics in Canada', 'What it does, what stays with your team, and how it goes live.'],
-  ['/blog/ai-phone-calls-medical-clinic-canada', 'AI receptionist for medical clinics', 'What an AI receptionist can take over, and what should stay human.'],
+  ['/blog/ai-phone-calls-medical-clinic-canada', 'Medical answering service for clinics', 'What a medical answering service does with after-hours calls, and what stays with staff.'],
   ['/blog/how-our-ai-booking-assistant-works', 'How our AI booking assistant works', 'A builder\u2019s look inside the clinic booking assistant.'],
   ['/blog/is-ai-front-desk-software-pipeda-compliant', 'Is AI front desk software PIPEDA compliant?', 'What Canadian clinics should check before using AI at the front desk.'],
   ['/blog/best-ai-agency-medical-clinics-canada', 'Choosing an AI agency for a clinic', 'Ten questions to ask before you hire one.'],

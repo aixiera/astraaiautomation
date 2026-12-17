@@ -4,7 +4,7 @@ import BookButton from '../components/BookButton.jsx';
 import { POSTS } from '../content/posts.js';
 import useJsonLd from '../components/useJsonLd.js';
 import { jsonLdFor, postPath } from '../routeMeta.js';
-import { formatDate, readingMinutes, relatedPosts, slugify } from '../content/postUtils.js';
+import { formatDate, readingMinutes, relatedPosts, slugify, stripMd } from '../content/postUtils.js';
 import './blog.css';
 
 export default function BlogPost({ post }) {
@@ -30,7 +30,7 @@ export default function BlogPost({ post }) {
       <article className="mt-6">
         <header>
           <span className="tag tag--mint">{post.tag}</span>
-          <h1 className="mt-4 text-[1.85rem] font-bold leading-tight text-fg sm:text-4xl">{post.title}</h1>
+          <h1 className="mt-4 text-[1.85rem] font-bold leading-tight text-fg sm:text-4xl">{post.h1 || post.title}</h1>
           <div className="mt-5 flex items-center gap-3">
             <Picture name="kairui-avatar" widths={[160, 320]} width={320} height={320} sizes="48px" alt="Kairui" className="size-12 rounded-full border border-line object-cover" loading="eager" />
             <p className="text-sm text-muted">
@@ -43,13 +43,13 @@ export default function BlogPost({ post }) {
         {toc.length >= 3 && (
           <nav aria-label="Table of contents" className="post-toc mt-8">
             <p className="post-toc__title">In this post</p>
-            <ol>{toc.map(t => <li key={t}><a href={`#${slugify(t)}`}>{t}</a></li>)}</ol>
+            <ol>{toc.map(t => <li key={t}><a href={`#${slugify(t)}`}>{stripMd(t)}</a></li>)}</ol>
           </nav>
         )}
 
         <div className="post-prose mt-8">
           {post.body.map((b, i) => {
-            if (b.h2) return <h2 key={i} id={slugify(b.h2)}>{b.h2}</h2>;
+            if (b.h2) return <h2 key={i} id={slugify(b.h2)}><RichText text={b.h2} /></h2>;
             if (b.table) return (
               <div key={i} className="post-table" role="region" tabIndex={0} aria-label="Table">
                 <table>

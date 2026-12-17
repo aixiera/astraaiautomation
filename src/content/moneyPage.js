@@ -38,7 +38,8 @@ export const MONEY = {
     { p: 'It is one one-time price for all four services, shared on your free call. Your clinic pays its own AI and software accounts directly, usually about $15 to $40 CAD a month, so there is no markup and no lock-in. Your clinic owns its data, and we never resell or reuse it. No software is compliant on its own, so we agree with each clinic how information is handled and where it is stored before we start. Read [what to check about PIPEDA](/blog/is-ai-front-desk-software-pipeda-compliant). This is general information, not legal advice.' },
     { h2: 'Guides on the same topic' },
     { ul: [
-      '[AI receptionist for medical clinics in Canada: what it can take over](/blog/ai-phone-calls-medical-clinic-canada)',
+      '[Medical answering service and after-hours calls](/blog/ai-phone-calls-medical-clinic-canada)',
+      '[AI receptionist for Chinese medicine and acupuncture clinics in Canada](/blog/ai-receptionist-for-chinese-medicine-clinics-canada)',
       '[How our AI booking assistant works](/blog/how-our-ai-booking-assistant-works)',
       '[What changes for staff and patients with an AI front desk](/blog/ai-front-desk-staff-patients-soft-review)',
       '[AI patient recall for optometry clinics in Canada](/blog/ai-patient-recall-optometry-clinics-canada)',

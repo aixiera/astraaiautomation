@@ -67,6 +67,7 @@ export function articleJsonLd(post) {
     datePublished: post.date,
     dateModified: post.updated || post.date,
     inLanguage: 'en-CA',
+    areaServed: { '@type': 'Country', name: 'Canada' },
     ...(post.keywords?.length ? { keywords: post.keywords.join(', ') } : {}),
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     image: [BLOG_OG_IMAGE],

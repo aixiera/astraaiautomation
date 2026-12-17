@@ -18,7 +18,7 @@ Key facts:
 - [Blog](https://astraaiautomation.com/blog): guides on AI front desks and privacy for Canadian clinics.
 
 ## Guides
-- [AI receptionist for medical clinics in Canada: what it can take over](https://astraaiautomation.com/blog/ai-phone-calls-medical-clinic-canada)
+- [Medical answering service for clinics in Canada: after hours](https://astraaiautomation.com/blog/ai-phone-calls-medical-clinic-canada)
 - [How our AI booking assistant works](https://astraaiautomation.com/blog/how-our-ai-booking-assistant-works)
 - [AI front desk for a medical office: what changes for staff and patients](https://astraaiautomation.com/blog/ai-front-desk-staff-patients-soft-review)
 - [AI patient recall for optometry clinics in Canada](https://astraaiautomation.com/blog/ai-patient-recall-optometry-clinics-canada)
@@ -26,6 +26,7 @@ Key facts:
 - [How to get more patients for your clinic](https://astraaiautomation.com/blog/get-more-patients-medical-clinic-canada)
 - [How to integrate AI into a medical clinic](https://astraaiautomation.com/blog/integrate-ai-medical-clinic-bc)
 - [Is AI front desk software PIPEDA compliant? What to check](https://astraaiautomation.com/blog/is-ai-front-desk-software-pipeda-compliant)
+- [AI receptionist for Chinese medicine clinics in Canada](https://astraaiautomation.com/blog/ai-receptionist-for-chinese-medicine-clinics-canada)
 
 ## Optional
 - [Privacy policy](https://astraaiautomation.com/privacy)
