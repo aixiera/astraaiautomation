@@ -11,7 +11,7 @@ Key facts:
 - Area served: Canada. Astra builds automation only. It does not run ads or sell leads.
 
 ## Main pages
-- [AI front desk for clinics in Canada](https://astraaiautomation.com/ai-front-desk-for-clinics): what an AI front desk does, what stays with staff, how setup works, cost, privacy and FAQs.
+- [AI receptionist and front desk for clinics in Canada](https://astraaiautomation.com/ai-front-desk-for-clinics): what an AI front desk does, what stays with staff, how setup works, cost, privacy and FAQs.
 - [Home](https://astraaiautomation.com/): overview of the four automations and the guarantee.
 - [Live demos](https://astraaiautomation.com/demo): two live demos with fake data, a chat booking assistant and an intake form with an AI summary.
 - [Free 15-minute assessment](https://astraaiautomation.com/assessment): book a free call to see whether automation fits the clinic.

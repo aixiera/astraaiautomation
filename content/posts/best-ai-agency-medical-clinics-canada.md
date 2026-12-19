@@ -1,7 +1,7 @@
 ---
 title: "Best AI Agency for Medical Clinics in Canada? 10 Questions to Ask"
 slug: best-ai-agency-medical-clinics-canada
-description: "Choosing an AI agency for your Canadian clinic? Ten plain questions on privacy, scope, proof and guarantees, from a BC founder who answers them too."
+description: "Choosing an AI agency for your Canadian clinic? Ten plain questions on privacy, scope, proof and guarantees, from a Canadian founder who answers them too."
 date: 2026-12-10
 author: Kairui Bi
 keywords:
@@ -21,13 +21,13 @@ faq:
   - q: "What should a good AI agency refuse to do?"
     a: "Give medical advice, diagnose, or promise results it cannot measure. It should also refuse to take real patient data into a demo."
   - q: "Is Astra the best AI agency for clinics?"
-    a: "I can't honestly say that. I'm a small BC studio with working demos and a clear scope. Try them and compare against other options."
+    a: "I can't honestly say that. I'm a small Canadian studio with working demos and a clear scope. Try them and compare against other options."
 ---
 # Best AI Agency for Medical Clinics in Canada? 10 Questions to Ask
 
 **The short answer:** nobody can honestly crown "the best" AI agency for every Canadian clinic, and a ranked list will not know your phones, your software or your privacy needs. A better approach is to put the same ten questions to every agency you consider, me included, and compare the answers. Below are the questions, plus how I answer them.
 
-I'm Kairui Bi, founder of Astra AI Automation in British Columbia. We build AI front-desk automation for Canadian clinics, starting with optometry. We are a small studio and we have no client case studies to show yet, so I will not pretend otherwise. What I can show is working demos and a clear scope.
+I'm Kairui Bi, founder of Astra AI Automation in Canada. We build AI front-desk automation for Canadian clinics, starting with optometry. We are a small studio and we have no client case studies to show yet, so I will not pretend otherwise. What I can show is working demos and a clear scope.
 
 ## Why a "best AI agency" list won't answer this
 
@@ -49,7 +49,7 @@ Ask for the answer in writing, including every sub-processor (hosting, AI model 
 
 ### 4. Which law do you build around, and do you claim "compliance"?
 
-In BC, most private clinics are covered by the Personal Information Protection Act (PIPA). BC's privacy commissioner says plainly, in its guidance on AI scribes, not to take a vendor's word that it is compliant, because no Canadian accreditation program approves such claims. You can read the [OIPC BC guidance](https://www.oipc.bc.ca/documents/guidance-documents/3082). It is about AI scribes, but the caution applies to any vendor. So I do not call my work "PIPEDA compliant" or "PIPA compliant." I explain how it handles data, and you decide.
+In Canada, private clinics are covered by the federal privacy law PIPEDA or by a provincial privacy law, depending on the province. Canadian privacy regulators caution, in guidance on AI scribes, not to take a vendor's word that it is compliant, because no Canadian accreditation program approves such claims. You can read this [privacy regulator guidance on AI scribes](https://www.oipc.bc.ca/documents/guidance-documents/3082). It is about AI scribes, but the caution applies to any vendor. So I do not call my work "PIPEDA compliant" or compliant with a provincial privacy law. I explain how it handles data, and you decide.
 
 ### 5. What happens when the AI is wrong or unavailable?
 
@@ -86,9 +86,9 @@ A good agency tells you when it is the wrong choice. I'm a good fit for clinics 
 | Results | Baseline first, no guaranteed percentages | Big percentages before they see your clinic |
 | Guarantee | Clear conditions in writing | Vague promises |
 
-## The Canada and BC angle
+## The Canada angle
 
-- Ask whether the agency understands PIPA and the federal rules, and which one applies to your clinic. Public bodies (such as health authorities) come under different law.
+- Ask whether the agency understands PIPEDA or the provincial privacy law that applies, and which one covers your clinic. Public bodies (such as health authorities) come under different law.
 - Ask whether any client data leaves Canada, and why.
 - Professional bodies (for example your college) have their own expectations. The College of Physicians and Surgeons of BC publishes [Ethical Principles for Artificial Intelligence in Medicine](https://www.cpsbc.ca/files/pdf/CPSBC-PG-Artificial-Intelligence.pdf) for physicians. Check what applies to your profession.
 - For the broader plan, see [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).
@@ -109,7 +109,7 @@ Give medical advice, diagnose, or promise results it cannot measure. It should a
 
 ### Is Astra the best AI agency for clinics?
 
-I can't honestly say that. I'm a small BC studio with working demos and a clear scope. Try them and compare against other options.
+I can't honestly say that. I'm a small Canadian studio with working demos and a clear scope. Try them and compare against other options.
 
 ## Compare us with the checklist
 

@@ -1,7 +1,7 @@
 ---
 title: "AI Front Desk for a Medical Office: What Changes for Staff and Patients"
 slug: ai-front-desk-staff-patients-soft-review
-description: "A plain-English look at what an AI front desk changes for clinic staff and patients: the good, the awkward and the limits. Written by a BC builder."
+description: "A plain-English look at what an AI front desk changes for clinic staff and patients: the good, the awkward and the limits. Written by a Canadian builder."
 date: 2026-12-10
 author: Kairui Bi
 keywords:
@@ -27,7 +27,7 @@ faq:
 
 **The short answer:** a well-scoped AI front desk takes over repeat, rule-based tasks (booking, routine questions, reminders and first-pass intake) and gives people a cleaner starting point for the rest. Staff stop retyping and answering the same question. They gain a new job: checking what the assistant did. Patients get faster, simpler answers at odd hours, and a clear way to reach a person.
 
-I'm Kairui Bi, a BC founder building front-desk automation for Canadian clinics, starting with optometry. This post is a plain-English "soft review". The technical version is [how our AI booking assistant works](/blog/how-our-ai-booking-assistant-works). I have no clinic results to report yet, so everything below is design intent and common-sense reasoning, and I'll mark it that way.
+I'm Kairui Bi, a Canadian founder building front-desk automation for Canadian clinics, starting with optometry. This post is a plain-English "soft review". The technical version is [how our AI booking assistant works](/blog/how-our-ai-booking-assistant-works). I have no clinic results to report yet, so everything below is design intent and common-sense reasoning, and I'll mark it that way.
 
 ## A day at the front desk, before and after (design intent)
 
@@ -95,9 +95,9 @@ Keep the wording honest and short. For example: "You're chatting with the clinic
 
 In optometry, three jobs seem a natural fit: booking exams, answering routine questions (hours, direct billing, contact lens fittings), and recall for patients who are overdue for an exam. Recall is a place where automation could make a big difference, because nobody has time to do it manually. Each recall message needs consent and an opt-out. I plan to write a separate post on optometry recall.
 
-## Canada and BC angle
+## Canada angle
 
-- **Privacy and staff training.** BC private clinics generally fall under PIPA. Staff should know what the tool collects and how to handle a patient who declines to use it. See [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).
+- **Privacy and staff training.** Private clinics in Canada generally fall under PIPEDA or a provincial privacy law. Staff should know what the tool collects and how to handle a patient who declines to use it. See [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).
 - **Consent for messages.** Canada's anti-spam law (CASL) sets consent rules for commercial messages. Reminders for a booked visit are different from promotions. Check with an advisor.
 - **Language.** If your community is multilingual, ask what languages the assistant handles, and what happens in the others.
 

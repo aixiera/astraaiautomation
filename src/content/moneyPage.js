@@ -5,12 +5,12 @@
 export const MONEY_PATH = '/ai-front-desk-for-clinics';
 export const MONEY = {
   path: MONEY_PATH,
-  title: 'AI Front Desk for Clinics in Canada | Astra AI',
-  description: 'AI front desk for Canadian clinics: 24/7 booking, missed-call text-back, intake forms and recall. Live in 7 days. Results in 14. Or a full refund.',
-  h1: 'AI front desk for clinics in Canada',
+  title: 'AI Receptionist & Front Desk for Clinics in Canada | Astra',
+  description: 'AI receptionist and front desk for Canadian clinics: 24/7 booking, missed-call text-back, intake forms and recall. Live in 7 days. Results in 14.',
+  h1: 'AI receptionist and front desk for clinics in Canada',
   updated: '2026-12-14',
   keyword: 'ai receptionist for clinics',
-  answer: '**The short answer:** an AI front desk takes over the repetitive, rule-based work at a clinic\u2019s front desk: answering common questions, booking appointments, sending confirmations, collecting intake forms and following up. Your team stays in charge of clinical questions, urgent symptoms and anything unusual. Astra builds and sets this up for Canadian clinics, starting with optometry. Live in 7 days. Results in 14. Or a full refund.',
+  answer: '**The short answer:** an AI receptionist (also called an AI front desk) takes over the repetitive, rule-based work at a clinic\u2019s front desk: answering common questions, booking appointments 24/7, texting back missed calls, sending confirmations, collecting intake forms and running patient recall. Your team stays in charge of clinical questions, urgent symptoms and anything unusual. Astra builds and sets this up for Canadian clinics, starting with optometry. Live in 7 days. Results in 14. Or a full refund.',
   body: [
     { h2: 'What an AI front desk does' },
     { p: 'Astra\u2019s front-desk automation covers four jobs, plus voice answering as a separate option:' },
@@ -54,5 +54,6 @@ export const MONEY = {
     { q: 'Does it work with our booking software?', a: 'Usually, yes. We check your booking and records systems on the free call. If a direct connection is not possible, we use secure forms or booking links instead.' },
     { q: 'How fast is it live, and what is the guarantee?', a: 'Live in 7 days. Results in 14. Or a full refund. The results window starts at go-live, and the guarantee terms are at astraaiautomation.com/#guarantee.' },
     { q: 'Is an AI front desk PIPEDA compliant?', a: 'No software is compliant on its own. It depends on consent, how your clinic uses it and what the vendor does with data. We agree how information is handled and where it is stored with each clinic before we start.' },
+    { q: 'Is an AI front desk the same as an AI receptionist for clinics?', a: 'Most clinic owners use the two terms for the same front-desk work: answering routine patient questions, booking appointments around the clock, texting back missed calls, collecting intake forms and following up with overdue patients. At Astra, the core setup covers chat booking, missed-call text-back, intake forms, patient recall and admin workflows, while live voice phone answering is scoped as a separate option on the free assessment.' },
   ],
 };
