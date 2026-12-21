@@ -27,7 +27,7 @@ faq:
 
 **The short answer:** our clinic booking assistant is an n8n workflow. A chat widget on the website passes each message to an AI agent. The agent can only use a small set of tools: check the calendar, book, reschedule and cancel. Every booking triggers a confirmation email and a notice to the clinic team, and the conversation is logged to a spreadsheet. A second AI model is wired in as a fallback. The two live demos use fake data only.
 
-I'm Kairui Bi, the founder of Astra AI Automation in BC. This is a first-person review of what I built and why, with its limits. Nothing here is a claim about results at a clinic, because there are none yet. You can try both demos on [/demo](/demo).
+I'm Kairui Bi, the founder of Astra AI Automation in Canada. This is a first-person review of what I built and why, with its limits. Nothing here is a claim about results at a clinic, because there are none yet. You can try both demos on [/demo](/demo).
 
 ## The two demos at a glance
 
@@ -93,7 +93,7 @@ My design principles for any clinic build:
 4. **A person reviews.** Summaries and flags are for staff. They never replace staff judgment.
 5. **Logs exist and can be deleted.** A chat log is useful, and it is also personal information, so retention is a setting you control.
 
-BC private clinics generally fall under PIPA. BC's privacy commissioner's [AI scribe guidance](https://www.oipc.bc.ca/documents/guidance-documents/3082) is about scribes and not booking bots, but its advice to understand a vendor's data flows, cross-border handling and retention applies to any tool that touches patient information. For the planning view, read [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).
+Private clinics in Canada generally fall under PIPEDA or a provincial privacy law. A Canadian privacy regulator's [AI scribe guidance](https://www.oipc.bc.ca/documents/guidance-documents/3082) is about scribes and not booking bots, but its advice to understand a vendor's data flows, cross-border handling and retention applies to any tool that touches patient information. For the planning view, read [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).
 
 ## Limits
 

@@ -10,7 +10,6 @@ keywords:
   - "how to choose an ai agency"
   - "ai agency questions to ask"
   - "ai automation agency canada"
-  - "ai agency vancouver"
 primaryKeyword: "ai automation for clinics"
 cluster: "Choosing an AI agency"
 faq:

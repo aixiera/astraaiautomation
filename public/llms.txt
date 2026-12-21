@@ -27,6 +27,7 @@ Key facts:
 - [How to integrate AI into a medical clinic](https://astraaiautomation.com/blog/integrate-ai-medical-clinic-bc)
 - [Is AI front desk software PIPEDA compliant? What to check](https://astraaiautomation.com/blog/is-ai-front-desk-software-pipeda-compliant)
 - [AI receptionist for Chinese medicine clinics in Canada](https://astraaiautomation.com/blog/ai-receptionist-for-chinese-medicine-clinics-canada)
+- [AI receptionist for optometry clinics in Canada](https://astraaiautomation.com/blog/ai-receptionist-for-optometry-clinics-canada)
 
 ## Optional
 - [Privacy policy](https://astraaiautomation.com/privacy)

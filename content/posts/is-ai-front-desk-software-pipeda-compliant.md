@@ -30,7 +30,7 @@ faq:
 
 **The short answer:** no software is "PIPEDA compliant" by itself. The law applies to organizations and to how they collect, use, disclose and protect personal information, so a clinic that adds an AI tool stays responsible for what happens to patient information. A badge on a vendor's website is not an answer. A written description of what the tool collects, where the data goes, who can see it and how long it is kept is.
 
-I'm Kairui Bi, founder of Astra AI Automation in BC. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer or a privacy officer. This is plain-language orientation, not legal advice, so confirm your own situation with your regulator's guidance or an advisor.
+I'm Kairui Bi, founder of Astra AI Automation in Canada. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer or a privacy officer. This is plain-language orientation, not legal advice, so confirm your own situation with your regulator's guidance or an advisor.
 
 ## First, which law applies to your clinic?
 
@@ -42,7 +42,7 @@ Canada has several overlapping privacy laws. The Office of the Privacy Commissio
 - Information that crosses provincial or national borders in the course of commercial activity can still be subject to PIPEDA.
 - Public bodies, such as health authorities, come under different laws again.
 
-So the honest first answer to "is it PIPEDA compliant?" is "which law are we talking about, and who is the accountable organization?" For BC clinics specifically, I go through PIPA in [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).
+So the honest first answer to "is it PIPEDA compliant?" is "which law are we talking about, and who is the accountable organization?" For clinics covered by a provincial privacy law, I go through one provincial example, PIPA, in [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).
 
 ## Use the 10 principles as a checklist
 

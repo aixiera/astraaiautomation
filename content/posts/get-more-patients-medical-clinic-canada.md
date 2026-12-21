@@ -29,7 +29,7 @@ faq:
 
 **The short answer:** before you spend more on ads or social posts, check how many of the people who already contact your clinic actually end up booked. In the clinic workflows I design for, the cheapest new patients are usually the ones already knocking: a phone call that went to voicemail, a website form nobody answered until the next afternoon, a patient who asked about an appointment and never heard back. Fix that leak first, then widen the funnel.
 
-I'm Kairui Bi, founder of Astra AI Automation in British Columbia. I build booking, intake and follow-up automation for Canadian clinics, starting with optometry. So I look at this problem from the "what happens after someone reaches out" side. I'm not a marketing agency. I don't run ads or sell leads, and I'll say where an agency or your own team does better than I do. My lane is making sure the patients you already attract don't slip away.
+I'm Kairui Bi, founder of Astra AI Automation in Canada. I build booking, intake and follow-up automation for Canadian clinics, starting with optometry. So I look at this problem from the "what happens after someone reaches out" side. I'm not a marketing agency. I don't run ads or sell leads, and I'll say where an agency or your own team does better than I do. My lane is making sure the patients you already attract don't slip away.
 
 ## Step 1: Measure the funnel you already have
 
@@ -84,9 +84,9 @@ If volume is high, an automated assistant can book straight into the calendar in
 
 A booked slot that is not used is a lost patient visit. Simple reminders help, and your own no-show rate is the number to track. I do not quote an industry percentage here because published figures vary by specialty and study, and your clinic is the one that matters. A reminder with an easy way to confirm or reschedule is the usual fix. For regular recalls (for example, annual eye exams in optometry), keep a list of who is due and contact them on a schedule. For optometry, recall (the postcards, texts or emails that bring overdue patients in for an exam) is often the cheapest source of booked visits, because those patients already know you. Every recall message needs a consent basis and an easy opt-out; see the CASL note below.
 
-## The Canada and BC angle
+## The Canada angle
 
-- **Privacy:** if you collect patient information through a form or chat, keep it to what the booking needs. In BC, most private clinics are covered by the Personal Information Protection Act (PIPA), and the federal PIPEDA applies in some cases. Read the [PIPEDA fair information principles](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/) as a plain checklist, and see [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).
+- **Privacy:** if you collect patient information through a form or chat, keep it to what the booking needs. In Canada, private clinics are generally covered by the federal PIPEDA or by a provincial privacy law, depending on the province. Read the [PIPEDA fair information principles](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/) as a plain checklist, and see [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).
 - **Marketing messages:** Canada's anti-spam law, [CASL](https://fightspam.gc.ca/eic/site/030.nsf/eng/home), sets consent rules for commercial electronic messages. A reminder for a booked visit is different from a promotion. I am not a lawyer, so check with your advisor.
 - **Professional rules:** your regulatory college has advertising rules. Check them before you publish claims or testimonials.
 

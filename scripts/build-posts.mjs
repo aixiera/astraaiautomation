@@ -130,6 +130,8 @@ function toPost(file) {
   if (data.primaryKeyword) post.primaryKeyword = String(data.primaryKeyword);
   if (data.updated) post.updated = String(data.updated);
   if (data.h1) post.h1 = String(data.h1); // optional page heading when it differs from the title tag
+  if (data.titleTag) post.titleTag = String(data.titleTag); // optional exact <title> when the default would add " - Astra AI"
+  if (data.breadcrumb) post.breadcrumb = String(data.breadcrumb); // optional BreadcrumbList name for the post
   if (faq.length) post.faq = faq;
   return post;
 }

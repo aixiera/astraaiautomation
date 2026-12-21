@@ -30,7 +30,7 @@ faq:
 
 **The short answer:** recall is the quiet engine of an optometry practice. The patients on your overdue list already know you, already have a file, and are usually one clear message away from booking. Software can find who is due, send a short text with a booking link, stop when the patient books and hand every reply to your team. The hard parts are not technical. They are choosing the right interval, having a valid consent basis, and keeping the message free of health details.
 
-I'm Kairui Bi, founder of Astra AI Automation in BC. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer, so treat the consent and privacy points below as orientation and confirm them with your own advisor.
+I'm Kairui Bi, founder of Astra AI Automation in Canada. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer, so treat the consent and privacy points below as orientation and confirm them with your own advisor.
 
 ## What recall is, and what it is not
 
@@ -109,6 +109,8 @@ If the opt-out count climbs, the wording or the list is wrong. Fix that before y
 Software is good at the repetitive parts: finding the due list, sending the message on schedule, stopping at the right moment and logging what happened. A chat assistant can also answer routine replies such as hours or location and offer booking times, which I describe in [how our AI booking assistant works](/blog/how-our-ai-booking-assistant-works). People should handle clinical questions, complaints and anything unusual. I cover that split in [what changes for front-desk staff and patients](/blog/ai-front-desk-staff-patients-soft-review).
 
 Be clear about scope when you compare vendors. Text and email recall is one thing. An automated voice call that rings patients is a separate service with its own consent and recording questions. I explain the difference in [what AI can take over on the phones](/blog/ai-phone-calls-medical-clinic-canada).
+
+Recall is one part of the front desk. For booking, missed-call text-back and intake, see our [AI receptionist for optometry clinics](/blog/ai-receptionist-for-optometry-clinics-canada).
 
 One honest note about my own demos: the live demos on [/demo](/demo) show a chat booking assistant and an intake form, with fake data. They do not run a recall campaign, and I have no recall results to publish. The recall flow on this site is a description of how I would set it up with a clinic.
 

@@ -47,7 +47,7 @@ export const postPath = slug => `/blog/${slug}`;
 // "<post title> - Astra AI" when that fits in 60 characters, otherwise the post title alone.
 const postTitle = t => (`${t} - Astra AI`.length <= 60 ? `${t} - Astra AI` : t);
 for (const p of POSTS) {
-  TITLES[postPath(p.slug)] = postTitle(p.title);
+  TITLES[postPath(p.slug)] = p.titleTag || postTitle(p.title);
   DESCRIPTIONS[postPath(p.slug)] = p.description;
   INDEXED.add(postPath(p.slug));
 }
@@ -126,7 +126,7 @@ export function jsonLdFor(path) {
   if (post) {
     return [
       articleJsonLd(post),
-      breadcrumbJsonLd([['Home', '/'], ['Blog', '/blog'], [post.title, postPath(post.slug)]]),
+      breadcrumbJsonLd([['Home', '/'], ['Blog', '/blog'], [post.breadcrumb || post.title, postPath(post.slug)]]),
       ...(post.faq?.length ? [faqJsonLd(post)] : []),
     ];
   }

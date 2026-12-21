@@ -40,6 +40,7 @@ export const MONEY = {
     { ul: [
       '[Medical answering service and after-hours calls](/blog/ai-phone-calls-medical-clinic-canada)',
       '[AI receptionist for Chinese medicine and acupuncture clinics in Canada](/blog/ai-receptionist-for-chinese-medicine-clinics-canada)',
+      '[AI receptionist for optometry clinics in Canada](/blog/ai-receptionist-for-optometry-clinics-canada)',
       '[How our AI booking assistant works](/blog/how-our-ai-booking-assistant-works)',
       '[What changes for staff and patients with an AI front desk](/blog/ai-front-desk-staff-patients-soft-review)',
       '[AI patient recall for optometry clinics in Canada](/blog/ai-patient-recall-optometry-clinics-canada)',

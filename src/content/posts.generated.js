@@ -225,7 +225,7 @@ export const MD_POSTS = [
         "p": "**The short answer:** recall is the quiet engine of an optometry practice. The patients on your overdue list already know you, already have a file, and are usually one clear message away from booking. Software can find who is due, send a short text with a booking link, stop when the patient books and hand every reply to your team. The hard parts are not technical. They are choosing the right interval, having a valid consent basis, and keeping the message free of health details."
       },
       {
-        "p": "I'm Kairui Bi, founder of Astra AI Automation in BC. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer, so treat the consent and privacy points below as orientation and confirm them with your own advisor."
+        "p": "I'm Kairui Bi, founder of Astra AI Automation in Canada. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer, so treat the consent and privacy points below as orientation and confirm them with your own advisor."
       },
       {
         "h2": "What recall is, and what it is not"
@@ -363,6 +363,9 @@ export const MD_POSTS = [
       },
       {
         "p": "Be clear about scope when you compare vendors. Text and email recall is one thing. An automated voice call that rings patients is a separate service with its own consent and recording questions. I explain the difference in [what AI can take over on the phones](/blog/ai-phone-calls-medical-clinic-canada)."
+      },
+      {
+        "p": "Recall is one part of the front desk. For booking, missed-call text-back and intake, see our [AI receptionist for optometry clinics](/blog/ai-receptionist-for-optometry-clinics-canada)."
       },
       {
         "p": "One honest note about my own demos: the live demos on [/demo](/demo) show a chat booking assistant and an intake form, with fake data. They do not run a recall campaign, and I have no recall results to publish. The recall flow on this site is a description of how I would set it up with a clinic."
@@ -785,6 +788,103 @@ export const MD_POSTS = [
     ]
   },
   {
+    "slug": "ai-receptionist-for-optometry-clinics-canada",
+    "title": "AI Receptionist for Optometry Clinics in Canada",
+    "description": "AI receptionist for optometry clinics in Canada: 24/7 eye exam booking, missed-call text-back, intake forms and annual recall, while eye care stays human.",
+    "date": "2026-12-21",
+    "tag": "AI front desk and phone coverage",
+    "keywords": [
+      "ai receptionist for optometry clinics",
+      "ai receptionist for optometry",
+      "optometry clinic receptionist",
+      "optometry clinic booking automation"
+    ],
+    "body": [
+      {
+        "p": "**The short answer:** An AI receptionist for an optometry clinic handles repetitive front-desk work around the clock. It answers routine clinic questions, books comprehensive eye exams and contact lens fittings, texts back missed calls when staff are busy with patients in the dispensary, sends digital intake forms before an appointment, and reminds patients when their next eye exam is due. It does not give medical or optometric advice. Urgent eye symptoms, prescription questions, and clinical triage stay with your optometrists and trained staff. Astra AI Automation builds and sets up these systems for optometry clinics across Canada."
+      },
+      {
+        "p": "I'm Kairui Bi, founder of Astra AI Automation. Optometry clinics are where we focus first because a small optometry front desk juggles three jobs at once: answering phones, checking patients in and out, and helping people choose frames or pick up contact lenses. When two patients stand at the counter and the phone rings, something has to wait—and missed calls often mean patients book elsewhere."
+      },
+      {
+        "h2": "What an AI receptionist handles for an optometry clinic"
+      },
+      {
+        "p": "An AI receptionist works alongside your existing front-desk team to take the predictable, high-volume tasks off their plate:"
+      },
+      {
+        "ul": [
+          "**24/7 eye exam and fitting bookings:** Answers common questions from your clinic's own FAQ—hours, location, parking, exam types, and what to bring—and books appointments even after closing or on weekends.",
+          "**Missed-call text-back:** When your team is helping someone at the optical counter and cannot pick up, the system sends a quick text so the caller can book or leave their question instead of hanging up.",
+          "**Pre-visit intake forms:** Sends new and returning patients a mobile-friendly intake form ahead of their visit, cutting down on clipboard paperwork and manual retyping at check-in.",
+          "**Annual and recall reminders:** Follows up with patients who are due for their next eye exam or contact lens check, working hand in hand with our [AI patient recall for optometry clinics in Canada](/blog/ai-patient-recall-optometry-clinics-canada).",
+          "**Routine pickup and hours questions:** Handles repeat questions about clinic hours, whether a patient needs a referral, or how to reschedule without pulling staff away from in-clinic care."
+        ]
+      },
+      {
+        "p": "For a broader look at how all front-desk workflows fit together across Canadian clinics, see our [AI receptionist and front desk for clinics in Canada](/ai-front-desk-for-clinics) page, or compare options in our guide to [medical answering service and after-hours calls](/blog/ai-phone-calls-medical-clinic-canada)."
+      },
+      {
+        "h2": "What always stays with your optometrist and staff"
+      },
+      {
+        "p": "A safe clinic setup draws a firm line between front-desk logistics and eye care. Your AI receptionist is configured to escalate—never improvise—whenever a patient asks about:"
+      },
+      {
+        "ul": [
+          "**Urgent eye symptoms:** Sudden vision loss, new flashes or floaters, eye pain, chemical exposure, or trauma are immediately directed to urgent clinical care or your clinic's emergency instructions.",
+          "**Clinical and prescription questions:** Contact lens prescription changes, lens power questions, eye drop usage, or post-dilation concerns go straight to your optometrist or clinical staff.",
+          "**Complex insurance and billing:** Direct-billing exceptions, coordination of benefits, or custom optical orders stay with your front desk."
+        ]
+      },
+      {
+        "h2": "Privacy and Canadian compliance (PIPEDA and CASL)"
+      },
+      {
+        "p": "Canadian optometry clinics handle personal health information every day, so privacy has to be built into the workflow from day one. An AI front desk should collect only the minimum details needed to book or route an appointment, avoid storing unnecessary clinical notes in chat logs, and follow federal PIPEDA rules or the provincial health privacy law that applies in your province. For SMS reminders and missed-call text-backs, messaging should respect Canada's Anti-Spam Legislation (CASL) with clear opt-out options."
+      },
+      {
+        "p": "You can read our full breakdown in [PIPEDA compliance for AI front-desk software](/blog/is-ai-front-desk-software-pipeda-compliant)."
+      },
+      {
+        "h2": "How setup works without disrupting your clinic"
+      },
+      {
+        "p": "You do not need to replace your optometry software or retrain your entire team from scratch. We map your clinic's real FAQ, appointment types, escalation rules, and booking calendar, then build and test the assistant before it ever speaks to a patient. Most clinics go live in 7 days, and you can test how a clinic booking and intake flow feels right now on our [interactive demo page](/demo). Pricing is tailored to your clinic's setup and shared on a free 15-minute call."
+      },
+      {
+        "p": "If you want to see whether an AI receptionist fits your optometry clinic, [book a free 15-minute consultation](/assessment)."
+      }
+    ],
+    "author": "Kairui Bi",
+    "primaryKeyword": "ai receptionist for optometry clinics",
+    "h1": "AI receptionist for optometry clinics in Canada",
+    "titleTag": "AI Receptionist for Optometry Clinics in Canada",
+    "breadcrumb": "AI receptionist for optometry clinics in Canada",
+    "faq": [
+      {
+        "q": "Can an AI receptionist book different optometry appointment types?",
+        "a": "Yes. It can be configured around your clinic's actual appointment categories—such as comprehensive eye exams, contact lens fittings, pediatric exams, or follow-ups—and direct each patient to the right slot length and booking rules."
+      },
+      {
+        "q": "What happens if a patient calls with an eye emergency?",
+        "a": "The assistant does not triage or give medical advice. If a patient mentions urgent symptoms like sudden vision changes, flashes, floaters, eye injury, or severe pain, it immediately gives your clinic's urgent-care instructions and routes them to a human or emergency care."
+      },
+      {
+        "q": "Does an AI receptionist replace my optometry front-desk staff?",
+        "a": "No. It handles repetitive phone, booking, intake, and reminder tasks so your staff can focus on patients in the clinic, optical sales, insurance billing, and complex care coordination."
+      },
+      {
+        "q": "Is an AI receptionist compliant with Canadian privacy laws for optometry clinics?",
+        "a": "It can be set up to align with PIPEDA and applicable provincial health privacy laws by limiting data collection to scheduling details, keeping clinical discussions with your team, and following CASL consent and opt-out rules for text reminders."
+      },
+      {
+        "q": "How long does it take to launch an AI receptionist for an optometry clinic?",
+        "a": "Most optometry clinics go live in 7 days once we confirm your FAQ, appointment rules, and escalation boundaries."
+      }
+    ]
+  },
+  {
     "slug": "best-ai-agency-medical-clinics-canada",
     "title": "Best AI Agency for Medical Clinics in Canada? 10 Questions to Ask",
     "description": "Choosing an AI agency for your Canadian clinic? Ten plain questions on privacy, scope, proof and guarantees, from a Canadian founder who answers them too.",
@@ -795,8 +895,7 @@ export const MD_POSTS = [
       "ai automation for clinics",
       "how to choose an ai agency",
       "ai agency questions to ask",
-      "ai automation agency canada",
-      "ai agency vancouver"
+      "ai automation agency canada"
     ],
     "body": [
       {
@@ -981,7 +1080,7 @@ export const MD_POSTS = [
         "p": "**The short answer:** before you spend more on ads or social posts, check how many of the people who already contact your clinic actually end up booked. In the clinic workflows I design for, the cheapest new patients are usually the ones already knocking: a phone call that went to voicemail, a website form nobody answered until the next afternoon, a patient who asked about an appointment and never heard back. Fix that leak first, then widen the funnel."
       },
       {
-        "p": "I'm Kairui Bi, founder of Astra AI Automation in British Columbia. I build booking, intake and follow-up automation for Canadian clinics, starting with optometry. So I look at this problem from the \"what happens after someone reaches out\" side. I'm not a marketing agency. I don't run ads or sell leads, and I'll say where an agency or your own team does better than I do. My lane is making sure the patients you already attract don't slip away."
+        "p": "I'm Kairui Bi, founder of Astra AI Automation in Canada. I build booking, intake and follow-up automation for Canadian clinics, starting with optometry. So I look at this problem from the \"what happens after someone reaches out\" side. I'm not a marketing agency. I don't run ads or sell leads, and I'll say where an agency or your own team does better than I do. My lane is making sure the patients you already attract don't slip away."
       },
       {
         "h2": "Step 1: Measure the funnel you already have"
@@ -1067,11 +1166,11 @@ export const MD_POSTS = [
         "p": "A booked slot that is not used is a lost patient visit. Simple reminders help, and your own no-show rate is the number to track. I do not quote an industry percentage here because published figures vary by specialty and study, and your clinic is the one that matters. A reminder with an easy way to confirm or reschedule is the usual fix. For regular recalls (for example, annual eye exams in optometry), keep a list of who is due and contact them on a schedule. For optometry, recall (the postcards, texts or emails that bring overdue patients in for an exam) is often the cheapest source of booked visits, because those patients already know you. Every recall message needs a consent basis and an easy opt-out; see the CASL note below."
       },
       {
-        "h2": "The Canada and BC angle"
+        "h2": "The Canada angle"
       },
       {
         "ul": [
-          "**Privacy:** if you collect patient information through a form or chat, keep it to what the booking needs. In BC, most private clinics are covered by the Personal Information Protection Act (PIPA), and the federal PIPEDA applies in some cases. Read the [PIPEDA fair information principles](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/) as a plain checklist, and see [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).",
+          "**Privacy:** if you collect patient information through a form or chat, keep it to what the booking needs. In Canada, private clinics are generally covered by the federal PIPEDA or by a provincial privacy law, depending on the province. Read the [PIPEDA fair information principles](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/) as a plain checklist, and see [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).",
           "**Marketing messages:** Canada's anti-spam law, [CASL](https://fightspam.gc.ca/eic/site/030.nsf/eng/home), sets consent rules for commercial electronic messages. A reminder for a booked visit is different from a promotion. I am not a lawyer, so check with your advisor.",
           "**Professional rules:** your regulatory college has advertising rules. Check them before you publish claims or testimonials."
         ]
@@ -1137,7 +1236,7 @@ export const MD_POSTS = [
         "p": "**The short answer:** our clinic booking assistant is an n8n workflow. A chat widget on the website passes each message to an AI agent. The agent can only use a small set of tools: check the calendar, book, reschedule and cancel. Every booking triggers a confirmation email and a notice to the clinic team, and the conversation is logged to a spreadsheet. A second AI model is wired in as a fallback. The two live demos use fake data only."
       },
       {
-        "p": "I'm Kairui Bi, the founder of Astra AI Automation in BC. This is a first-person review of what I built and why, with its limits. Nothing here is a claim about results at a clinic, because there are none yet. You can try both demos on [/demo](/demo)."
+        "p": "I'm Kairui Bi, the founder of Astra AI Automation in Canada. This is a first-person review of what I built and why, with its limits. Nothing here is a claim about results at a clinic, because there are none yet. You can try both demos on [/demo](/demo)."
       },
       {
         "h2": "The two demos at a glance"
@@ -1254,7 +1353,7 @@ export const MD_POSTS = [
         ]
       },
       {
-        "p": "BC private clinics generally fall under PIPA. BC's privacy commissioner's [AI scribe guidance](https://www.oipc.bc.ca/documents/guidance-documents/3082) is about scribes and not booking bots, but its advice to understand a vendor's data flows, cross-border handling and retention applies to any tool that touches patient information. For the planning view, read [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc)."
+        "p": "Private clinics in Canada generally fall under PIPEDA or a provincial privacy law. A Canadian privacy regulator's [AI scribe guidance](https://www.oipc.bc.ca/documents/guidance-documents/3082) is about scribes and not booking bots, but its advice to understand a vendor's data flows, cross-border handling and retention applies to any tool that touches patient information. For the planning view, read [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc)."
       },
       {
         "h2": "Limits"
@@ -1514,7 +1613,7 @@ export const MD_POSTS = [
         "p": "**The short answer:** no software is \"PIPEDA compliant\" by itself. The law applies to organizations and to how they collect, use, disclose and protect personal information, so a clinic that adds an AI tool stays responsible for what happens to patient information. A badge on a vendor's website is not an answer. A written description of what the tool collects, where the data goes, who can see it and how long it is kept is."
       },
       {
-        "p": "I'm Kairui Bi, founder of Astra AI Automation in BC. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer or a privacy officer. This is plain-language orientation, not legal advice, so confirm your own situation with your regulator's guidance or an advisor."
+        "p": "I'm Kairui Bi, founder of Astra AI Automation in Canada. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer or a privacy officer. This is plain-language orientation, not legal advice, so confirm your own situation with your regulator's guidance or an advisor."
       },
       {
         "h2": "First, which law applies to your clinic?"
@@ -1532,7 +1631,7 @@ export const MD_POSTS = [
         ]
       },
       {
-        "p": "So the honest first answer to \"is it PIPEDA compliant?\" is \"which law are we talking about, and who is the accountable organization?\" For BC clinics specifically, I go through PIPA in [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc)."
+        "p": "So the honest first answer to \"is it PIPEDA compliant?\" is \"which law are we talking about, and who is the accountable organization?\" For clinics covered by a provincial privacy law, I go through one provincial example, PIPA, in [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc)."
       },
       {
         "h2": "Use the 10 principles as a checklist"
