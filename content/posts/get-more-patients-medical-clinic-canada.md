@@ -3,6 +3,7 @@ title: "How to Get More Patients for Your Clinic: Stop Losing the Ones You Alrea
 slug: get-more-patients-medical-clinic-canada
 description: "Fix the leaks first: how a Canadian clinic can get more patients from the demand it already has, from Google profile to follow-up speed."
 date: 2026-12-10
+updated: 2026-12-21
 author: Kairui Bi
 keywords:
   - "how to get more patients for my medical clinic"

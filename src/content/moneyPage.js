@@ -8,7 +8,7 @@ export const MONEY = {
   title: 'AI Receptionist & Front Desk for Clinics in Canada | Astra',
   description: 'AI receptionist and front desk for Canadian clinics: 24/7 booking, missed-call text-back, intake forms and recall. Live in 7 days. Results in 14.',
   h1: 'AI receptionist and front desk for clinics in Canada',
-  updated: '2026-12-14',
+  updated: '2026-12-26',
   keyword: 'ai receptionist for clinics',
   answer: '**The short answer:** an AI receptionist (also called an AI front desk) takes over the repetitive, rule-based work at a clinic\u2019s front desk: answering common questions, booking appointments 24/7, texting back missed calls, sending confirmations, collecting intake forms and running patient recall. Your team stays in charge of clinical questions, urgent symptoms and anything unusual. Astra builds and sets this up for Canadian clinics, starting with optometry. Live in 7 days. Results in 14. Or a full refund.',
   body: [
@@ -34,10 +34,12 @@ export const MONEY = {
     ] },
     { h2: 'Who it is for' },
     { p: 'Canadian clinics with a small front desk that is busy with phones, forms and reminders. We start with optometry, and we are honest on the call about whether another type of clinic is a fit. Astra builds automation only. We do not run ads or sell leads.' },
+    { p: 'For specialty workflows, see our guides to an [AI receptionist for optometry clinics in Canada](/blog/ai-receptionist-for-optometry-clinics-canada), an [AI receptionist for Chinese medicine clinics in Canada](/blog/ai-receptionist-for-chinese-medicine-clinics-canada), and an [AI receptionist for doctors and family clinics in Canada](/blog/ai-receptionist-for-doctors-family-clinics-canada).' },
     { h2: 'Cost, data and privacy' },
     { p: 'It is one one-time price for all four services, shared on your free call. Your clinic pays its own AI and software accounts directly, usually about $15 to $40 CAD a month, so there is no markup and no lock-in. Your clinic owns its data, and we never resell or reuse it. No software is compliant on its own, so we agree with each clinic how information is handled and where it is stored before we start. Read [what to check about PIPEDA](/blog/is-ai-front-desk-software-pipeda-compliant). This is general information, not legal advice.' },
     { h2: 'Guides on the same topic' },
     { ul: [
+      '[How to choose an AI receptionist for a medical clinic in Canada](/blog/how-to-choose-ai-receptionist-medical-clinic-canada)',
       '[Medical answering service and after-hours calls](/blog/ai-phone-calls-medical-clinic-canada)',
       '[AI receptionist for Chinese medicine and acupuncture clinics in Canada](/blog/ai-receptionist-for-chinese-medicine-clinics-canada)',
       '[AI receptionist for optometry clinics in Canada](/blog/ai-receptionist-for-optometry-clinics-canada)',

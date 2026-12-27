@@ -3,6 +3,7 @@ title: "Is AI Front Desk Software PIPEDA Compliant? What to Check"
 slug: is-ai-front-desk-software-pipeda-compliant
 description: "No software is PIPEDA compliant on its own. What Canadian clinics should check before using AI at the front desk: law, consent, vendors, data location. Not legal advice."
 date: 2026-12-10
+updated: 2026-12-21
 author: Kairui Bi
 keywords:
   - "is ai front desk software pipeda compliant"

@@ -93,7 +93,7 @@ for (const r of routes) {
 }
 
 const urls = [
-  ['/', '2026-12-07'], ['/assessment', '2026-12-07'], ['/demo', '2026-12-09'], ['/blog', POSTS[0]?.updated || POSTS[0]?.date || '2026-12-09'], [MONEY_PATH, MONEY.updated],
+  ['/', '2026-12-07'], ['/assessment', '2026-12-07'], ['/demo', '2026-12-09'], ['/blog', POSTS.map(p => p.updated || p.date).sort().at(-1) || '2026-12-09'], [MONEY_PATH, MONEY.updated],
   ...POSTS.map(p => [postPath(p.slug), p.updated || p.date]),
   ['/privacy', '2026-12-07'], ['/terms', '2026-12-07'],
 ];

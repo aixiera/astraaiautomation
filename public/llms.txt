@@ -28,6 +28,8 @@ Key facts:
 - [Is AI front desk software PIPEDA compliant? What to check](https://astraaiautomation.com/blog/is-ai-front-desk-software-pipeda-compliant)
 - [AI receptionist for Chinese medicine clinics in Canada](https://astraaiautomation.com/blog/ai-receptionist-for-chinese-medicine-clinics-canada)
 - [AI receptionist for optometry clinics in Canada](https://astraaiautomation.com/blog/ai-receptionist-for-optometry-clinics-canada)
+- [How to choose an AI receptionist for a medical clinic in Canada](https://astraaiautomation.com/blog/how-to-choose-ai-receptionist-medical-clinic-canada): a checklist for comparing privacy, clinical escalation, booking and intake, human handoff, and setup terms.
+- [AI receptionist for doctors and family clinics in Canada](https://astraaiautomation.com/blog/ai-receptionist-for-doctors-family-clinics-canada): routine booking, intake, and recall for family practices, and what stays with doctors and medical office assistants.
 
 ## Optional
 - [Privacy policy](https://astraaiautomation.com/privacy)

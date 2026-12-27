@@ -3,6 +3,7 @@ title: "Best AI Agency for Medical Clinics in Canada? 10 Questions to Ask"
 slug: best-ai-agency-medical-clinics-canada
 description: "Choosing an AI agency for your Canadian clinic? Ten plain questions on privacy, scope, proof and guarantees, from a Canadian founder who answers them too."
 date: 2026-12-10
+updated: 2026-12-21
 author: Kairui Bi
 keywords:
   - "best ai agency for medical clinics in canada"

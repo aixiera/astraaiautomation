@@ -3,6 +3,7 @@ title: "AI Patient Recall for Optometry Clinics in Canada"
 slug: ai-patient-recall-optometry-clinics-canada
 description: "How an optometry clinic in Canada can bring overdue patients back with text recall: who is due, what CASL consent needs, and what to track. Not legal advice."
 date: 2026-12-10
+updated: 2026-12-21
 author: Kairui Bi
 keywords:
   - "optometry patient recall"

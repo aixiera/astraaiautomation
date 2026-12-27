@@ -4,7 +4,7 @@ slug: ai-phone-calls-medical-clinic-canada
 h1: "Medical answering service for Canadian clinics: what to do with after-hours calls"
 description: "How a medical answering service handles after-hours calls for Canadian clinics, compared with missed-call text-back, and what stays with staff."
 date: 2026-12-10
-updated: 2026-12-17
+updated: 2026-12-26
 author: Kairui Bi
 keywords:
   - "ai receptionist for medical clinic"
@@ -68,7 +68,7 @@ When a call goes unanswered, the caller gets a short text with a booking link. T
 
 ### After-hours and busy-hour booking
 
-A patient who contacts you at 9 p.m. usually wants one thing: a time. A booking assistant can check the calendar, offer slots, book, and send a confirmation, with no one at the desk. That is what Demo 1 does for a fictional clinic.
+A patient who contacts you at 9 p.m. usually wants one thing: a time. A booking assistant can check the calendar, offer slots, book, and send a confirmation, with no one at the desk. That is what Demo 1 does for a fictional clinic. If you run a family doctor's office, see how an [AI receptionist for doctors and family clinics in Canada](/blog/ai-receptionist-for-doctors-family-clinics-canada) fits that front desk.
 
 ### Missed-call text-back
 
@@ -116,6 +116,8 @@ Prices vary a lot, so I won't quote any. Ask each provider for the real monthly 
 2. Call it with a clinical question. Does it refuse to answer?
 3. Ask it to reschedule and cancel. Does the calendar change?
 4. Ask where the data goes. Is the answer written down?
+
+For a full checklist, read [how to choose an AI receptionist for a medical clinic in Canada](/blog/how-to-choose-ai-receptionist-medical-clinic-canada).
 
 I wrote more about what changes for your people in [what changes for front-desk staff and patients](/blog/ai-front-desk-staff-patients-soft-review), and how my assistant is built in [how our AI booking assistant works](/blog/how-our-ai-booking-assistant-works).
 

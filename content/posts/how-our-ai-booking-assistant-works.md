@@ -1,17 +1,21 @@
 ---
-title: "How Our AI Chatbot for Clinics Works: A Technical Review"
+title: "Automated Booking Assistant for Clinics: How Our AI Booking Assistant Works"
+titleTag: "Automated Booking Assistant for Clinics: Technical Review"
+h1: "Automated Booking Assistant for Clinics: How Our AI Booking Assistant Works"
+breadcrumb: "Automated Booking Assistant for Clinics: How Our AI Booking Assistant Works"
 slug: how-our-ai-booking-assistant-works
-description: "A builder's look inside Astra's clinic booking assistant: n8n, an AI model with a fallback, Google Calendar and Sheets, and privacy limits. Fake data only."
+description: "See how an automated booking assistant for Canadian clinics handles 24/7 scheduling, rescheduling, and intake using n8n, calendar tools, and fallback AI."
 date: 2026-12-10
+updated: 2026-12-26
 author: Kairui Bi
 keywords:
-  - "ai chatbot for clinics"
+  - "automated booking assistant"
+  - "automated booking assistant for clinics"
   - "ai booking assistant for clinics"
-  - "n8n ai chatbot appointment booking"
+  - "ai chatbot for clinics"
   - "n8n google calendar booking agent"
-  - "clinic chatbot privacy canada"
-  - "ai patient intake form summary"
-primaryKeyword: "ai chatbot for clinics"
+  - "clinic booking automation canada"
+primaryKeyword: "automated booking assistant"
 cluster: "AI integration and privacy"
 faq:
   - q: "What is the booking assistant built with?"
@@ -22,10 +26,12 @@ faq:
     a: "That is decided with each clinic. I work with the clinic to meet PIPEDA and provincial privacy requirements and to choose where data is stored, and I confirm hosting and every sub-processor in writing before building. I do not promise Canadian hosting."
   - q: "What happens if the AI model fails?"
     a: "The workflow switches to a second model. Each chat session is also capped at 25 messages so a loop or abuse cannot run forever."
+  - q: "How does an automated booking assistant work for a medical clinic?"
+    a: "A website chat widget or missed-call text-back flow sends the patient's request to an AI booking assistant connected to the clinic's schedule. It answers common questions from approved clinic FAQs, checks open slots, books or reschedules the appointment, sends confirmation to the patient, and notifies front-desk staff without manual retyping."
 ---
-# How Our AI Chatbot for Clinics Works: A Technical Review
+# Automated Booking Assistant for Clinics: How Our AI Booking Assistant Works
 
-**The short answer:** our clinic booking assistant is an n8n workflow. A chat widget on the website passes each message to an AI agent. The agent can only use a small set of tools: check the calendar, book, reschedule and cancel. Every booking triggers a confirmation email and a notice to the clinic team, and the conversation is logged to a spreadsheet. A second AI model is wired in as a fallback. The two live demos use fake data only.
+**The short answer:** An automated booking assistant for clinics is a 24/7 AI workflow that answers patient questions from approved clinic FAQs and checks availability, books, reschedules, or cancels appointments directly on the clinic calendar. Ours runs on n8n: a chat widget passes each message to an AI agent restricted to calendar tools, sends a confirmation email and staff notice, logs the chat to a spreadsheet, and falls back to a second AI model if the primary model fails. Both live demos use fake data only.
 
 I'm Kairui Bi, the founder of Astra AI Automation in Canada. This is a first-person review of what I built and why, with its limits. Nothing here is a claim about results at a clinic, because there are none yet. You can try both demos on [/demo](/demo).
 
@@ -93,7 +99,7 @@ My design principles for any clinic build:
 4. **A person reviews.** Summaries and flags are for staff. They never replace staff judgment.
 5. **Logs exist and can be deleted.** A chat log is useful, and it is also personal information, so retention is a setting you control.
 
-Private clinics in Canada generally fall under PIPEDA or a provincial privacy law. A Canadian privacy regulator's [AI scribe guidance](https://www.oipc.bc.ca/documents/guidance-documents/3082) is about scribes and not booking bots, but its advice to understand a vendor's data flows, cross-border handling and retention applies to any tool that touches patient information. For the planning view, read [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).
+Private clinics in Canada generally fall under PIPEDA or a provincial privacy law. A Canadian privacy regulator's [AI scribe guidance](https://www.oipc.bc.ca/documents/guidance-documents/3082) is about scribes and not booking bots, but its advice to understand a vendor's data flows, cross-border handling and retention applies to any tool that touches patient information. For a detailed checklist, read [our PIPEDA compliance guide for Canadian clinic AI front desks](/blog/is-ai-front-desk-software-pipeda-compliant). For the planning view, read [how to integrate AI into a clinic in BC](/blog/integrate-ai-medical-clinic-bc).
 
 ## Limits
 
@@ -119,6 +125,10 @@ That is decided with each clinic. I work with the clinic to meet PIPEDA and prov
 ### What happens if the AI model fails?
 
 The workflow switches to a second model. Each chat session is also capped at 25 messages so a loop or abuse cannot run forever.
+
+### How does an automated booking assistant work for a medical clinic?
+
+A website chat widget or missed-call text-back flow sends the patient's request to an AI booking assistant connected to the clinic's schedule. It answers common questions from approved clinic FAQs, checks open slots, books or reschedules the appointment, sends confirmation to the patient, and notifies front-desk staff without manual retyping.
 
 ## Try it or talk it through
 
