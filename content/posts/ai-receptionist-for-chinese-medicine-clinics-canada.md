@@ -3,6 +3,7 @@ title: "AI Receptionist for Chinese Medicine Clinics in Canada"
 slug: ai-receptionist-for-chinese-medicine-clinics-canada
 description: "AI receptionist for Chinese medicine and acupuncture clinics in Canada: 24/7 booking, intake forms and recall reminders, and what stays with practitioners."
 date: 2026-12-17
+updated: 2026-12-28
 author: Kairui Bi
 keywords:
   - "ai receptionist for chinese medicine clinics"
@@ -24,6 +25,8 @@ faq:
     a: "No software is compliant on its own. Private-sector clinics in Canada are generally covered by PIPEDA or applicable Canadian provincial health and privacy laws. We agree how information is handled and where it is stored with each clinic before we start. This is general information, not legal advice."
 ---
 # AI receptionist for Chinese medicine clinics in Canada
+
+This guide explains how an AI receptionist for Chinese medicine clinics can help with routine front-desk work in Canada.
 
 **The short answer:** an AI receptionist for a Chinese medicine or acupuncture clinic handles the repetitive front-desk work. It answers routine booking questions day or night, books acupuncture sessions, herbal consultations and follow-ups, texts back missed calls, sends intake forms before a first visit, and reminds patients on an ongoing treatment plan when their next visit is due. It does not assess patients. Questions about symptoms, pulse or tongue findings, herbal formulas, and anything urgent stay with the practitioner and staff. Astra AI Automation builds and sets this up for clinics across Canada.
 

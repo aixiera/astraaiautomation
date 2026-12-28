@@ -488,6 +488,9 @@ export const MD_POSTS = [
         "p": "A patient who contacts you at 9 p.m. usually wants one thing: a time. A booking assistant can check the calendar, offer slots, book, and send a confirmation, with no one at the desk. That is what Demo 1 does for a fictional clinic. If you run a family doctor's office, see how an [AI receptionist for doctors and family clinics in Canada](/blog/ai-receptionist-for-doctors-family-clinics-canada) fits that front desk."
       },
       {
+        "p": "**By clinic type:** Running a different kind of clinic? See our guides for an [AI receptionist for Chinese medicine and acupuncture clinics](/blog/ai-receptionist-for-chinese-medicine-clinics-canada) and [AI receptionist for optometry clinics](/blog/ai-receptionist-for-optometry-clinics-canada) in Canada."
+      },
+      {
         "h3": "Missed-call text-back"
       },
       {
@@ -613,7 +616,7 @@ export const MD_POSTS = [
     ],
     "author": "Kairui Bi",
     "primaryKeyword": "ai receptionist for medical clinic",
-    "updated": "2026-12-26",
+    "updated": "2026-12-28",
     "h1": "Medical answering service for Canadian clinics: what to do with after-hours calls",
     "faq": [
       {
@@ -659,6 +662,9 @@ export const MD_POSTS = [
       "chinese medicine clinic booking automation"
     ],
     "body": [
+      {
+        "p": "This guide explains how an AI receptionist for Chinese medicine clinics can help with routine front-desk work in Canada."
+      },
       {
         "p": "**The short answer:** an AI receptionist for a Chinese medicine or acupuncture clinic handles the repetitive front-desk work. It answers routine booking questions day or night, books acupuncture sessions, herbal consultations and follow-ups, texts back missed calls, sends intake forms before a first visit, and reminds patients on an ongoing treatment plan when their next visit is due. It does not assess patients. Questions about symptoms, pulse or tongue findings, herbal formulas, and anything urgent stay with the practitioner and staff. Astra AI Automation builds and sets this up for clinics across Canada."
       },
@@ -777,6 +783,7 @@ export const MD_POSTS = [
     ],
     "author": "Kairui Bi",
     "primaryKeyword": "ai receptionist for chinese medicine clinics",
+    "updated": "2026-12-28",
     "faq": [
       {
         "q": "What is an AI receptionist for a Chinese medicine clinic?",
