@@ -32,8 +32,8 @@ export const AIEDIT = {
       secondary: 'See how it works',
     },
     zh: {
-      h2: '你负责录制，我帮你剪出保留个人风格的成片',
-      lead: '把一段录像交给 Kairui，就能收到一条完整的横屏视频，以及适合各个平台的竖屏短视频。剪辑风格按你的要求定制，初稿后你只需做一次快速审核。',
+      h2: '为你定制 AI 剪辑技能和自动化',
+      lead: '我是 Kairui，Astra AI Automation 的创始人。我按你的风格，为你定制一套 AI 剪辑技能和自动化流程：录一次，一键剪出长视频和各平台的竖屏短视频。搭建、调试和持续优化全部由我来做，你只管录和发。',
       cta: '免费获取私密试剪',
       note: '发给 Kairui 一段视频，免费收到一版私密试剪。联系邮箱：kairui@astraaiautomation.com',
       mailto: AIEDIT_MAILTO_ZH,
