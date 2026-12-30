@@ -18,10 +18,10 @@ export const AIEDIT = {
   mailto: AIEDIT_MAILTO,
   demoVideo: {
     youtubeId: '',
-    heading: 'Result from my custom ai edit:',
+    heading: 'Result from my custom ai edit system that I can deploy for you:',
     placeholder: 'Demo video coming soon',
     playLabel: 'Play demo video',
-    iframeTitle: 'Result from my custom ai edit',
+    iframeTitle: 'Result from my custom ai edit system that I can deploy for you:',
   },
   hero: {
     en: {
