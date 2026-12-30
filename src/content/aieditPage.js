@@ -11,7 +11,7 @@ export const AIEDIT_MAILTO_ZH = 'mailto:kairui@astraaiautomation.com?subject=%E5
 export const AIEDIT = {
   path: AIEDIT_PATH,
   title: 'AI Video Editing for Creators & Small Businesses | Astra',
-  description: 'Send Kairui one recording and get a finished long-form video plus short clips in your style. Start with a free private re-edit of one of your clips.',
+  description: 'Custom AI video editing built in your style. Done for you by Kairui. Start with a free private re-edit of one of your clips.',
   updated: '2026-12-30',
   breadcrumb: 'AI video editing',
   homeButton: 'Explore AI video editing',
@@ -25,8 +25,8 @@ export const AIEDIT = {
   },
   hero: {
     en: {
-      h1: 'Finished videos in your style, so you can skip the editing',
-      lead: '**The short answer:** I’m Kairui, the founder of Astra AI Automation. I turn one recording into a finished long-form video and short vertical clips for your platforms, using a custom editing setup built in your exact style. You give one quick review after Draft 1, then publish.',
+      h1: 'Your own custom AI video editing, built in your style',
+      lead: '**The short answer:** I’m Kairui, the founder of Astra AI Automation. I build a custom AI editing project for you, set up in your exact style. You save about 80% of your editing time and skip paying a $100-an-hour video editing team. Each video takes one click to edit and fewer than 5 feedback rounds. The automation is all done for you.',
       cta: 'Get a free private teardown',
       note: 'See a private sample re-edit of one of your clips.',
       secondary: 'See how it works',
