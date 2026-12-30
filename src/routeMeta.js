@@ -115,7 +115,22 @@ export const aieditJsonLd = () => [
     mainEntity: AIEDIT.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.schemaA || f.a } })),
   },
   breadcrumbJsonLd([['Home', '/'], [AIEDIT.breadcrumb, AIEDIT_PATH]]),
+  ...aieditVideoJsonLd(),
 ];
+
+function aieditVideoJsonLd() {
+  const id = (AIEDIT.demoVideo?.youtubeId || '').trim();
+  if (!id) return [];
+  return [{
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: AIEDIT.demoVideo.heading,
+    description: AIEDIT.description,
+    thumbnailUrl: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${id}`,
+    contentUrl: `https://www.youtube.com/watch?v=${id}`,
+  }];
+}
 
 export const moneyJsonLd = () => [
   {

@@ -16,6 +16,13 @@ export const AIEDIT = {
   breadcrumb: 'AI video editing',
   homeButton: 'Explore AI video editing',
   mailto: AIEDIT_MAILTO,
+  demoVideo: {
+    youtubeId: '',
+    heading: 'Result from my custom ai edit:',
+    placeholder: 'Demo video coming soon',
+    playLabel: 'Play demo video',
+    iframeTitle: 'Result from my custom ai edit',
+  },
   hero: {
     en: {
       h1: 'Finished videos in your style, so you can skip the editing',

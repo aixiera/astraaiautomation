@@ -53,7 +53,12 @@ function snapshot(path) {
     const outcome = `<h2>${esc(AIEDIT.outcome.h2)}</h2><p>${esc(AIEDIT.outcome.lead)}</p><ul>${AIEDIT.outcome.items.map(c => `<li><strong>${esc(c.title)}</strong> ${esc(c.text)}</li>`).join('')}</ul><p>${esc(AIEDIT.outcome.after)}</p>`;
     const pricing = `<h2>${esc(AIEDIT.pricing.h2)}</h2>${AIEDIT.pricing.paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}`;
     const faq = `<h2>${esc(AIEDIT.faqHeading)}</h2>${AIEDIT.faq.map(f => `<h3>${esc(f.q)}</h3><p>${inline(f.a)}</p>`).join('')}`;
-    return `<main id="main"><nav aria-label="Breadcrumb"><a href="/">Home</a> / ${esc(AIEDIT.breadcrumb)}</nav><article><h1>${esc(hero.h1)}</h1><p>${inline(hero.lead)}</p><p><a href="${esc(AIEDIT.mailto)}">${esc(hero.cta)}</a></p><p>${esc(hero.note)} <a href="#how-it-works">${esc(hero.secondary)}</a></p>
+    const demo = AIEDIT.demoVideo;
+    const demoId = (demo.youtubeId || '').trim();
+    const demoBlock = demoId
+      ? `<h2>${esc(demo.heading)}</h2><p><a href="https://www.youtube-nocookie.com/embed/${esc(demoId)}" title="${esc(demo.iframeTitle)}">${esc(demo.playLabel)}</a></p>`
+      : `<h2>${esc(demo.heading)}</h2><p>${esc(demo.placeholder)}</p>`;
+    return `<main id="main">${demoBlock}<nav aria-label="Breadcrumb"><a href="/">Home</a> / ${esc(AIEDIT.breadcrumb)}</nav><article><h1>${esc(hero.h1)}</h1><p>${inline(hero.lead)}</p><p><a href="${esc(AIEDIT.mailto)}">${esc(hero.cta)}</a></p><p>${esc(hero.note)} <a href="#how-it-works">${esc(hero.secondary)}</a></p>
 <h2 lang="zh-Hans">${esc(zh.h2)}</h2><p lang="zh-Hans">${esc(zh.lead)}</p><p><a href="${esc(zh.mailto)}">${esc(zh.cta)}</a></p><p lang="zh-Hans">${esc(zh.note)}</p>
 ${who}
 ${pain}

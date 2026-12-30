@@ -1,4 +1,5 @@
-import { Mail, Plus } from 'lucide-react';
+import { useState } from 'react';
+import { Mail, Play, Plus } from 'lucide-react';
 import RichText from '../components/RichText.jsx';
 import useJsonLd from '../components/useJsonLd.js';
 import { jsonLdFor } from '../routeMeta.js';
@@ -18,6 +19,54 @@ function EmailCta({ href, label, size = 'md' }) {
   );
 }
 
+function DemoVideo() {
+  const demo = AIEDIT.demoVideo;
+  const id = (demo.youtubeId || '').trim();
+  const [playing, setPlaying] = useState(false);
+  const embedSrc = id ? `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0` : '';
+  const thumb = id ? `https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg` : '';
+
+  return (
+    <section className="mx-auto max-w-6xl px-5 sm:px-8" aria-labelledby="aiedit-demo-video">
+      <h2 id="aiedit-demo-video" className="text-xl font-semibold text-fg sm:text-2xl">{demo.heading}</h2>
+      <div className="relative mt-4 aspect-video w-full overflow-hidden rounded-2xl border border-line bg-panel">
+        {!id && (
+          <div className="absolute inset-0 grid place-items-center px-4 text-center text-sm text-muted sm:text-base" role="img" aria-label={demo.placeholder}>
+            {demo.placeholder}
+          </div>
+        )}
+        {id && !playing && (
+          <button
+            type="button"
+            onClick={() => setPlaying(true)}
+            className="absolute inset-0 block w-full"
+            aria-label={demo.playLabel}
+            title={demo.iframeTitle}
+          >
+            <img src={thumb} alt="" width="1280" height="720" className="h-full w-full object-cover" />
+            <span className="absolute inset-0 grid place-items-center bg-ink/35">
+              <span className="grid size-14 place-items-center rounded-full bg-accent text-[#061018] shadow-lg sm:size-16">
+                <Play className="size-7 fill-current sm:size-8" aria-hidden="true" />
+              </span>
+            </span>
+          </button>
+        )}
+        {id && playing && (
+          <iframe
+            className="absolute inset-0 h-full w-full"
+            src={embedSrc}
+            title={demo.iframeTitle}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin"
+          />
+        )}
+      </div>
+    </section>
+  );
+}
+
 // Funnel page for AI video editing. All visible copy lives in src/content/aieditPage.js.
 export default function AiEdit() {
   const hero = AIEDIT.hero.en;
@@ -26,7 +75,8 @@ export default function AiEdit() {
 
   return (
     <main id="main" className="pb-20 pt-28 md:pt-36">
-      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+      <DemoVideo />
+      <div className="mx-auto mt-10 max-w-6xl px-5 sm:px-8">
         <nav aria-label="Breadcrumb" className="text-sm text-muted">
           <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
             <li><a href="/" className="hover:text-fg">Home</a></li>
