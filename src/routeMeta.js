@@ -4,6 +4,7 @@
 import { POSTS } from './content/posts.js';
 import { stripMd } from './content/postUtils.js';
 import { MONEY, MONEY_PATH } from './content/moneyPage.js';
+import { AIEDIT, AIEDIT_PATH } from './content/aieditPage.js';
 
 export const SITE = 'https://astraaiautomation.com';
 export const ORG_ID = `${SITE}/#organization`;
@@ -25,6 +26,7 @@ export const TITLES = {
   '/demo': 'Live AI Booking and Intake Demo for Clinics | Astra',
   '/blog': 'AI for Canadian Clinics: Guides and Reviews | Astra',
   [MONEY_PATH]: MONEY.title,
+  [AIEDIT_PATH]: AIEDIT.title,
 };
 
 export const DESCRIPTIONS = {
@@ -38,9 +40,10 @@ export const DESCRIPTIONS = {
   '/demo': 'Try two live demos with fake data: a chat assistant that books appointments, and an intake form with an AI summary and follow-up emails.',
   '/blog': 'Plain-English guides on AI front desks, privacy in Canada, and how our clinic booking assistant works. Written by founder Kairui Bi.',
   [MONEY_PATH]: MONEY.description,
+  [AIEDIT_PATH]: AIEDIT.description,
 };
 
-export const INDEXED = new Set(['/', '/assessment', '/privacy', '/terms', '/demo', '/blog', MONEY_PATH]);
+export const INDEXED = new Set(['/', '/assessment', '/privacy', '/terms', '/demo', '/blog', MONEY_PATH, AIEDIT_PATH]);
 const NOINDEX_NOFOLLOW = new Set(['/assessment/thanks']);
 
 export const postPath = slug => `/blog/${slug}`;
@@ -88,6 +91,47 @@ export const faqJsonLd = post => ({
   mainEntity: post.faq.map(f => ({ '@type': 'Question', name: stripMd(f.q), acceptedAnswer: { '@type': 'Answer', text: stripMd(f.a) } })),
 });
 
+export const aieditJsonLd = () => [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': abs(AIEDIT_PATH) + '#service',
+    name: 'Done-for-You AI Video Editing for Creators and Small Businesses',
+    alternateName: ['Forward Deployed Editor', 'AI Video Editing by Astra AI Automation'],
+    serviceType: 'Done-for-you video editing: long-form videos and vertical short clips',
+    description: 'Kairui at Astra AI Automation builds a custom editing setup in your exact style and delivers finished videos: an edited long-form video plus vertical short clips for your platforms, in Canada or anywhere else online.',
+    url: abs(AIEDIT_PATH),
+    provider: { '@id': ORG_ID },
+    areaServed: 'Worldwide',
+    availableLanguage: ['en', 'zh'],
+    audience: [
+      { '@type': 'Audience', audienceType: 'Small business owners' },
+      { '@type': 'Audience', audienceType: 'Multi-platform content creators, including YouTube education, technology and business creators' },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: AIEDIT.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.schemaA || f.a } })),
+  },
+  breadcrumbJsonLd([['Home', '/'], [AIEDIT.breadcrumb, AIEDIT_PATH]]),
+  ...aieditVideoJsonLd(),
+];
+
+function aieditVideoJsonLd() {
+  const id = (AIEDIT.demoVideo?.youtubeId || '').trim();
+  if (!id) return [];
+  return [{
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: AIEDIT.demoVideo.heading,
+    description: AIEDIT.description,
+    thumbnailUrl: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${id}`,
+    contentUrl: `https://www.youtube.com/watch?v=${id}`,
+  }];
+}
+
 export const moneyJsonLd = () => [
   {
     '@context': 'https://schema.org',
@@ -132,6 +176,7 @@ export function jsonLdFor(path) {
   }
   if (path === '/blog') return [blogJsonLd(), breadcrumbJsonLd([['Home', '/'], ['Blog', '/blog']])];
   if (path === MONEY_PATH) return moneyJsonLd();
+  if (path === AIEDIT_PATH) return aieditJsonLd();
   if (path === '/demo') return [breadcrumbJsonLd([['Home', '/'], ['Demo', '/demo']])];
   return [];
 }
@@ -146,7 +191,7 @@ export function pageMeta(path) {
     robots: INDEXED.has(path) ? 'index, follow' : NOINDEX_NOFOLLOW.has(path) ? 'noindex, nofollow' : 'noindex, follow',
     ogType: post ? 'article' : 'website',
     image: blogy ? BLOG_OG_IMAGE : OG_IMAGE,
-    imageAlt: blogy ? BLOG_OG_ALT : 'Astra AI Automation: AI automation for Canadian clinics',
+    imageAlt: path === AIEDIT_PATH ? 'Astra AI Automation: AI video editing' : blogy ? BLOG_OG_ALT : 'Astra AI Automation: AI automation for Canadian clinics',
     jsonLd: jsonLdFor(path),
   };
 }
