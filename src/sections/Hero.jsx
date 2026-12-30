@@ -4,6 +4,8 @@ import BookButton from '../components/BookButton.jsx';
 import WordCycle from '../components/fx/WordCycle.jsx';
 import WorkflowConsole from '../components/fx/WorkflowConsole.jsx';
 import Marquee from '../components/fx/Marquee.jsx';
+import AieditCallout from '../components/fx/AieditCallout.jsx';
+import DemoPeek from '../components/fx/DemoPeek.jsx';
 
 const AUTOMATIONS = ['24/7 booking assistant', 'Missed-call text-back', 'Online intake forms', 'Recall reminders', 'No-show follow-up', 'Daily admin reports', 'Data entry between systems'];
 const PROOF = [['15 min', 'free assessment call'], ['One-time', 'simple price'], ['24/7', 'patients can book']];
@@ -42,7 +44,10 @@ export default function Hero() {
               <ShieldCheck className="gbtn__icon" aria-hidden="true" />
               See Guarantee
             </a>
-            <a href="/demo" className="demo-link"><span className="demo-link__dot" aria-hidden="true" /><span className="demo-link__text">Try the live demo</span><ArrowRight className="size-3.5" aria-hidden="true" /></a>
+            <span className="demo-cluster">
+              <a href="/demo" className="demo-link"><span className="demo-link__ring" aria-hidden="true" /><span className="demo-link__dot" aria-hidden="true" /><span className="demo-link__text">Try the live demo</span><ArrowRight className="size-3.5" aria-hidden="true" /></a>
+              <DemoPeek />
+            </span>
           </div>
           <h1 className="rise rise-2 mt-3 md:mt-5 text-[2rem] font-bold leading-[1.08] text-fg sm:text-[2.75rem] lg:text-[3.25rem]">
             <span className="text-accent-strong">Live in 7 days. Results in 14.</span> Or a full refund.
@@ -61,9 +66,12 @@ export default function Hero() {
               See what we automate <ArrowDown className="size-4" aria-hidden="true" />
             </a>
           </div>
-          <a href="/aiedit" className="hero-aiedit rise rise-4 mt-3 inline-flex items-center justify-center rounded-full border border-accent/50 bg-accent/10 px-5 py-3 text-sm font-semibold text-fg hover:border-accent hover:bg-accent/20">
-            Explore AI video editing
-          </a>
+          <div className="hero-aiedit rise rise-4 mt-3">
+            <a href="/aiedit" className="inline-flex items-center justify-center rounded-full border border-accent/50 bg-accent/10 px-5 py-3 text-sm font-semibold text-fg hover:border-accent hover:bg-accent/20">
+              Explore AI video editing
+            </a>
+            <AieditCallout />
+          </div>
           <p className="rise rise-4 hero-note mt-2 md:mt-3 text-sm text-fg-2">Free 15-minute call. No obligation.</p>
           <a href="#guarantee" className="rise rise-4 hero-glink mt-2 md:mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-accent-strong underline-offset-4 hover:underline">How the guarantee works <ArrowDown className="size-3.5" aria-hidden="true" /></a>
           <dl className="rise rise-5 mt-10 grid max-w-lg grid-cols-3 gap-px overflow-hidden rounded-2xl border border-line bg-line">
