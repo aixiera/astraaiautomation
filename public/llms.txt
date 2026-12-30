@@ -12,6 +12,7 @@ Key facts:
 
 ## Main pages
 - [AI receptionist and front desk for clinics in Canada](https://astraaiautomation.com/ai-front-desk-for-clinics): what an AI front desk does, what stays with staff, how setup works, cost, privacy and FAQs.
+- [AI video editing](https://astraaiautomation.com/aiedit): finished long-form videos and short clips in your style, for small businesses and multi-platform creators.
 - [Home](https://astraaiautomation.com/): overview of the four automations and the guarantee.
 - [Live demos](https://astraaiautomation.com/demo): two live demos with fake data, a chat booking assistant and an intake form with an AI summary.
 - [Free 15-minute assessment](https://astraaiautomation.com/assessment): book a free call to see whether automation fits the clinic.

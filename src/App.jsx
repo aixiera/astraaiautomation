@@ -25,6 +25,7 @@ const Terms = lazy(() => import('./pages/Terms.jsx'));
 const ThankYou = lazy(() => import('./pages/ThankYou.jsx'));
 const DemoChat = lazy(() => import('./pages/DemoChat.jsx'));
 const AiFrontDesk = lazy(() => import('./pages/AiFrontDesk.jsx'));
+const AiEdit = lazy(() => import('./pages/AiEdit.jsx'));
 const Blog = lazy(() => import('./pages/Blog.jsx'));
 const BlogPost = lazy(() => import('./pages/BlogPost.jsx'));
 const Assessment = lazy(() => import('./funnel/Assessment.jsx'));
@@ -110,6 +111,7 @@ export default function App() {
   else if (path === '/demo') page = <DemoChat />;
   else if (path === '/blog') page = <Blog />;
   else if (path === '/ai-front-desk-for-clinics') page = <AiFrontDesk />;
+  else if (path === '/aiedit') page = <AiEdit />;
   else if (POST_BY_PATH[path]) page = <BlogPost key={path} post={POST_BY_PATH[path]} />;
   else page = (
     <main id="main" className="mx-auto flex min-h-[70vh] max-w-xl flex-col items-center justify-center px-5 pt-28 text-center">
