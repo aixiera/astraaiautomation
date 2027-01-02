@@ -43,7 +43,7 @@ export default function Header() {
         <CardNav
           logo="/logo-mark@2x.png"
           logoHref="/"
-          logoAlt="Astra AI Automation home"
+          logoAlt="Kairui Bi home"
           items={[
             { label: 'Explore', description: 'What we automate and how', links: byLabel('Services', 'How it works', 'Results') },
             { label: 'See it', description: 'Demos and articles', links: byLabel('Demo', 'Blog') },

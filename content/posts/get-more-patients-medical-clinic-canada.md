@@ -30,7 +30,7 @@ faq:
 
 **The short answer:** before you spend more on ads or social posts, check how many of the people who already contact your clinic actually end up booked. In the clinic workflows I design for, the cheapest new patients are usually the ones already knocking: a phone call that went to voicemail, a website form nobody answered until the next afternoon, a patient who asked about an appointment and never heard back. Fix that leak first, then widen the funnel.
 
-I'm Kairui Bi, founder of Astra AI Automation in Canada. I build booking, intake and follow-up automation for Canadian clinics, starting with optometry. So I look at this problem from the "what happens after someone reaches out" side. I'm not a marketing agency. I don't run ads or sell leads, and I'll say where an agency or your own team does better than I do. My lane is making sure the patients you already attract don't slip away.
+I'm Kairui Bi, based in Canada. I build booking, intake and follow-up automation for Canadian clinics, starting with optometry. So I look at this problem from the "what happens after someone reaches out" side. I'm not a marketing agency. I don't run ads or sell leads, and I'll say where an agency or your own team does better than I do. My lane is making sure the patients you already attract don't slip away.
 
 ## Step 1: Measure the funnel you already have
 
@@ -120,4 +120,4 @@ I do not know your numbers and I will not guess. Measure enquiries, bookings and
 
 If you'd like a second pair of eyes on your funnel, I offer a free 15-minute assessment. We look at where enquiries drop off and I tell you plainly whether automation would help or not. [Book a free 15-minute assessment](/assessment/book), or [try the live demos first](/demo).
 
-For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).
+For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).

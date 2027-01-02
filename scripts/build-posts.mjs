@@ -4,7 +4,7 @@
 //   node scripts/build-posts.mjs "F:\coding\astra-seo\posts"   (reads that folder; also copy the .md files into content/posts to keep them in the repo)
 // Front matter: title, slug (default: file name), description, date (YYYY-MM-DD), updated, tag, keywords, faq[].
 // Supported markdown: ## and ### headings, paragraphs, - / 1. lists, | tables |, [links](url), **bold**, *italic*.
-// Links to https://astraaiautomation.com/... are turned into site-relative links.
+// Links to https://astraaiautomation.com/... or https://kairuibi.com/... are turned into site-relative links.
 import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join, basename, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -109,7 +109,7 @@ export function mdToBlocks(md) {
 function toPost(file) {
   const parsed = parseFrontMatter(readFileSync(file, 'utf8'), basename(file));
   const data = parsed.data;
-  const body = parsed.body.replace(/\]\(https?:\/\/(?:www\.)?astraaiautomation\.com(?=[/#)])/g, '](').replace(/\]\(\)/g, '](/)');
+  const body = parsed.body.replace(/\]\(https?:\/\/(?:www\.)?(?:astraaiautomation|kairuibi)\.com(?=[/#)])/g, '](').replace(/\]\(\)/g, '](/)');
   const slug = data.slug || basename(file, '.md');
   const need = ['title', 'description', 'date'];
   for (const k of need) if (!data[k]) throw new Error(`${basename(file)}: front matter "${k}" is required`);
@@ -130,7 +130,7 @@ function toPost(file) {
   if (data.primaryKeyword) post.primaryKeyword = String(data.primaryKeyword);
   if (data.updated) post.updated = String(data.updated);
   if (data.h1) post.h1 = String(data.h1); // optional page heading when it differs from the title tag
-  if (data.titleTag) post.titleTag = String(data.titleTag); // optional exact <title> when the default would add " - Astra AI"
+  if (data.titleTag) post.titleTag = String(data.titleTag); // optional exact <title> when the default would add " - Kairui Bi"
   if (data.breadcrumb) post.breadcrumb = String(data.breadcrumb); // optional BreadcrumbList name for the post
   if (faq.length) post.faq = faq;
   return post;

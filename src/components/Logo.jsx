@@ -5,9 +5,9 @@ import LazyScene from './fx/LazyScene.jsx';
 export default function Logo({ className = '', linked = true, electric = false }) {
   const Tag = linked ? 'a' : 'span';
   return (
-    <Tag {...(linked ? { href: '/', 'aria-label': 'Astra AI Automation home' } : {})} className={`inline-flex items-center gap-2.5 ${className}`}>
+    <Tag {...(linked ? { href: '/', 'aria-label': 'Kairui Bi home' } : {})} className={`inline-flex items-center gap-2.5 ${className}`}>
       <span className="relative inline-grid size-9 shrink-0 place-items-center">
-        <img src="/logo-mark.png" srcSet="/logo-mark.png 1x, /logo-mark@2x.png 2x" width="36" height="36" alt={linked ? '' : 'Astra AI Automation'} className="relative z-[1] size-9" />
+        <img src="/logo-mark.png" srcSet="/logo-mark.png 1x, /logo-mark@2x.png 2x" width="36" height="36" alt={linked ? '' : 'Kairui Bi'} className="relative z-[1] size-9" />
         {electric && (
           <LazyScene
             scene="electric"
@@ -33,7 +33,7 @@ export default function Logo({ className = '', linked = true, electric = false }
           />
         )}
       </span>
-      <span className="font-display text-[15px] font-semibold leading-tight text-fg">Astra AI<span className="block text-[11px] font-medium uppercase tracking-[0.22em] text-accent-strong">Automation</span></span>
+      <span className="font-display text-[15px] font-semibold leading-tight text-fg">Kairui<span className="block text-[11px] font-medium uppercase tracking-[0.22em] text-accent-strong">Bi</span></span>
     </Tag>
   );
 }

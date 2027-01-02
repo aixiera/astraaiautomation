@@ -80,6 +80,8 @@ test('POST requires a permitted exact origin', async () => {
     assert.equal(result.calls.length, 0);
   }
   assert.equal((await invoke({ headers: { origin: 'https://www.astraaiautomation.com' } })).status, 200);
+  assert.equal((await invoke({ headers: { origin: 'https://kairuibi.com' } })).status, 200);
+  assert.equal((await invoke({ headers: { origin: 'https://www.kairuibi.com' } })).status, 200);
 });
 
 test('configured preview origin is exact and localhost is development only', async () => {

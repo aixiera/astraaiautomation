@@ -34,7 +34,7 @@ export default function BlogPost({ post }) {
           <div className="mt-5 flex items-center gap-3">
             <Picture name="kairui-avatar" widths={[160, 320]} width={320} height={320} sizes="48px" alt="Kairui" className="size-12 rounded-full border border-line object-cover" loading="eager" />
             <p className="text-sm text-muted">
-              By <span className="font-medium text-fg">Kairui Bi</span>, founder of Astra AI Automation<br />
+              By <span className="font-medium text-fg">Kairui Bi</span><br />
               <time dateTime={post.date}>{formatDate(post.date)}</time> · {readingMinutes(post)} min read
             </p>
           </div>
@@ -91,11 +91,11 @@ export default function BlogPost({ post }) {
       <section className="mt-10 grid items-center gap-5 rounded-2xl border border-line bg-panel/50 p-5 sm:grid-cols-[9rem_1fr]" aria-label="About the author">
         <div className="mx-auto aspect-[4/5] w-36 overflow-hidden rounded-xl border border-line sm:w-full">
           <Picture name="kairui-author" widths={[480, 800]} width={800} height={1000} sizes="144px"
-            alt="Kairui, founder of Astra AI Automation, in a navy suit with arms crossed against a brick wall" className="h-full w-full object-cover" />
+            alt="Kairui Bi, in a navy suit with arms crossed against a brick wall" className="h-full w-full object-cover" />
         </div>
         <div>
           <p className="font-semibold text-fg">About the author</p>
-          <p className="mt-1 text-sm leading-relaxed text-muted">I’m Kairui Bi, founder of Astra AI Automation, based in Canada. I build booking, intake and follow-up automation for Canadian clinics and write down what I learn. This post is general information, not legal, privacy or medical advice.</p>
+          <p className="mt-1 text-sm leading-relaxed text-muted">I’m Kairui Bi, based in Canada. I build booking, intake and follow-up automation for Canadian clinics and write down what I learn. This post is general information, not legal, privacy or medical advice.</p>
         </div>
       </section>
 

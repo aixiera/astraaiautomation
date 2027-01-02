@@ -3,7 +3,7 @@ import { MessageSquare, Mail, Link2, Check } from 'lucide-react';
 import FunnelShell from './FunnelShell.jsx';
 import { CONTACT_EMAIL } from '../config.js';
 
-const PAGE = 'https://astraaiautomation.com/assessment';
+const PAGE = 'https://kairuibi.com/assessment';
 
 export default function Thanks() {
   const role = new URLSearchParams(window.location.search).get('r') === 'role';

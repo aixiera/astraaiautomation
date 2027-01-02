@@ -28,9 +28,9 @@ faq:
 
 This guide explains how an AI receptionist for Chinese medicine clinics can help with routine front-desk work in Canada.
 
-**The short answer:** an AI receptionist for a Chinese medicine or acupuncture clinic handles the repetitive front-desk work. It answers routine booking questions day or night, books acupuncture sessions, herbal consultations and follow-ups, texts back missed calls, sends intake forms before a first visit, and reminds patients on an ongoing treatment plan when their next visit is due. It does not assess patients. Questions about symptoms, pulse or tongue findings, herbal formulas, and anything urgent stay with the practitioner and staff. Astra AI Automation builds and sets this up for clinics across Canada.
+**The short answer:** an AI receptionist for a Chinese medicine or acupuncture clinic handles the repetitive front-desk work. It answers routine booking questions day or night, books acupuncture sessions, herbal consultations and follow-ups, texts back missed calls, sends intake forms before a first visit, and reminds patients on an ongoing treatment plan when their next visit is due. It does not assess patients. Questions about symptoms, pulse or tongue findings, herbal formulas, and anything urgent stay with the practitioner and staff. I build and set this up for clinics across Canada.
 
-I'm Kairui Bi, founder of Astra AI Automation. I build front-desk automation for Canadian clinics, starting with optometry, and I'm upfront that Astra has no Chinese medicine clients or case studies yet. Below is how I would set this up for a TCM or acupuncture clinic, and what I would leave to people.
+I'm Kairui Bi. I build front-desk automation for Canadian clinics, starting with optometry, and I'm upfront that I have no Chinese medicine clients or case studies yet. Below is how I would set this up for a TCM or acupuncture clinic, and what I would leave to people.
 
 ## What an AI receptionist can take over in a TCM or acupuncture clinic
 
@@ -82,7 +82,7 @@ An AI receptionist should take the repetitive work off the front desk so the tea
 
 ## Phone calls: voice answering is separate
 
-"AI receptionist" can mean different things. Astra's booking assistant and missed-call text-back are text-based. Answering phone calls by voice is a separate service, scoped separately. I explain the difference in [medical answering service and after-hours calls](/blog/ai-phone-calls-medical-clinic-canada).
+"AI receptionist" can mean different things. My booking assistant and missed-call text-back are text-based. Answering phone calls by voice is a separate service, scoped separately. I explain the difference in [medical answering service and after-hours calls](/blog/ai-phone-calls-medical-clinic-canada).
 
 The live demos on [/demo](/demo) use fake data and a fictional clinic. They show the chat booking assistant and the intake form with an AI summary only. They do not answer phone calls by voice and they do not show texting.
 
@@ -90,19 +90,19 @@ The live demos on [/demo](/demo) use fake data and a fictional clinic. They show
 
 Patient health information is sensitive. Private-sector clinics in Canada are generally covered by PIPEDA or by applicable Canadian provincial health and privacy laws, depending on where they operate. No software is PIPEDA compliant on its own. It depends on consent, how your clinic uses it and what the vendor does with data.
 
-With Astra, your clinic owns its data, and we never resell or reuse it. We agree with each clinic how information is handled and where it is stored before we start. Read [what to check about PIPEDA for AI front desk software](/blog/is-ai-front-desk-software-pipeda-compliant). This is general information, not legal advice.
+With me, your clinic owns its data, and I never resell or reuse it. We agree with each clinic how information is handled and where it is stored before we start. Read [what to check about PIPEDA for AI front desk software](/blog/is-ai-front-desk-software-pipeda-compliant). This is general information, not legal advice.
 
 ## Cost and setup
 
 It is one one-time price for all four services, shared on your free call. Your clinic pays its own AI and software accounts directly, usually about $15 to $40 CAD a month, so there is no markup and no lock-in.
 
-Setup follows the same steps as for any clinic: a free 15-minute call, a written system design, then go live in 7 days once we have your system access, forms and patient list. Live in 7 days. Results in 14. Or a full refund, and you keep everything we built. [Terms apply](https://astraaiautomation.com/#guarantee).
+Setup follows the same steps as for any clinic: a free 15-minute call, a written system design, then go live in 7 days once we have your system access, forms and patient list. Live in 7 days. Results in 14. Or a full refund, and you keep everything we built. [Terms apply](https://kairuibi.com/#guarantee).
 
 ## See it for your clinic
 
 [Try the live demos](/demo) with fake data, or [book a free 15-minute assessment](/assessment). I'll look at where your front desk loses time and tell you plainly whether automation fits your clinic.
 
-For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).
+For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).
 
 ## Frequently asked questions
 

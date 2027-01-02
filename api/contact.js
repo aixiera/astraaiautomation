@@ -4,6 +4,8 @@ export const config = { api: { bodyParser: false }, maxDuration: 15 };
 
 const MAX_BYTES = 4096;
 const DEFAULT_ORIGINS = [
+  'https://kairuibi.com',
+  'https://www.kairuibi.com',
   'https://astraaiautomation.com',
   'https://www.astraaiautomation.com',
 ];

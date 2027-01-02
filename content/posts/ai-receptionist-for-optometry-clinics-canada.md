@@ -28,9 +28,9 @@ faq:
 ---
 # AI receptionist for optometry clinics in Canada
 
-**The short answer:** An AI receptionist for an optometry clinic handles repetitive front-desk work around the clock. It answers routine clinic questions, books comprehensive eye exams and contact lens fittings, texts back missed calls when staff are busy with patients in the dispensary, sends digital intake forms before an appointment, and reminds patients when their next eye exam is due. It does not give medical or optometric advice. Urgent eye symptoms, prescription questions, and clinical triage stay with your optometrists and trained staff. Astra AI Automation builds and sets up these systems for optometry clinics across Canada.
+**The short answer:** An AI receptionist for an optometry clinic handles repetitive front-desk work around the clock. It answers routine clinic questions, books comprehensive eye exams and contact lens fittings, texts back missed calls when staff are busy with patients in the dispensary, sends digital intake forms before an appointment, and reminds patients when their next eye exam is due. It does not give medical or optometric advice. Urgent eye symptoms, prescription questions, and clinical triage stay with your optometrists and trained staff. I build and set up these systems for optometry clinics across Canada.
 
-I'm Kairui Bi, founder of Astra AI Automation. Optometry clinics are where we focus first because a small optometry front desk juggles three jobs at once: answering phones, checking patients in and out, and helping people choose frames or pick up contact lenses. When two patients stand at the counter and the phone rings, something has to wait—and missed calls often mean patients book elsewhere.
+I'm Kairui Bi. Optometry clinics are where we focus first because a small optometry front desk juggles three jobs at once: answering phones, checking patients in and out, and helping people choose frames or pick up contact lenses. When two patients stand at the counter and the phone rings, something has to wait—and missed calls often mean patients book elsewhere.
 
 ## What an AI receptionist handles for an optometry clinic
 

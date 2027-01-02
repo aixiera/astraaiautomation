@@ -5,12 +5,12 @@
 // No guarantee, refund or /#guarantee wording on this page.
 export const AIEDIT_PATH = '/aiedit';
 
-export const AIEDIT_MAILTO = 'mailto:kairui@astraaiautomation.com?subject=Free%20private%20video%20teardown';
-export const AIEDIT_MAILTO_ZH = 'mailto:kairui@astraaiautomation.com?subject=%E5%85%8D%E8%B4%B9%E7%A7%81%E5%AF%86%E8%A7%86%E9%A2%91%E8%AF%95%E5%89%AA';
+export const AIEDIT_MAILTO = 'mailto:mbzhaoshengxi@gmail.com?subject=Free%20private%20video%20teardown';
+export const AIEDIT_MAILTO_ZH = 'mailto:mbzhaoshengxi@gmail.com?subject=%E5%85%8D%E8%B4%B9%E7%A7%81%E5%AF%86%E8%A7%86%E9%A2%91%E8%AF%95%E5%89%AA';
 
 export const AIEDIT = {
   path: AIEDIT_PATH,
-  title: 'AI Video Editing for Creators & Small Businesses | Astra',
+  title: 'AI Video Editing for Creators & Small Businesses | Kairui Bi',
   description: 'Custom AI video editing built in your style. Done for you by Kairui. Start with a free private re-edit of one of your clips.',
   updated: '2026-12-30',
   breadcrumb: 'AI video editing',
@@ -26,16 +26,16 @@ export const AIEDIT = {
   hero: {
     en: {
       h1: 'Your own custom AI video editing, built in your style',
-      lead: '**The short answer:** I’m Kairui, the founder of Astra AI Automation. I build a custom AI editing project for you, set up in your exact style. You save about 80% of your editing time and skip paying a $100-an-hour video editing team. Each video takes one click to edit and fewer than 5 feedback rounds. The automation is all done for you.',
+      lead: '**The short answer:** I’m Kairui Bi. I build a custom AI editing project for you, set up in your exact style. You save about 80% of your editing time and skip paying a $100-an-hour video editing team. Each video takes one click to edit and fewer than 5 feedback rounds. The automation is all done for you.',
       cta: 'Get a free private teardown',
       note: 'See a private sample re-edit of one of your clips.',
       secondary: 'See how it works',
     },
     zh: {
       h2: '为你定制 AI 剪辑技能和自动化',
-      lead: '我是 Kairui，Astra AI Automation 的创始人。我按你的风格，为你定制一套 AI 剪辑技能和自动化流程：录一次，一键剪出长视频和各平台的竖屏短视频。搭建、调试和持续优化全部由我来做，你只管录和发。',
+      lead: '我是 Kairui Bi。我按你的风格，为你定制一套 AI 剪辑技能和自动化流程：录一次，一键剪出长视频和各平台的竖屏短视频。搭建、调试和持续优化全部由我来做，你只管录和发。',
       cta: '免费获取私密试剪',
-      note: '发给 Kairui 一段视频，免费收到一版私密试剪。联系邮箱：kairui@astraaiautomation.com',
+      note: '发给 Kairui 一段视频，免费收到一版私密试剪。联系邮箱：mbzhaoshengxi@gmail.com',
       mailto: AIEDIT_MAILTO_ZH,
     },
   },
@@ -87,7 +87,7 @@ export const AIEDIT = {
   process: {
     h2: 'How it works',
     steps: [
-      { title: 'Free private teardown.', text: 'Email [Kairui](mailto:kairui@astraaiautomation.com?subject=Free%20private%20video%20teardown) about your business or channel. I’ll tell you how to share one clip, then privately re-edit it so you can see what I would change.' },
+      { title: 'Free private teardown.', text: 'Email [Kairui](mailto:mbzhaoshengxi@gmail.com?subject=Free%20private%20video%20teardown) about your business or channel. I’ll tell you how to share one clip, then privately re-edit it so you can see what I would change.' },
       { title: 'Paid pilot and style setup.', text: 'If you like the sample, I’ll send a written quote. Once you agree, send your recording and any examples of videos you like. I’ll set up your editing style and make your first videos.' },
       { title: 'Draft 1.', text: 'You receive the long-form video and the short clips together.' },
       { title: 'One quick review.', text: 'Watch the drafts and send your notes in one go. Tell me where something should change and what you’d like instead. I save useful notes so future videos follow them too.' },
@@ -122,7 +122,7 @@ export const AIEDIT = {
     },
     {
       q: 'What happens in the free private teardown?',
-      a: 'Email me at kairui@astraaiautomation.com and tell me a little about your business or channel. I’ll reply with how to share one clip. I then make a private sample re-edit of that clip and send it to you, so you can see the difference before deciding on a paid pilot.',
+      a: 'Email me at mbzhaoshengxi@gmail.com and tell me a little about your business or channel. I’ll reply with how to share one clip. I then make a private sample re-edit of that clip and send it to you, so you can see the difference before deciding on a paid pilot.',
     },
     {
       q: 'What do I need to send you?',
@@ -146,19 +146,19 @@ export const AIEDIT = {
     },
     {
       q: 'How is my footage handled?',
-      a: 'Your teardown is private. I won’t use your footage publicly without your written permission. Before paid work starts, we agree on how your files will be handled and stored. You can also read the privacy policy at [astraaiautomation.com/privacy](/privacy).',
-      schemaA: 'Your teardown is private. I won’t use your footage publicly without your written permission. Before paid work starts, we agree on how your files will be handled and stored. You can also read the privacy policy at astraaiautomation.com/privacy.',
+      a: 'Your teardown is private. I won’t use your footage publicly without your written permission. Before paid work starts, we agree on how your files will be handled and stored. You can also read the privacy policy at [kairuibi.com/privacy](/privacy).',
+      schemaA: 'Your teardown is private. I won’t use your footage publicly without your written permission. Before paid work starts, we agree on how your files will be handled and stored. You can also read the privacy policy at kairuibi.com/privacy.',
     },
   ],
   close: {
     h2: 'Show me one clip you’d like to improve',
     text: 'Email me with a sentence or two about your business or channel, and where you post. I’ll reply with how to send your clip and make you a private sample re-edit.',
     cta: 'Get a free private teardown',
-    signoff: 'Kairui, Astra AI Automation',
-    email: 'kairui@astraaiautomation.com',
+    signoff: 'Kairui Bi',
+    email: 'mbzhaoshengxi@gmail.com',
     area: 'I work online from Canada with clients anywhere.',
     privacyLabel: 'privacy policy',
     blogLead: 'or visit the',
-    blogLabel: 'Astra blog',
+    blogLabel: 'Kairui Bi blog',
   },
 };

@@ -28,7 +28,7 @@ function Vsl() {
       {isMp4 ? (
         <video src={VSL_URL} poster={VSL_POSTER || undefined} controls playsInline preload="metadata" onPlay={() => !playing && play()} className="size-full object-cover" />
       ) : playing ? (
-        <iframe src={`${VSL_URL}${VSL_URL.includes('?') ? '&' : '?'}autoplay=1`} title="Astra AI Automation in 90 seconds" allow="autoplay; encrypted-media; picture-in-picture" allowFullScreen className="size-full" />
+        <iframe src={`${VSL_URL}${VSL_URL.includes('?') ? '&' : '?'}autoplay=1`} title="Kairui Bi in 90 seconds" allow="autoplay; encrypted-media; picture-in-picture" allowFullScreen className="size-full" />
       ) : (
         <button onClick={play} className="group relative grid size-full place-items-center" aria-label="Play video">
           {VSL_POSTER && <img src={VSL_POSTER} alt="" className="absolute inset-0 size-full object-cover opacity-70" />}
@@ -70,7 +70,7 @@ export default function Assessment({ navigate }) {
         <div className="card relative overflow-hidden p-8 text-center">
           <div className="absolute -top-20 left-1/2 size-60 -translate-x-1/2 rounded-full bg-accent/20 blur-3xl" aria-hidden="true" />
           <p className="relative font-display text-6xl font-bold text-fg">75%</p>
-          <p className="relative mt-3 text-lg text-fg/90">One Astra client cut manual processing time by 75%: 12 hours a week down to 3. Results vary.</p>
+          <p className="relative mt-3 text-lg text-fg/90">One client cut manual processing time by 75%: 12 hours a week down to 3. Results vary.</p>
         </div>
       </section>
 
@@ -93,7 +93,7 @@ export default function Assessment({ navigate }) {
       <section className="mx-auto mt-16 max-w-3xl px-5">
         <div className="card flex flex-col items-center gap-5 p-6 text-center sm:flex-row sm:text-left">
           <img src="/logo-mark@2x.png" alt="" width="72" height="72" className="size-18 rounded-2xl bg-ink p-2" />
-          <div><h2 className="text-xl font-semibold text-fg">Who you’ll talk to</h2><p className="mt-1 text-muted">Kairui Bi, founder of Astra AI Automation, based in Canada. Kairui runs every assessment call personally.</p></div>
+          <div><h2 className="text-xl font-semibold text-fg">Who you’ll talk to</h2><p className="mt-1 text-muted">Kairui Bi, based in Canada. Kairui runs every assessment call personally.</p></div>
         </div>
       </section>
 

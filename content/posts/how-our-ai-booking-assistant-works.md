@@ -33,7 +33,7 @@ faq:
 
 **The short answer:** An automated booking assistant for clinics is a 24/7 AI workflow that answers patient questions from approved clinic FAQs and checks availability, books, reschedules, or cancels appointments directly on the clinic calendar. Ours runs on n8n: a chat widget passes each message to an AI agent restricted to calendar tools, sends a confirmation email and staff notice, logs the chat to a spreadsheet, and falls back to a second AI model if the primary model fails. Both live demos use fake data only.
 
-I'm Kairui Bi, the founder of Astra AI Automation in Canada. This is a first-person review of what I built and why, with its limits. Nothing here is a claim about results at a clinic, because there are none yet. You can try both demos on [/demo](/demo).
+I'm Kairui Bi, based in Canada. This is a first-person review of what I built and why, with its limits. Nothing here is a claim about results at a clinic, because there are none yet. You can try both demos on [/demo](/demo).
 
 ## The two demos at a glance
 
@@ -134,4 +134,4 @@ A website chat widget or missed-call text-back flow sends the patient's request 
 
 [Open the live demos](/demo) and try to break them. If you would like to see how this would map onto your clinic, [book a free 15-minute assessment](/assessment/book).
 
-For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).
+For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).

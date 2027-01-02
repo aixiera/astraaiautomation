@@ -1,13 +1,13 @@
 // IndexNow ping (Bing, Yandex and others). Run AFTER a deploy is live:
 //   node scripts/indexnow.mjs            -> dry run: prints the URLs that would be sent
 //   node scripts/indexnow.mjs --submit   -> POSTs them to https://api.indexnow.org/IndexNow
-// The key file must be reachable at https://astraaiautomation.com/f0614200b4e437690bf0d2ca70c13c34.txt (it is in public/).
-// Pass specific URLs to send only those:  node scripts/indexnow.mjs --submit https://astraaiautomation.com/blog
+// The key file must be reachable at https://kairuibi.com/f0614200b4e437690bf0d2ca70c13c34.txt (it is in public/).
+// Pass specific URLs to send only those:  node scripts/indexnow.mjs --submit https://kairuibi.com/blog
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const HOST = 'astraaiautomation.com';
+const HOST = 'kairuibi.com';
 const KEY = 'f0614200b4e437690bf0d2ca70c13c34';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);

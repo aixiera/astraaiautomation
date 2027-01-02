@@ -82,7 +82,7 @@ ${faq}</article><p><a href="/assessment/book">Book a free assessment</a> · <a h
   }
   const post = POST_BY_SLUG[path.replace('/blog/', '')];
   const faq = post.faq?.length ? `<h2>Frequently asked questions</h2>${post.faq.map(f => `<h3>${inline(f.q)}</h3><p>${inline(f.a)}</p>`).join('')}` : '';
-  return `<main id="main"><nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog">Blog</a></nav><article><h1>${esc(post.h1 || post.title)}</h1><p>By Kairui Bi, founder of Astra AI Automation · <time datetime="${post.date}">${formatDate(post.date)}</time> · ${readingMinutes(post)} min read</p>\n${blocksHtml(post.body)}\n${faq}</article><p><a href="/assessment/book">Book a free assessment</a> · <a href="/demo">Try the live demo</a> · <a href="/blog">More posts</a></p></main>`;
+  return `<main id="main"><nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog">Blog</a></nav><article><h1>${esc(post.h1 || post.title)}</h1><p>By Kairui Bi · <time datetime="${post.date}">${formatDate(post.date)}</time> · ${readingMinutes(post)} min read</p>\n${blocksHtml(post.body)}\n${faq}</article><p><a href="/assessment/book">Book a free assessment</a> · <a href="/demo">Try the live demo</a> · <a href="/blog">More posts</a></p></main>`;
 }
 
 function render(path) {
