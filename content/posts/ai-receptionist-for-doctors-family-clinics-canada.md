@@ -80,4 +80,4 @@ An AI receptionist delivers the fastest relief when your clinic has steady inbou
 
 If you are comparing vendors across Canada, our guide on [how to choose an AI receptionist for a medical clinic in Canada](/blog/how-to-choose-ai-receptionist-medical-clinic-canada) breaks down what to check before signing up.
 
-Want to see what can be automated safely in your own practice? [Book a free 15-minute clinic automation assessment](/assessment) with Astra AI Automation to map your call volume, booking rules, and escalation paths.
+Want to see what can be automated safely in your own practice? [Book a free 15-minute clinic automation assessment](/assessment) with me to map your call volume, booking rules, and escalation paths.

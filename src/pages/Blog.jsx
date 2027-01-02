@@ -39,10 +39,10 @@ export default function Blog() {
         <aside className="blog-author card p-5 lg:sticky lg:top-28" aria-label="About the author">
           <div className="mx-auto aspect-[4/5] w-full max-w-[15rem] overflow-hidden rounded-2xl border border-line lg:max-w-none">
             <Picture name="kairui-author" widths={[480, 800]} width={800} height={1000} sizes="(min-width: 1024px) 240px, 240px"
-              alt="Kairui, founder of Astra AI Automation, in a navy suit with arms crossed against a brick wall" className="h-full w-full object-cover" />
+              alt="Kairui Bi, in a navy suit with arms crossed against a brick wall" className="h-full w-full object-cover" />
           </div>
           <p className="mt-4 text-sm font-semibold text-fg">Written by Kairui Bi</p>
-          <p className="mt-1 text-sm leading-relaxed text-muted">Founder of Astra AI Automation, based in Canada. I build booking, intake and follow-up automation for Canadian clinics.</p>
+          <p className="mt-1 text-sm leading-relaxed text-muted">Based in Canada. I build booking, intake and follow-up automation for Canadian clinics.</p>
           <div className="mt-4"><BookButton size="sm" /></div>
         </aside>
       </div>

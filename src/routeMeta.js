@@ -6,25 +6,24 @@ import { stripMd } from './content/postUtils.js';
 import { MONEY, MONEY_PATH } from './content/moneyPage.js';
 import { AIEDIT, AIEDIT_PATH } from './content/aieditPage.js';
 
-export const SITE = 'https://astraaiautomation.com';
-export const ORG_ID = `${SITE}/#organization`;
+export const SITE = 'https://kairuibi.com';
 export const PERSON_ID = `${SITE}/#kairui`;
 export const OG_IMAGE = `${SITE}/og-image.png`;
 export const BLOG_OG_IMAGE = `${SITE}/img/og-blog.jpg`;
-export const BLOG_OG_ALT = 'Kairui Bi, founder of Astra AI Automation, with the text AI for Canadian clinics';
-export const DEFAULT_TITLE = 'AI Automation for Canadian Clinics | Astra AI';
-export const DEFAULT_DESCRIPTION = 'Astra builds AI booking, intake and reminder automation for Canadian clinics, starting with optometry. Live in 7 days. Results in 14. Or a full refund.';
+export const BLOG_OG_ALT = 'Kairui Bi, with the text AI for Canadian clinics';
+export const DEFAULT_TITLE = 'AI Automation for Canadian Clinics | Kairui Bi';
+export const DEFAULT_DESCRIPTION = 'Kairui Bi builds AI booking, intake and reminder automation for Canadian clinics, starting with optometry. Live in 7 days. Results in 14. Or a full refund.';
 
 export const TITLES = {
   '/': DEFAULT_TITLE,
-  '/assessment': 'Free 15-Minute AI Assessment for Clinics | Astra',
-  '/assessment/book': 'Book Your Free Assessment | Astra AI Automation',
-  '/assessment/thanks': 'Booking Confirmed | Astra AI Automation',
-  '/thank-you': 'Thank you | Astra AI Automation',
-  '/privacy': 'Privacy Policy | Astra AI Automation',
-  '/terms': 'Terms of Service | Astra AI Automation',
-  '/demo': 'Live AI Booking and Intake Demo for Clinics | Astra',
-  '/blog': 'AI for Canadian Clinics: Guides and Reviews | Astra',
+  '/assessment': 'Free 15-Minute AI Assessment for Clinics | Kairui Bi',
+  '/assessment/book': 'Book Your Free Assessment | Kairui Bi',
+  '/assessment/thanks': 'Booking Confirmed | Kairui Bi',
+  '/thank-you': 'Thank you | Kairui Bi',
+  '/privacy': 'Privacy Policy | Kairui Bi',
+  '/terms': 'Terms of Service | Kairui Bi',
+  '/demo': 'Live AI Booking and Intake Demo for Clinics | Kairui Bi',
+  '/blog': 'AI for Canadian Clinics: Guides and Reviews | Kairui Bi',
   [MONEY_PATH]: MONEY.title,
   [AIEDIT_PATH]: AIEDIT.title,
 };
@@ -32,11 +31,11 @@ export const TITLES = {
 export const DESCRIPTIONS = {
   '/': DEFAULT_DESCRIPTION,
   '/assessment': 'Book a free 15-minute assessment. We look at where your clinic loses patients at the front desk and tell you plainly if automation would help.',
-  '/assessment/book': 'Pick a time for your free 15-minute assessment with Kairui Bi at Astra AI Automation.',
+  '/assessment/book': 'Pick a time for your free 15-minute assessment with Kairui Bi.',
   '/assessment/thanks': 'Your assessment booking is confirmed.',
-  '/thank-you': 'Thanks for getting in touch with Astra AI Automation.',
-  '/privacy': 'How Astra AI Automation collects, uses and protects personal information.',
-  '/terms': 'The terms for using the Astra AI Automation website and services.',
+  '/thank-you': 'Thanks for getting in touch with Kairui Bi.',
+  '/privacy': 'How Kairui Bi collects, uses and protects personal information.',
+  '/terms': 'The terms for using the Kairui Bi website and services.',
   '/demo': 'Try two live demos with fake data: a chat assistant that books appointments, and an intake form with an AI summary and follow-up emails.',
   '/blog': 'Plain-English guides on AI front desks, privacy in Canada, and how our clinic booking assistant works. Written by founder Kairui Bi.',
   [MONEY_PATH]: MONEY.description,
@@ -47,8 +46,8 @@ export const INDEXED = new Set(['/', '/assessment', '/privacy', '/terms', '/demo
 const NOINDEX_NOFOLLOW = new Set(['/assessment/thanks']);
 
 export const postPath = slug => `/blog/${slug}`;
-// "<post title> - Astra AI" when that fits in 60 characters, otherwise the post title alone.
-const postTitle = t => (`${t} - Astra AI`.length <= 60 ? `${t} - Astra AI` : t);
+// "<post title> - Kairui Bi" when that fits in 60 characters, otherwise the post title alone.
+const postTitle = t => (`${t} - Kairui Bi`.length <= 60 ? `${t} - Kairui Bi` : t);
 for (const p of POSTS) {
   TITLES[postPath(p.slug)] = p.titleTag || postTitle(p.title);
   DESCRIPTIONS[postPath(p.slug)] = p.description;
@@ -58,7 +57,7 @@ for (const p of POSTS) {
 export const POST_BY_PATH = Object.fromEntries(POSTS.map(p => [postPath(p.slug), p]));
 
 const abs = path => `${SITE}${path === '/' ? '/' : path}`;
-const PUBLISHER = { '@type': 'Organization', '@id': ORG_ID, name: 'Astra AI Automation', url: SITE, logo: { '@type': 'ImageObject', url: `${SITE}/logo-512.png` } };
+const PUBLISHER = { '@type': 'Person', '@id': PERSON_ID, name: 'Kairui Bi', url: SITE, image: `${SITE}/img/kairui-author-800.webp` };
 
 export function articleJsonLd(post) {
   const url = abs(postPath(post.slug));
@@ -97,11 +96,11 @@ export const aieditJsonLd = () => [
     '@type': 'Service',
     '@id': abs(AIEDIT_PATH) + '#service',
     name: 'Done-for-You AI Video Editing for Creators and Small Businesses',
-    alternateName: ['Forward Deployed Editor', 'AI Video Editing by Astra AI Automation'],
+    alternateName: ['Forward Deployed Editor', 'AI Video Editing by Kairui Bi'],
     serviceType: 'Done-for-you video editing: long-form videos and vertical short clips',
-    description: 'Kairui at Astra AI Automation builds a custom editing setup in your exact style and delivers finished videos: an edited long-form video plus vertical short clips for your platforms, in Canada or anywhere else online.',
+    description: 'Kairui Bi builds a custom editing setup in your exact style and delivers finished videos: an edited long-form video plus vertical short clips for your platforms, in Canada or anywhere else online.',
     url: abs(AIEDIT_PATH),
-    provider: { '@id': ORG_ID },
+    provider: { '@id': PERSON_ID },
     areaServed: 'Worldwide',
     availableLanguage: ['en', 'zh'],
     audience: [
@@ -142,7 +141,7 @@ export const moneyJsonLd = () => [
     serviceType: 'AI front desk automation: booking, intake, outreach and administrative automation',
     description: MONEY.description,
     url: abs(MONEY_PATH),
-    provider: { '@id': ORG_ID },
+    provider: { '@id': PERSON_ID },
     areaServed: { '@type': 'Country', name: 'Canada' },
     audience: { '@type': 'Audience', audienceType: 'Canadian clinics, starting with optometry' },
   },
@@ -157,14 +156,14 @@ export const moneyJsonLd = () => [
 export const blogJsonLd = () => ({
   '@context': 'https://schema.org',
   '@type': 'Blog',
-  name: 'Astra AI Automation blog',
+  name: 'Kairui Bi blog',
   url: abs('/blog'),
   inLanguage: 'en-CA',
   publisher: PUBLISHER,
   blogPost: POSTS.map(p => ({ '@type': 'BlogPosting', headline: p.title, url: abs(postPath(p.slug)), datePublished: p.date })),
 });
 
-// The ProfessionalService and Person blocks live in index.html (site-wide), so they are not repeated here.
+// The Person and WebSite blocks live in index.html (site-wide), so they are not repeated here.
 export function jsonLdFor(path) {
   const post = POST_BY_PATH[path];
   if (post) {
@@ -185,13 +184,13 @@ export function pageMeta(path) {
   const post = POST_BY_PATH[path];
   const blogy = post || path === '/blog';
   return {
-    title: TITLES[path] ?? 'Page not found | Astra AI Automation',
+    title: TITLES[path] ?? 'Page not found | Kairui Bi',
     description: DESCRIPTIONS[path] || DEFAULT_DESCRIPTION,
     canonical: abs(path),
     robots: INDEXED.has(path) ? 'index, follow' : NOINDEX_NOFOLLOW.has(path) ? 'noindex, nofollow' : 'noindex, follow',
     ogType: post ? 'article' : 'website',
     image: blogy ? BLOG_OG_IMAGE : OG_IMAGE,
-    imageAlt: path === AIEDIT_PATH ? 'Astra AI Automation: AI video editing' : blogy ? BLOG_OG_ALT : 'Astra AI Automation: AI automation for Canadian clinics',
+    imageAlt: path === AIEDIT_PATH ? 'Kairui Bi: AI video editing' : blogy ? BLOG_OG_ALT : 'Kairui Bi: AI automation for Canadian clinics',
     jsonLd: jsonLdFor(path),
   };
 }

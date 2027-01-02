@@ -25,7 +25,7 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <p className="border-t border-line px-5 py-6 text-center text-xs text-muted">© {new Date().getFullYear()} Astra AI Automation · Canada</p>
+      <p className="border-t border-line px-5 py-6 text-center text-xs text-muted">© {new Date().getFullYear()} Kairui Bi · Canada</p>
     </footer>
   );
 }

@@ -26,7 +26,7 @@ faq:
     a: "Not by itself. What matters is where patient data is stored and processed, and who is accountable. Ask, and get the answer in writing."
   - q: "What should a good AI agency refuse to do?"
     a: "Give medical advice, diagnose, or promise results it cannot measure. It should also refuse to take real patient data into a demo."
-  - q: "Is Astra the best AI agency for clinics?"
+  - q: "Are you the best AI agency for clinics?"
     a: "I can't honestly say that. I'm a small Canadian studio with working demos and a clear scope. Try them and compare against other options."
 ---
 # Best AI Receptionist or AI Agency for Medical Clinics in Canada? 10 Questions to Ask
@@ -35,7 +35,7 @@ There is no single best AI receptionist for every Canadian clinic. The best one 
 
 A ranked list will not know your phones, your software or your privacy needs. Put the same ten questions to every agency you consider, me included, and compare the answers. Below are the questions, plus how I answer them.
 
-I'm Kairui Bi, founder of Astra AI Automation in Canada. We build AI front-desk automation for Canadian clinics, starting with optometry. We are a small studio and we have no client case studies to show yet, so I will not pretend otherwise. What I can show is working demos and a clear scope.
+I'm Kairui Bi, based in Canada. We build AI front-desk automation for Canadian clinics, starting with optometry. We are a small studio and we have no client case studies to show yet, so I will not pretend otherwise. What I can show is working demos and a clear scope.
 
 ## Why a "best AI agency" list won't answer this
 
@@ -43,7 +43,7 @@ The pages that rank for this search are mostly company lists, software review si
 
 ## If you are comparing AI receptionists
 
-Start with our guide to [how to choose an AI receptionist for a Canadian clinic](/blog/how-to-choose-ai-receptionist-medical-clinic-canada), which covers privacy, clinical escalation, booking and setup. For family practices, see how an [AI receptionist for family doctors](/blog/ai-receptionist-for-doctors-family-clinics-canada) can support routine booking, intake and recall. Our guide to [AI phone calls for medical clinics](/blog/ai-phone-calls-medical-clinic-canada) explains how to handle calls after hours, and our [AI front desk for clinics](/ai-front-desk-for-clinics) page describes what Astra builds. When you compare options, ask separately about voice call answering and missed-call text-back, which are two separate services at Astra.
+Start with our guide to [how to choose an AI receptionist for a Canadian clinic](/blog/how-to-choose-ai-receptionist-medical-clinic-canada), which covers privacy, clinical escalation, booking and setup. For family practices, see how an [AI receptionist for family doctors](/blog/ai-receptionist-for-doctors-family-clinics-canada) can support routine booking, intake and recall. Our guide to [AI phone calls for medical clinics](/blog/ai-phone-calls-medical-clinic-canada) explains how to handle calls after hours, and our [AI front desk for clinics](/ai-front-desk-for-clinics) page describes what I build. When you compare options, ask separately about voice call answering and missed-call text-back, which are two separate services I offer.
 
 ## The 10 questions
 
@@ -77,11 +77,11 @@ Ask which numbers they track (answered enquiries, bookings, no-shows) and watch 
 
 ### 8. What is the guarantee and what are its conditions?
 
-Read the exact terms. Ours is: live in 7 days, results in 14, or a full refund. The conditions are on the [guarantee section of our home page](https://astraaiautomation.com/#guarantee). Ask every agency for theirs in writing.
+Read the exact terms. Ours is: live in 7 days, results in 14, or a full refund. The conditions are on the [guarantee section of our home page](https://kairuibi.com/#guarantee). Ask every agency for theirs in writing.
 
 ### 9. Who will I work with, and what happens if you disappear?
 
-At Astra it is me. That has an upside (you get the founder) and a risk (one person). Ask for documentation and for the workflow to be handed to you if you leave. I'd rather you own what I build.
+It is me. That has an upside (you work with me directly) and a risk (one person). Ask for documentation and for the workflow to be handed to you if you leave. I'd rather you own what I build.
 
 ### 10. What is your fit and what is not?
 
@@ -123,7 +123,7 @@ Not by itself. What matters is where patient data is stored and processed, and w
 
 Give medical advice, diagnose, or promise results it cannot measure. It should also refuse to take real patient data into a demo.
 
-### Is Astra the best AI agency for clinics?
+### Are you the best AI agency for clinics?
 
 I can't honestly say that. I'm a small Canadian studio with working demos and a clear scope. Try them and compare against other options.
 
@@ -131,4 +131,4 @@ I can't honestly say that. I'm a small Canadian studio with working demos and a 
 
 Run these ten questions past me. [Book a free 15-minute assessment](/assessment/book) and bring the list. I would rather you choose with clear eyes than sign with a list-topper. Or [try the demos](/demo) first.
 
-For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).
+For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).

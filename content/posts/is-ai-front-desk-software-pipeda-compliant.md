@@ -31,7 +31,7 @@ faq:
 
 **The short answer:** no software is "PIPEDA compliant" by itself. The law applies to organizations and to how they collect, use, disclose and protect personal information, so a clinic that adds an AI tool stays responsible for what happens to patient information. A badge on a vendor's website is not an answer. A written description of what the tool collects, where the data goes, who can see it and how long it is kept is.
 
-I'm Kairui Bi, founder of Astra AI Automation in Canada. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer or a privacy officer. This is plain-language orientation, not legal advice, so confirm your own situation with your regulator's guidance or an advisor.
+I'm Kairui Bi, based in Canada. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer or a privacy officer. This is plain-language orientation, not legal advice, so confirm your own situation with your regulator's guidance or an advisor.
 
 ## First, which law applies to your clinic?
 
@@ -138,4 +138,4 @@ Where data is stored and processed, which sub-processors and AI models see it, w
 
 If you are weighing an AI front desk and want to go through these questions for your clinic, I offer a free 15-minute assessment. I will tell you plainly whether automation is a fit. [Book a free 15-minute assessment](/assessment/book).
 
-For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).
+For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).

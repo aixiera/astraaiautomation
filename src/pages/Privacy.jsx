@@ -2,7 +2,7 @@ import LegalLayout from './LegalLayout.jsx';
 import { CONTACT_EMAIL } from '../config.js';
 
 const S = [
-  { h: 'Who we are', p: ['Astra AI Automation (“Astra”, “we”, “us”) is a Canadian business that designs and implements automation for clinics in Canada. We are responsible for personal information under our control and are accountable for compliance with this policy.'] },
+  { h: 'Who we are', p: ['Kairui Bi (“I”, “we”, “us”) designs and implements automation for clinics in Canada. I am responsible for personal information under my control and accountable for compliance with this policy.'] },
   { h: 'Laws we follow', p: ['We handle personal information in line with the federal Personal Information Protection and Electronic Documents Act (PIPEDA) and applicable Canadian privacy law. Commercial electronic messages follow Canada’s Anti-Spam Legislation (CASL). If we reach visitors in Quebec, we also follow Quebec’s Law 25.'] },
   { h: 'What we collect', p: ['Information you give us: your name, clinic name, work email, phone number, province, clinic type, role, number of locations, software used and the details you share about your workflows.', 'Ad and visit data: the ad or campaign that brought you here (UTM parameters, ad IDs, Meta click ID) and, only if you accept tracking, Meta browser identifiers.', 'Limited technical data: IP address, browser and device type, pages visited and referring page, processed by our hosting and form providers for security and diagnostics.', 'Please do not send patient health information, passwords or payment card details through this website.'] },
   { h: 'How we use it', p: [['To reply to your request and arrange a free assessment', 'To prepare proposals, deliver agreed services and send invoices', 'To keep the website secure and working', 'To keep business records required by law'], 'We do not sell personal information, and we do not use client data to train public AI models.'] },
@@ -19,5 +19,5 @@ const S = [
 ];
 
 export default function Privacy() {
-  return <LegalLayout title="Privacy policy" updated="December 8, 2026" intro="This policy explains how Astra AI Automation collects, uses and protects personal information when you visit astraaiautomation.com, complete our assessment survey, contact us, book an assessment or work with us." sections={S} />;
+  return <LegalLayout title="Privacy policy" updated="December 8, 2026" intro="This policy explains how Kairui Bi collects, uses and protects personal information when you visit kairuibi.com, complete our assessment survey, contact us, book an assessment or work with us." sections={S} />;
 }

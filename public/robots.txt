@@ -5,4 +5,4 @@ Disallow: /assessment/book
 Disallow: /assessment/thanks
 Disallow: /thank-you
 
-Sitemap: https://astraaiautomation.com/sitemap.xml
+Sitemap: https://kairuibi.com/sitemap.xml

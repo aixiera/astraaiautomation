@@ -14,7 +14,7 @@ export const BOOKING_URL = import.meta.env.VITE_GOOGLE_CALENDAR_BOOKING_URL || D
 export const BOOKING_EMBED_URL = import.meta.env.VITE_GOOGLE_CALENDAR_EMBED_URL || DEFAULT_BOOKING_EMBED_URL;
 
 // Public contact address shown on the site (footer, contact section, legal pages, mailto links).
-export const CONTACT_EMAIL = 'kairui@astraaiautomation.com';
+export const CONTACT_EMAIL = 'mbzhaoshengxi@gmail.com';
 
 // Contact + survey notification emails go through FormSubmit. The first
 // submission triggers an activation email to FORMSUBMIT_EMAIL (click once).

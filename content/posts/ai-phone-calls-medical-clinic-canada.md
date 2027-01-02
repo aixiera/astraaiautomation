@@ -26,7 +26,7 @@ faq:
     a: "Not all, and it shouldn't. Routine, rule-based requests can be automated. Clinical questions, urgent symptoms and upset patients should reach a person."
   - q: "What is the difference between an AI answering service and an AI receptionist?"
     a: "The labels overlap. An answering service takes messages. A receptionist-style tool also books, reschedules and sends confirmations. Check what each product actually does."
-  - q: "Does Astra build a voice agent that answers the phone?"
+  - q: "Do you build a voice agent that answers the phone?"
     a: "Voice call answering is a separate service from missed-call text-back and chat booking. The live demos are chat only, and I don't have voice results to publish. If you want a voice agent, ask in the assessment how it would be scoped for your clinic, and I will say plainly what is realistic."
   - q: "What happens to urgent calls after hours?"
     a: "Any automated tool should tell people to call emergency services (911) for emergencies and give your clinic's urgent instructions. Do not let a bot judge urgency alone."
@@ -35,7 +35,7 @@ faq:
 
 **The short answer:** a medical answering service takes the calls your clinic can't pick up, after hours or when the front desk is busy, and passes on a message or a booking request. Clinics in Canada can choose a traditional human answering service, an AI answering service, missed-call text-back, or a chat booking assistant. They solve different problems, and the right mix depends on how many calls you miss and when. Clinical questions, urgent symptoms and upset callers should always reach a person.
 
-I'm Kairui Bi, founder of Astra AI Automation. I build front-desk automation for Canadian clinics, starting with optometry. I'll say upfront what I build and what I don't, because this search term attracts a lot of overblown claims.
+I'm Kairui Bi. I build front-desk automation for Canadian clinics, starting with optometry. I'll say upfront what I build and what I don't, because this search term attracts a lot of overblown claims.
 
 ## What I mean by "take over phone calls"
 
@@ -145,7 +145,7 @@ Not all, and it shouldn't. Routine, rule-based requests can be automated. Clinic
 
 The labels overlap. An answering service takes messages. A receptionist-style tool also books, reschedules and sends confirmations. Check what each product actually does.
 
-### Does Astra build a voice agent that answers the phone?
+### Do you build a voice agent that answers the phone?
 
 Voice call answering is a separate service from missed-call text-back and chat booking. The live demos are chat only, and I don't have voice results to publish. If you want a voice agent, ask in the assessment how it would be scoped for your clinic, and I will say plainly what is realistic.
 
@@ -157,4 +157,4 @@ Any automated tool should tell people to call emergency services (911) for emerg
 
 [Try the booking demo](/demo) with fake data, then [book a free 15-minute assessment](/assessment/book). I will tell you plainly whether your phones are a good fit for automation.
 
-For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).
+For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).

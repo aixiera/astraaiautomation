@@ -25,14 +25,14 @@ faq:
   - q: "Do I need to replace my clinic's existing software to add an AI receptionist?"
     a: "No. You can start by connecting an AI receptionist to your clinic's FAQ, appointment booking rules, and intake workflow without replacing your core practice management or EMR system."
   - q: "How long does it take to set up an AI receptionist for a clinic?"
-    a: "With Astra AI Automation, most clinics go live in 7 days once we map your clinic's FAQ, appointment types, and escalation rules, and test the workflow before it speaks to patients."
+    a: "With me, most clinics go live in 7 days once we map your clinic's FAQ, appointment types, and escalation rules, and test the workflow before it speaks to patients."
 ---
 # How to choose an AI receptionist for a medical clinic in Canada
 
 
 **The short answer:** To choose the best AI receptionist for a medical clinic in Canada, evaluate seven essentials: (1) Canadian privacy alignment (PIPEDA and applicable provincial health privacy laws, not US-only HIPAA claims), (2) strict clinical boundaries so urgent symptoms and medical advice always escalate to humans, (3) 24/7 missed-call and after-hours handling, (4) real appointment booking and intake workflows that fit your existing calendar or clinic process, (5) transparent human handoff when a caller asks for staff, (6) fast setup without forcing a software rip-and-replace, and (7) clear terms with a live demo you can test yourself before committing.
 
-I'm Kairui Bi, founder of Astra AI Automation. Most "best AI receptionist" lists online are written for US clinics or rank vendors without showing how they actually handle Canadian privacy rules and clinic workflows. This guide gives Canadian clinic owners and practice managers a plain, practical checklist to compare your options—including when an AI receptionist is the right fit and when it isn't.
+I'm Kairui Bi. Most "best AI receptionist" lists online are written for US clinics or rank vendors without showing how they actually handle Canadian privacy rules and clinic workflows. This guide gives Canadian clinic owners and practice managers a plain, practical checklist to compare your options—including when an AI receptionist is the right fit and when it isn't.
 
 ## Comparing your front-desk coverage options
 
@@ -75,8 +75,8 @@ Different Canadian clinics have very different front-desk workflows. An optometr
 ### 7. Testable proof, setup speed, and clear terms
 Never buy from a slide deck alone. Ask to test a working booking and intake flow yourself before signing, confirm whether you have to replace your existing clinic software (you shouldn't have to), and get setup timelines and refund or cancellation terms in writing.
 
-## How Astra AI Automation approaches this
+## How I approach this
 
-At Astra AI Automation, we build custom [AI receptionist for clinics](/ai-front-desk-for-clinics) setups for Canadian clinics without forcing you to rip out your existing tools. You can try our booking and intake workflow yourself right now on our [interactive demo page](/demo) (using sample data). Most clinics go live in 7 days, backed by our guarantee: Live in 7 days. Results in 14. Or a full refund. (Terms apply.) Pricing is tailored to your clinic's setup and shared on a free 15-minute call.
+I build custom [AI receptionist for clinics](/ai-front-desk-for-clinics) setups for Canadian clinics without forcing you to rip out your existing tools. You can try our booking and intake workflow yourself right now on our [interactive demo page](/demo) (using sample data). Most clinics go live in 7 days, backed by our guarantee: Live in 7 days. Results in 14. Or a full refund. (Terms apply.) Pricing is tailored to your clinic's setup and shared on a free 15-minute call.
 
 If you want to walk through how an AI receptionist would fit your clinic's calls, booking rules, and privacy boundaries, [book a free 15-minute consultation](/assessment).

@@ -97,7 +97,7 @@ export default function IntakeForm() {
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" value={a.website} onChange={e => set('website')(e.target.value)} />
       <label className="mt-4 flex items-start gap-3 text-xs leading-relaxed text-muted">
         <input type="checkbox" required checked={a.contactConsent} onChange={e => set('contactConsent')(e.target.checked)} className="mt-0.5 size-4 shrink-0 accent-[#6e9dc0]" />
-        <span>I agree to be contacted by Astra AI Automation by email, text and phone about my assessment. I can unsubscribe at any time. <a href="/privacy" target="_blank" rel="noopener" className="text-accent-strong underline">Privacy policy</a></span>
+        <span>I agree to be contacted by Kairui Bi by email, text and phone about my assessment. I can unsubscribe at any time. <a href="/privacy" target="_blank" rel="noopener" className="text-accent-strong underline">Privacy policy</a></span>
       </label>
       <button type="submit" disabled={sending} className="mt-5 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full border border-accent/60 bg-accent/10 px-6 text-sm font-semibold text-fg transition hover:bg-accent/20 disabled:opacity-60">
         {sending ? <><Loader2 className="size-4 animate-spin" aria-hidden="true" />Sending{'\u2026'}</> : 'Send my answers'}

@@ -87,7 +87,7 @@ This checklist borrows the structure of the OIPC BC's [guidance on AI scribes](h
 - [ ] **"Compliant" claims.** The guidance warns not to take a vendor's word that it is compliant, noting there is no accreditation program in Canada that approves such claims. A badge saying "PIPEDA compliant" is not an answer. A written description of the data flow is.
 - [ ] **Cross-border flows.** The guidance notes that PIPA still applies if data leaves BC. If something leaves Canada, know where and why.
 
-This is why I don't describe Astra's work as "PIPEDA compliant". I describe how it handles data and let you judge.
+This is why I don't describe my work as "PIPEDA compliant". I describe how it handles data and let you judge.
 
 ## Step 4: Pilot, measure, then expand
 
@@ -137,4 +137,4 @@ Sometimes, if you choose tools and hosting that support it, and ask each vendor 
 
 If you'd like to talk through which front-desk job to automate first, [book a free 15-minute assessment](/assessment/book). Or [try the two live demos](/demo) and see what a first job looks like. For the bigger picture on picking a partner, read [how to choose an AI agency for a clinic](/blog/best-ai-agency-medical-clinics-canada).
 
-For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).
+For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics).

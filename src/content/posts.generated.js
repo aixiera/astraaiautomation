@@ -234,7 +234,7 @@ export const MD_POSTS = [
         "p": "**The short answer:** recall is the quiet engine of an optometry practice. The patients on your overdue list already know you, already have a file, and are usually one clear message away from booking. Software can find who is due, send a short text with a booking link, stop when the patient books and hand every reply to your team. The hard parts are not technical. They are choosing the right interval, having a valid consent basis, and keeping the message free of health details."
       },
       {
-        "p": "I'm Kairui Bi, founder of Astra AI Automation in Canada. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer, so treat the consent and privacy points below as orientation and confirm them with your own advisor."
+        "p": "I'm Kairui Bi, based in Canada. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer, so treat the consent and privacy points below as orientation and confirm them with your own advisor."
       },
       {
         "h2": "What recall is, and what it is not"
@@ -386,7 +386,7 @@ export const MD_POSTS = [
         "p": "If you would like a second pair of eyes on how recall could work at your clinic, I offer a free 15-minute assessment. I will tell you plainly whether automation would help. [Book a free 15-minute assessment](/assessment/book), or [try the live demos first](/demo)."
       },
       {
-        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
+        "p": "For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",
@@ -434,7 +434,7 @@ export const MD_POSTS = [
         "p": "**The short answer:** a medical answering service takes the calls your clinic can't pick up, after hours or when the front desk is busy, and passes on a message or a booking request. Clinics in Canada can choose a traditional human answering service, an AI answering service, missed-call text-back, or a chat booking assistant. They solve different problems, and the right mix depends on how many calls you miss and when. Clinical questions, urgent symptoms and upset callers should always reach a person."
       },
       {
-        "p": "I'm Kairui Bi, founder of Astra AI Automation. I build front-desk automation for Canadian clinics, starting with optometry. I'll say upfront what I build and what I don't, because this search term attracts a lot of overblown claims."
+        "p": "I'm Kairui Bi. I build front-desk automation for Canadian clinics, starting with optometry. I'll say upfront what I build and what I don't, because this search term attracts a lot of overblown claims."
       },
       {
         "h2": "What I mean by \"take over phone calls\""
@@ -611,7 +611,7 @@ export const MD_POSTS = [
         "p": "[Try the booking demo](/demo) with fake data, then [book a free 15-minute assessment](/assessment/book). I will tell you plainly whether your phones are a good fit for automation."
       },
       {
-        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
+        "p": "For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",
@@ -640,7 +640,7 @@ export const MD_POSTS = [
         "a": "The labels overlap. An answering service takes messages. A receptionist-style tool also books, reschedules and sends confirmations. Check what each product actually does."
       },
       {
-        "q": "Does Astra build a voice agent that answers the phone?",
+        "q": "Do you build a voice agent that answers the phone?",
         "a": "Voice call answering is a separate service from missed-call text-back and chat booking. The live demos are chat only, and I don't have voice results to publish. If you want a voice agent, ask in the assessment how it would be scoped for your clinic, and I will say plainly what is realistic."
       },
       {
@@ -666,10 +666,10 @@ export const MD_POSTS = [
         "p": "This guide explains how an AI receptionist for Chinese medicine clinics can help with routine front-desk work in Canada."
       },
       {
-        "p": "**The short answer:** an AI receptionist for a Chinese medicine or acupuncture clinic handles the repetitive front-desk work. It answers routine booking questions day or night, books acupuncture sessions, herbal consultations and follow-ups, texts back missed calls, sends intake forms before a first visit, and reminds patients on an ongoing treatment plan when their next visit is due. It does not assess patients. Questions about symptoms, pulse or tongue findings, herbal formulas, and anything urgent stay with the practitioner and staff. Astra AI Automation builds and sets this up for clinics across Canada."
+        "p": "**The short answer:** an AI receptionist for a Chinese medicine or acupuncture clinic handles the repetitive front-desk work. It answers routine booking questions day or night, books acupuncture sessions, herbal consultations and follow-ups, texts back missed calls, sends intake forms before a first visit, and reminds patients on an ongoing treatment plan when their next visit is due. It does not assess patients. Questions about symptoms, pulse or tongue findings, herbal formulas, and anything urgent stay with the practitioner and staff. I build and set this up for clinics across Canada."
       },
       {
-        "p": "I'm Kairui Bi, founder of Astra AI Automation. I build front-desk automation for Canadian clinics, starting with optometry, and I'm upfront that Astra has no Chinese medicine clients or case studies yet. Below is how I would set this up for a TCM or acupuncture clinic, and what I would leave to people."
+        "p": "I'm Kairui Bi. I build front-desk automation for Canadian clinics, starting with optometry, and I'm upfront that I have no Chinese medicine clients or case studies yet. Below is how I would set this up for a TCM or acupuncture clinic, and what I would leave to people."
       },
       {
         "h2": "What an AI receptionist can take over in a TCM or acupuncture clinic"
@@ -748,7 +748,7 @@ export const MD_POSTS = [
         "h2": "Phone calls: voice answering is separate"
       },
       {
-        "p": "\"AI receptionist\" can mean different things. Astra's booking assistant and missed-call text-back are text-based. Answering phone calls by voice is a separate service, scoped separately. I explain the difference in [medical answering service and after-hours calls](/blog/ai-phone-calls-medical-clinic-canada)."
+        "p": "\"AI receptionist\" can mean different things. My booking assistant and missed-call text-back are text-based. Answering phone calls by voice is a separate service, scoped separately. I explain the difference in [medical answering service and after-hours calls](/blog/ai-phone-calls-medical-clinic-canada)."
       },
       {
         "p": "The live demos on [/demo](/demo) use fake data and a fictional clinic. They show the chat booking assistant and the intake form with an AI summary only. They do not answer phone calls by voice and they do not show texting."
@@ -760,7 +760,7 @@ export const MD_POSTS = [
         "p": "Patient health information is sensitive. Private-sector clinics in Canada are generally covered by PIPEDA or by applicable Canadian provincial health and privacy laws, depending on where they operate. No software is PIPEDA compliant on its own. It depends on consent, how your clinic uses it and what the vendor does with data."
       },
       {
-        "p": "With Astra, your clinic owns its data, and we never resell or reuse it. We agree with each clinic how information is handled and where it is stored before we start. Read [what to check about PIPEDA for AI front desk software](/blog/is-ai-front-desk-software-pipeda-compliant). This is general information, not legal advice."
+        "p": "With me, your clinic owns its data, and I never resell or reuse it. We agree with each clinic how information is handled and where it is stored before we start. Read [what to check about PIPEDA for AI front desk software](/blog/is-ai-front-desk-software-pipeda-compliant). This is general information, not legal advice."
       },
       {
         "h2": "Cost and setup"
@@ -778,7 +778,7 @@ export const MD_POSTS = [
         "p": "[Try the live demos](/demo) with fake data, or [book a free 15-minute assessment](/assessment). I'll look at where your front desk loses time and tell you plainly whether automation fits your clinic."
       },
       {
-        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
+        "p": "For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",
@@ -929,7 +929,7 @@ export const MD_POSTS = [
         "p": "If you are comparing vendors across Canada, our guide on [how to choose an AI receptionist for a medical clinic in Canada](/blog/how-to-choose-ai-receptionist-medical-clinic-canada) breaks down what to check before signing up."
       },
       {
-        "p": "Want to see what can be automated safely in your own practice? [Book a free 15-minute clinic automation assessment](/assessment) with Astra AI Automation to map your call volume, booking rules, and escalation paths."
+        "p": "Want to see what can be automated safely in your own practice? [Book a free 15-minute clinic automation assessment](/assessment) with me to map your call volume, booking rules, and escalation paths."
       }
     ],
     "author": "Kairui Bi",
@@ -974,10 +974,10 @@ export const MD_POSTS = [
     ],
     "body": [
       {
-        "p": "**The short answer:** An AI receptionist for an optometry clinic handles repetitive front-desk work around the clock. It answers routine clinic questions, books comprehensive eye exams and contact lens fittings, texts back missed calls when staff are busy with patients in the dispensary, sends digital intake forms before an appointment, and reminds patients when their next eye exam is due. It does not give medical or optometric advice. Urgent eye symptoms, prescription questions, and clinical triage stay with your optometrists and trained staff. Astra AI Automation builds and sets up these systems for optometry clinics across Canada."
+        "p": "**The short answer:** An AI receptionist for an optometry clinic handles repetitive front-desk work around the clock. It answers routine clinic questions, books comprehensive eye exams and contact lens fittings, texts back missed calls when staff are busy with patients in the dispensary, sends digital intake forms before an appointment, and reminds patients when their next eye exam is due. It does not give medical or optometric advice. Urgent eye symptoms, prescription questions, and clinical triage stay with your optometrists and trained staff. I build and set up these systems for optometry clinics across Canada."
       },
       {
-        "p": "I'm Kairui Bi, founder of Astra AI Automation. Optometry clinics are where we focus first because a small optometry front desk juggles three jobs at once: answering phones, checking patients in and out, and helping people choose frames or pick up contact lenses. When two patients stand at the counter and the phone rings, something has to wait—and missed calls often mean patients book elsewhere."
+        "p": "I'm Kairui Bi. Optometry clinics are where we focus first because a small optometry front desk juggles three jobs at once: answering phones, checking patients in and out, and helping people choose frames or pick up contact lenses. When two patients stand at the counter and the phone rings, something has to wait—and missed calls often mean patients book elsewhere."
       },
       {
         "h2": "What an AI receptionist handles for an optometry clinic"
@@ -1079,7 +1079,7 @@ export const MD_POSTS = [
         "p": "A ranked list will not know your phones, your software or your privacy needs. Put the same ten questions to every agency you consider, me included, and compare the answers. Below are the questions, plus how I answer them."
       },
       {
-        "p": "I'm Kairui Bi, founder of Astra AI Automation in Canada. We build AI front-desk automation for Canadian clinics, starting with optometry. We are a small studio and we have no client case studies to show yet, so I will not pretend otherwise. What I can show is working demos and a clear scope."
+        "p": "I'm Kairui Bi, based in Canada. We build AI front-desk automation for Canadian clinics, starting with optometry. We are a small studio and we have no client case studies to show yet, so I will not pretend otherwise. What I can show is working demos and a clear scope."
       },
       {
         "h2": "Why a \"best AI agency\" list won't answer this"
@@ -1091,7 +1091,7 @@ export const MD_POSTS = [
         "h2": "If you are comparing AI receptionists"
       },
       {
-        "p": "Start with our guide to [how to choose an AI receptionist for a Canadian clinic](/blog/how-to-choose-ai-receptionist-medical-clinic-canada), which covers privacy, clinical escalation, booking and setup. For family practices, see how an [AI receptionist for family doctors](/blog/ai-receptionist-for-doctors-family-clinics-canada) can support routine booking, intake and recall. Our guide to [AI phone calls for medical clinics](/blog/ai-phone-calls-medical-clinic-canada) explains how to handle calls after hours, and our [AI front desk for clinics](/ai-front-desk-for-clinics) page describes what Astra builds. When you compare options, ask separately about voice call answering and missed-call text-back, which are two separate services at Astra."
+        "p": "Start with our guide to [how to choose an AI receptionist for a Canadian clinic](/blog/how-to-choose-ai-receptionist-medical-clinic-canada), which covers privacy, clinical escalation, booking and setup. For family practices, see how an [AI receptionist for family doctors](/blog/ai-receptionist-for-doctors-family-clinics-canada) can support routine booking, intake and recall. Our guide to [AI phone calls for medical clinics](/blog/ai-phone-calls-medical-clinic-canada) explains how to handle calls after hours, and our [AI front desk for clinics](/ai-front-desk-for-clinics) page describes what I build. When you compare options, ask separately about voice call answering and missed-call text-back, which are two separate services I offer."
       },
       {
         "h2": "The 10 questions"
@@ -1148,7 +1148,7 @@ export const MD_POSTS = [
         "h3": "9. Who will I work with, and what happens if you disappear?"
       },
       {
-        "p": "At Astra it is me. That has an upside (you get the founder) and a risk (one person). Ask for documentation and for the workflow to be handed to you if you leave. I'd rather you own what I build."
+        "p": "It is me. That has an upside (you work with me directly) and a risk (one person). Ask for documentation and for the workflow to be handed to you if you leave. I'd rather you own what I build."
       },
       {
         "h3": "10. What is your fit and what is not?"
@@ -1218,7 +1218,7 @@ export const MD_POSTS = [
         "p": "Run these ten questions past me. [Book a free 15-minute assessment](/assessment/book) and bring the list. I would rather you choose with clear eyes than sign with a list-topper. Or [try the demos](/demo) first."
       },
       {
-        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
+        "p": "For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",
@@ -1245,7 +1245,7 @@ export const MD_POSTS = [
         "a": "Give medical advice, diagnose, or promise results it cannot measure. It should also refuse to take real patient data into a demo."
       },
       {
-        "q": "Is Astra the best AI agency for clinics?",
+        "q": "Are you the best AI agency for clinics?",
         "a": "I can't honestly say that. I'm a small Canadian studio with working demos and a clear scope. Try them and compare against other options."
       }
     ]
@@ -1271,7 +1271,7 @@ export const MD_POSTS = [
         "p": "**The short answer:** before you spend more on ads or social posts, check how many of the people who already contact your clinic actually end up booked. In the clinic workflows I design for, the cheapest new patients are usually the ones already knocking: a phone call that went to voicemail, a website form nobody answered until the next afternoon, a patient who asked about an appointment and never heard back. Fix that leak first, then widen the funnel."
       },
       {
-        "p": "I'm Kairui Bi, founder of Astra AI Automation in Canada. I build booking, intake and follow-up automation for Canadian clinics, starting with optometry. So I look at this problem from the \"what happens after someone reaches out\" side. I'm not a marketing agency. I don't run ads or sell leads, and I'll say where an agency or your own team does better than I do. My lane is making sure the patients you already attract don't slip away."
+        "p": "I'm Kairui Bi, based in Canada. I build booking, intake and follow-up automation for Canadian clinics, starting with optometry. So I look at this problem from the \"what happens after someone reaches out\" side. I'm not a marketing agency. I don't run ads or sell leads, and I'll say where an agency or your own team does better than I do. My lane is making sure the patients you already attract don't slip away."
       },
       {
         "h2": "Step 1: Measure the funnel you already have"
@@ -1384,7 +1384,7 @@ export const MD_POSTS = [
         "p": "If you'd like a second pair of eyes on your funnel, I offer a free 15-minute assessment. We look at where enquiries drop off and I tell you plainly whether automation would help or not. [Book a free 15-minute assessment](/assessment/book), or [try the live demos first](/demo)."
       },
       {
-        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
+        "p": "For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",
@@ -1428,7 +1428,7 @@ export const MD_POSTS = [
         "p": "**The short answer:** An automated booking assistant for clinics is a 24/7 AI workflow that answers patient questions from approved clinic FAQs and checks availability, books, reschedules, or cancels appointments directly on the clinic calendar. Ours runs on n8n: a chat widget passes each message to an AI agent restricted to calendar tools, sends a confirmation email and staff notice, logs the chat to a spreadsheet, and falls back to a second AI model if the primary model fails. Both live demos use fake data only."
       },
       {
-        "p": "I'm Kairui Bi, the founder of Astra AI Automation in Canada. This is a first-person review of what I built and why, with its limits. Nothing here is a claim about results at a clinic, because there are none yet. You can try both demos on [/demo](/demo)."
+        "p": "I'm Kairui Bi, based in Canada. This is a first-person review of what I built and why, with its limits. Nothing here is a claim about results at a clinic, because there are none yet. You can try both demos on [/demo](/demo)."
       },
       {
         "h2": "The two demos at a glance"
@@ -1565,7 +1565,7 @@ export const MD_POSTS = [
         "p": "[Open the live demos](/demo) and try to break them. If you would like to see how this would map onto your clinic, [book a free 15-minute assessment](/assessment/book)."
       },
       {
-        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
+        "p": "For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",
@@ -1615,7 +1615,7 @@ export const MD_POSTS = [
         "p": "**The short answer:** To choose the best AI receptionist for a medical clinic in Canada, evaluate seven essentials: (1) Canadian privacy alignment (PIPEDA and applicable provincial health privacy laws, not US-only HIPAA claims), (2) strict clinical boundaries so urgent symptoms and medical advice always escalate to humans, (3) 24/7 missed-call and after-hours handling, (4) real appointment booking and intake workflows that fit your existing calendar or clinic process, (5) transparent human handoff when a caller asks for staff, (6) fast setup without forcing a software rip-and-replace, and (7) clear terms with a live demo you can test yourself before committing."
       },
       {
-        "p": "I'm Kairui Bi, founder of Astra AI Automation. Most \"best AI receptionist\" lists online are written for US clinics or rank vendors without showing how they actually handle Canadian privacy rules and clinic workflows. This guide gives Canadian clinic owners and practice managers a plain, practical checklist to compare your options—including when an AI receptionist is the right fit and when it isn't."
+        "p": "I'm Kairui Bi. Most \"best AI receptionist\" lists online are written for US clinics or rank vendors without showing how they actually handle Canadian privacy rules and clinic workflows. This guide gives Canadian clinic owners and practice managers a plain, practical checklist to compare your options—including when an AI receptionist is the right fit and when it isn't."
       },
       {
         "h2": "Comparing your front-desk coverage options"
@@ -1718,10 +1718,10 @@ export const MD_POSTS = [
         "p": "Never buy from a slide deck alone. Ask to test a working booking and intake flow yourself before signing, confirm whether you have to replace your existing clinic software (you shouldn't have to), and get setup timelines and refund or cancellation terms in writing."
       },
       {
-        "h2": "How Astra AI Automation approaches this"
+        "h2": "How I approach this"
       },
       {
-        "p": "At Astra AI Automation, we build custom [AI receptionist for clinics](/ai-front-desk-for-clinics) setups for Canadian clinics without forcing you to rip out your existing tools. You can try our booking and intake workflow yourself right now on our [interactive demo page](/demo) (using sample data). Most clinics go live in 7 days, backed by our guarantee: Live in 7 days. Results in 14. Or a full refund. (Terms apply.) Pricing is tailored to your clinic's setup and shared on a free 15-minute call."
+        "p": "I build custom [AI receptionist for clinics](/ai-front-desk-for-clinics) setups for Canadian clinics without forcing you to rip out your existing tools. You can try our booking and intake workflow yourself right now on our [interactive demo page](/demo) (using sample data). Most clinics go live in 7 days, backed by our guarantee: Live in 7 days. Results in 14. Or a full refund. (Terms apply.) Pricing is tailored to your clinic's setup and shared on a free 15-minute call."
       },
       {
         "p": "If you want to walk through how an AI receptionist would fit your clinic's calls, booking rules, and privacy boundaries, [book a free 15-minute consultation](/assessment)."
@@ -1751,7 +1751,7 @@ export const MD_POSTS = [
       },
       {
         "q": "How long does it take to set up an AI receptionist for a clinic?",
-        "a": "With Astra AI Automation, most clinics go live in 7 days once we map your clinic's FAQ, appointment types, and escalation rules, and test the workflow before it speaks to patients."
+        "a": "With me, most clinics go live in 7 days once we map your clinic's FAQ, appointment types, and escalation rules, and test the workflow before it speaks to patients."
       }
     ]
   },
@@ -1862,7 +1862,7 @@ export const MD_POSTS = [
         ]
       },
       {
-        "p": "This is why I don't describe Astra's work as \"PIPEDA compliant\". I describe how it handles data and let you judge."
+        "p": "This is why I don't describe my work as \"PIPEDA compliant\". I describe how it handles data and let you judge."
       },
       {
         "h2": "Step 4: Pilot, measure, then expand"
@@ -1927,7 +1927,7 @@ export const MD_POSTS = [
         "p": "If you'd like to talk through which front-desk job to automate first, [book a free 15-minute assessment](/assessment/book). Or [try the two live demos](/demo) and see what a first job looks like. For the bigger picture on picking a partner, read [how to choose an AI agency for a clinic](/blog/best-ai-agency-medical-clinics-canada)."
       },
       {
-        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
+        "p": "For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",
@@ -1971,7 +1971,7 @@ export const MD_POSTS = [
         "p": "**The short answer:** no software is \"PIPEDA compliant\" by itself. The law applies to organizations and to how they collect, use, disclose and protect personal information, so a clinic that adds an AI tool stays responsible for what happens to patient information. A badge on a vendor's website is not an answer. A written description of what the tool collects, where the data goes, who can see it and how long it is kept is."
       },
       {
-        "p": "I'm Kairui Bi, founder of Astra AI Automation in Canada. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer or a privacy officer. This is plain-language orientation, not legal advice, so confirm your own situation with your regulator's guidance or an advisor."
+        "p": "I'm Kairui Bi, based in Canada. I build front-desk automation for Canadian clinics, starting with optometry. I am a builder and not a lawyer or a privacy officer. This is plain-language orientation, not legal advice, so confirm your own situation with your regulator's guidance or an advisor."
       },
       {
         "h2": "First, which law applies to your clinic?"
@@ -2127,7 +2127,7 @@ export const MD_POSTS = [
         "p": "If you are weighing an AI front desk and want to go through these questions for your clinic, I offer a free 15-minute assessment. I will tell you plainly whether automation is a fit. [Book a free 15-minute assessment](/assessment/book)."
       },
       {
-        "p": "For the full picture of what Astra builds, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
+        "p": "For the full picture of what I build, see [AI front desk for clinics in Canada](/ai-front-desk-for-clinics)."
       }
     ],
     "author": "Kairui Bi",

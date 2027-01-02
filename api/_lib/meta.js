@@ -67,7 +67,7 @@ export async function sendCapi({ eventName, eventId, url, email, phone, firstNam
   }
 }
 
-const DEFAULT_ORIGINS = ['https://astraaiautomation.com', 'https://www.astraaiautomation.com'];
+const DEFAULT_ORIGINS = ['https://kairuibi.com', 'https://www.kairuibi.com', 'https://astraaiautomation.com', 'https://www.astraaiautomation.com'];
 export function originAllowed(request) {
   const origin = request.headers.get('origin');
   if (!origin) return true; // sendBeacon may omit it; payload is still validated
@@ -75,7 +75,7 @@ export function originAllowed(request) {
     const { hostname, protocol } = new URL(origin);
     const extra = (process.env.SITE_ORIGINS || '').split(',').map(s => s.trim()).filter(Boolean);
     if ([...DEFAULT_ORIGINS, ...extra].includes(origin)) return true;
-    if (protocol === 'https:' && hostname.endsWith('.vercel.app') && hostname.includes('astra')) return true;
+    if (protocol === 'https:' && hostname.endsWith('.vercel.app') && (hostname.includes('astra') || hostname.includes('kairui'))) return true;
     return ['localhost', '127.0.0.1'].includes(hostname);
   } catch { return false; }
 }

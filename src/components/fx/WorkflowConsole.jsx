@@ -30,7 +30,7 @@ export default function WorkflowConsole() {
           <div className="flex items-center gap-1.5" aria-hidden="true">
             <span className="size-2.5 rounded-full bg-white/15" /><span className="size-2.5 rounded-full bg-white/15" /><span className="size-2.5 rounded-full bg-white/15" />
           </div>
-          <span className="truncate font-mono text-[11px] tracking-wider text-muted">astra://front-desk-autopilot</span>
+          <span className="truncate font-mono text-[11px] tracking-wider text-muted">kairui://front-desk-autopilot</span>
           <span className="inline-flex items-center gap-1.5 font-mono text-[11px] text-emerald-300"><span className="pulse-dot pulse-dot--green" aria-hidden="true" />LIVE</span>
         </div>
         <ol className="space-y-2.5 p-4 sm:p-5" aria-label="Example: one after-hours patient, handled automatically">

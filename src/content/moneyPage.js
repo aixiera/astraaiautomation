@@ -5,15 +5,15 @@
 export const MONEY_PATH = '/ai-front-desk-for-clinics';
 export const MONEY = {
   path: MONEY_PATH,
-  title: 'AI Receptionist & Front Desk for Clinics in Canada | Astra',
+  title: 'AI Receptionist & Front Desk for Clinics in Canada | Kairui Bi',
   description: 'AI receptionist and front desk for Canadian clinics: 24/7 booking, missed-call text-back, intake forms and recall. Live in 7 days. Results in 14.',
   h1: 'AI receptionist and front desk for clinics in Canada',
   updated: '2026-12-28',
   keyword: 'ai receptionist for clinics',
-  answer: '**The short answer:** an AI receptionist (also called an AI front desk) takes over the repetitive, rule-based work at a clinic\u2019s front desk: answering common questions, booking appointments 24/7, texting back missed calls, sending confirmations, collecting intake forms and running patient recall. Your team stays in charge of clinical questions, urgent symptoms and anything unusual. Astra builds and sets this up for Canadian clinics, starting with optometry. Live in 7 days. Results in 14. Or a full refund.',
+  answer: '**The short answer:** an AI receptionist (also called an AI front desk) takes over the repetitive, rule-based work at a clinic\u2019s front desk: answering common questions, booking appointments 24/7, texting back missed calls, sending confirmations, collecting intake forms and running patient recall. Your team stays in charge of clinical questions, urgent symptoms and anything unusual. I build and set this up for Canadian clinics, starting with optometry. Live in 7 days. Results in 14. Or a full refund.',
   body: [
     { h2: 'What an AI front desk does' },
-    { p: 'Astra\u2019s front-desk automation covers four jobs, plus voice answering as a separate option:' },
+    { p: 'My front-desk automation covers four jobs, plus voice answering as a separate option:' },
     { ul: [
       '**Booking assistant and missed-call text-back.** It replies to chat messages day or night, answers questions from your clinic\u2019s own FAQ, checks real calendar availability, books the slot and sends a confirmation. Every missed call gets a text back, and every chat message gets a reply, within 60 seconds.',
       '**Intake and forms.** After a booking, the patient gets a short intake form by email. The answers land in your clinic\u2019s sheet, on their booking, with nothing retyped. Your team gets a short summary automatically once the form is submitted.',
@@ -33,7 +33,7 @@ export const MONEY = {
       '**Results in 14 days.** The results window starts at go-live. [Guarantee terms](/#guarantee) apply.',
     ] },
     { h2: 'Who it is for' },
-    { p: 'Canadian clinics with a small front desk that is busy with phones, forms and reminders. We start with optometry, and we are honest on the call about whether another type of clinic is a fit. Astra builds automation only. We do not run ads or sell leads. See our guide for [Chinese medicine and acupuncture clinics](/blog/ai-receptionist-for-chinese-medicine-clinics-canada).' },
+    { p: 'Canadian clinics with a small front desk that is busy with phones, forms and reminders. We start with optometry, and we are honest on the call about whether another type of clinic is a fit. I build automation only. I do not run ads or sell leads. See our guide for [Chinese medicine and acupuncture clinics](/blog/ai-receptionist-for-chinese-medicine-clinics-canada).' },
     { p: 'For specialty workflows, see our guides to an [AI receptionist for optometry clinics in Canada](/blog/ai-receptionist-for-optometry-clinics-canada), an [AI receptionist for Chinese medicine clinics in Canada](/blog/ai-receptionist-for-chinese-medicine-clinics-canada), and an [AI receptionist for doctors and family clinics in Canada](/blog/ai-receptionist-for-doctors-family-clinics-canada).' },
     { h2: 'Cost, data and privacy' },
     { p: 'It is one one-time price for all four services, shared on your free call. Your clinic pays its own AI and software accounts directly, usually about $15 to $40 CAD a month, so there is no markup and no lock-in. Your clinic owns its data, and we never resell or reuse it. No software is compliant on its own, so we agree with each clinic how information is handled and where it is stored before we start. Read [what to check about PIPEDA](/blog/is-ai-front-desk-software-pipeda-compliant). This is general information, not legal advice.' },
@@ -55,8 +55,8 @@ export const MONEY = {
     { q: 'Does it answer phone calls by voice?', a: 'Voice answering is a separate service from missed-call text-back and chat booking. The live demos are chat only. Ask on the free assessment how voice would be scoped for your clinic.' },
     { q: 'What happens after hours or in an emergency?', a: 'The booking assistant works day or night. If a message sounds urgent, it gives a fixed safety message first, such as telling the person to call emergency services, and does not give medical advice.' },
     { q: 'Does it work with our booking software?', a: 'Usually, yes. We check your booking and records systems on the free call. If a direct connection is not possible, we use secure forms or booking links instead.' },
-    { q: 'How fast is it live, and what is the guarantee?', a: 'Live in 7 days. Results in 14. Or a full refund. The results window starts at go-live, and the guarantee terms are at astraaiautomation.com/#guarantee.' },
+    { q: 'How fast is it live, and what is the guarantee?', a: 'Live in 7 days. Results in 14. Or a full refund. The results window starts at go-live, and the guarantee terms are at kairuibi.com/#guarantee.' },
     { q: 'Is an AI front desk PIPEDA compliant?', a: 'No software is compliant on its own. It depends on consent, how your clinic uses it and what the vendor does with data. We agree how information is handled and where it is stored with each clinic before we start.' },
-    { q: 'Is an AI front desk the same as an AI receptionist for clinics?', a: 'Most clinic owners use the two terms for the same front-desk work: answering routine patient questions, booking appointments around the clock, texting back missed calls, collecting intake forms and following up with overdue patients. At Astra, the core setup covers chat booking, missed-call text-back, intake forms, patient recall and admin workflows, while live voice phone answering is scoped as a separate option on the free assessment.' },
+    { q: 'Is an AI front desk the same as an AI receptionist for clinics?', a: 'Most clinic owners use the two terms for the same front-desk work: answering routine patient questions, booking appointments around the clock, texting back missed calls, collecting intake forms and following up with overdue patients. The core setup I offer covers chat booking, missed-call text-back, intake forms, patient recall and admin workflows, while live voice phone answering is scoped as a separate option on the free assessment.' },
   ],
 };

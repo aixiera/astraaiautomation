@@ -2,7 +2,7 @@ import LegalLayout from './LegalLayout.jsx';
 import { CONTACT_EMAIL } from '../config.js';
 
 const S = [
-  { h: 'About these terms', p: ['These terms apply to your use of astraaiautomation.com and to enquiries made through it. Paid work is governed by a separate written agreement, which takes priority if the two differ.'] },
+  { h: 'About these terms', p: ['These terms apply to your use of kairuibi.com and to enquiries made through it. Paid work is governed by a separate written agreement, which takes priority if the two differ.'] },
   { h: 'Free assessment', p: ['The AI opportunity assessment is free and creates no obligation for either side. Booking or completing it does not form a contract for services.'] },
   { h: 'Proposals and scope', p: ['After the assessment we may offer a written proposal that sets out the work, the result to be measured, the measurement period, the price and the timeline. Work starts only after you accept it in writing.'] },
   { h: 'Pricing', p: ['Our price is a one-time fee stated in your written agreement. Third-party software costs are listed in the proposal and are payable as stated there.'] },
@@ -27,7 +27,7 @@ const S = [
   { h: 'Ownership', p: ['Your clinic owns its data and the accounts we set up for it. You keep the configured automations we deliver for your business, even after a refund. We keep our general know-how, templates and tools.'] },
   { h: 'Confidentiality and publicity', p: ['We keep your business and patient information confidential. We will not name your clinic or publish results without your written permission.'] },
   { h: 'Website use', p: ['The site content is provided for general information. Do not misuse the site, attempt to disrupt it or submit unlawful, harmful or patient health information through it.'] },
-  { h: 'Limitation of liability', p: ['To the extent permitted by law, the website is provided “as is”, and Astra is not liable for indirect or consequential losses arising from its use. Liability under a paid engagement is set out in that engagement’s agreement.'] },
+  { h: 'Limitation of liability', p: ['To the extent permitted by law, the website is provided “as is”, and Kairui Bi is not liable for indirect or consequential losses arising from its use. Liability under a paid engagement is set out in that engagement’s agreement.'] },
   { h: 'Governing law and contact', p: [`These terms are governed by the laws of Canada and the laws of the province that apply. Questions: ${CONTACT_EMAIL}.`] },
 ];
 
