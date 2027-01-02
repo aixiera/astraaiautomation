@@ -3,6 +3,7 @@ import PillNav from './reactbits/PillNav/PillNav.jsx';
 import CardNav from './reactbits/CardNav/CardNav.jsx';
 import GlassSurface from './reactbits/GlassSurface/GlassSurface.jsx';
 import Logo from './Logo.jsx';
+import LogoMark from './LogoMark.jsx';
 import BookButton from './BookButton.jsx';
 import { NAV, bookingHref } from '../config.js';
 
@@ -41,7 +42,7 @@ export default function Header() {
       {/* Mobile and tablet */}
       <div className="px-3 pt-3 lg:hidden">
         <CardNav
-          logo="/logo-mark@2x.png"
+          logo={<LogoMark className="h-full w-auto" />}
           logoHref="/"
           logoAlt="Kairui Bi home"
           items={[

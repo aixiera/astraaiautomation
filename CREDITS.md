@@ -17,7 +17,7 @@
 | Conversions API payload | https://developers.facebook.com/docs/marketing-api/conversions-api (Graph API v27.0) | Meta Platform Terms |
 | Screenshot QA | `playwright-core` with the installed Microsoft Edge — https://github.com/microsoft/playwright | Apache-2.0 |
 | Legal page structure | Modeled on the section structure of https://kairuibi.com/legal/privacy.html and /terms.html; text written fresh for PIPEDA, Canadian privacy law, CASL and Quebec Law 25 | — |
-| Logo | Alex's own file (`public/logo-original.png`), resized for favicon/OG | Owned by Astra AI Automation |
+| Logo | KB monogram drawn as Inter ExtraBold outlines on the existing dark rounded tile (`src/components/LogoMark.jsx`, `public/favicon.svg`) | Owned by Kairui Bi · Inter SIL OFL 1.1 |
 | Visual v4 React Bits pieces: Gradient ASCII, Pattern Waves, Laser Flow, Dither Veil, Circular Carousel, Electric Logo | React Bits by David Haz — https://reactbits.dev · https://github.com/DavidHDev/react-bits (re-tinted to the brand palette; see `src/components/reactbits/LICENSE.md`) | MIT + Commons Clause (fine on our own site; the components may not be sold or resold) |
 | WebGL helper | `ogl` — https://github.com/oframe/ogl | MIT |
 | Clinician photo (`public/media/clinician.*`) | RDNE Stock project / Pexels — https://www.pexels.com/photo/6129500/ | Pexels License — https://www.pexels.com/license/ |

@@ -1,13 +1,14 @@
 import LazyScene from './fx/LazyScene.jsx';
+import LogoMark from './LogoMark.jsx';
 
 // `electric` adds the React Bits Electric Logo effect around the mark (desktop, motion allowed,
-// capable devices only). The static <img> is always rendered underneath as the fallback.
+// capable devices only). The static SVG is always rendered underneath as the fallback.
 export default function Logo({ className = '', linked = true, electric = false }) {
   const Tag = linked ? 'a' : 'span';
   return (
     <Tag {...(linked ? { href: '/', 'aria-label': 'Kairui Bi home' } : {})} className={`inline-flex items-center gap-2.5 ${className}`}>
       <span className="relative inline-grid size-9 shrink-0 place-items-center">
-        <img src="/logo-mark.png" srcSet="/logo-mark.png 1x, /logo-mark@2x.png 2x" width="36" height="36" alt={linked ? '' : 'Kairui Bi'} className="relative z-[1] size-9" />
+        <LogoMark className="relative z-[1] size-9" title={linked ? undefined : 'Kairui Bi'} />
         {electric && (
           <LazyScene
             scene="electric"

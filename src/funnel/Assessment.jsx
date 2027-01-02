@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { CalendarClock, ClipboardList, BellRing, Database, Check, Play } from 'lucide-react';
 import FunnelShell from './FunnelShell.jsx';
+import LogoMark from '../components/LogoMark.jsx';
 import { getVariant } from './variants.js';
 import { track } from '../analytics.js';
 import { VSL_URL, VSL_POSTER } from '../config.js';
@@ -92,7 +93,7 @@ export default function Assessment({ navigate }) {
 
       <section className="mx-auto mt-16 max-w-3xl px-5">
         <div className="card flex flex-col items-center gap-5 p-6 text-center sm:flex-row sm:text-left">
-          <img src="/logo-mark@2x.png" alt="" width="72" height="72" className="size-18 rounded-2xl bg-ink p-2" />
+          <LogoMark className="size-18 shrink-0" />
           <div><h2 className="text-xl font-semibold text-fg">Who you’ll talk to</h2><p className="mt-1 text-muted">Kairui Bi, based in Canada. Kairui runs every assessment call personally.</p></div>
         </div>
       </section>
